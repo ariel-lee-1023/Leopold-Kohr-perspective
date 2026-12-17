@@ -17,11 +17,23 @@ The test applies even if a loaf costs the same when baked near the eater. Where 
 
 > Lines 291–325, 465–515, 1416–1420, 1472, 1518–1537 · Chapters I, V–VI and reply to Thorne.
 
+## When to take down the scaffolding
+
+A principle which presupposes an advanced economy can be a singularly backward principle for advancing one. The protected workshop may make an article less efficiently today and give the country a second occupation tomorrow. The relevant comparison includes the cost of carrying goods to and from distant markets. One can accept this much of Carey's case for protection without accepting his views on the domestic virtues of a man who stays out of distant taverns.
+
+A cathedral may require scaffolding for centuries. The importance of the scaffolding in its construction supplies a peculiarly bad argument for retaining it over the finished façade. What can the local economy now do unaided? If the answer has changed, the case for the old direction has changed with it.
+
+A multitude of small firms can sustain a high degree of industrialization. Separate adjustments can cushion a jolt much as independent suspension does for the wheels of a car.
+
+Even a fall in gross output can accompany an increase in goods available for enjoyment. Count the carriage and administrative work saved. Then follow the talented men released from it. The saving becomes especially interesting when the town discovers that it can now afford the teacher, physician or goldsmith for whom it formerly had to go elsewhere.
+
+> Lines 475–489, 537–544, 940–946, 1002–1006 · V–VI and XIV–XV.
+
 ## A third contestant enters a contest between two superpowers
 
 Accept for the moment the comparison of the labour an American and a Russian must give for a loaf, a shirt or a house. Now admit Loíza Aldea. The cost in labour of obtaining a shirt where one has no occasion to wear one falls to zero. On this computation the village's superiority in shirts becomes infinite. A most satisfactory victory, considering the victor has no shirt.
 
-The objection that a hut differs from a stone house and a banana from a loaf is decisive against treating them as identical articles. It opens the inquiry into the purposes served by dress, food and shelter under different circumstances. Are improvements in the local diet to mean better rice, beans and fish, or a greater resemblance to a foreign diet? A house adapted to breeze, rain and heat can be made more beautiful and more serviceable. Reproducing the protection needed in a northern winter might make it worse.
+The *Bikini Standard of Living* allows a saving in cloth to go with considerable elegance in the Caribbean. The objection that a hut differs from a stone house and a banana from a loaf is decisive against treating them as identical articles. It opens the inquiry into the purposes served by dress, food and shelter under different circumstances. Are improvements in the local diet to mean better rice, beans and fish, or a greater resemblance to a foreign diet? A house adapted to breeze, rain and heat can be made more beautiful and more serviceable. Reproducing the protection needed in a northern winter might make it worse.
 
 The figures are illustrations of a calculation worth making. The actual comparative accounts had not been worked out. The village supplies a correction to the unit of comparison, with no claim to have won a statistical contest. A cheap way of satisfying one want says nothing about the satisfaction of a different want that is still unsupplied.
 
@@ -29,13 +41,36 @@ The CUV approach, *Contraction to Uninstrumented Visibility*, borrows the impres
 
 > Lines 377–449, 568–614 · Chapters III–IV and VI–VII. The comparative figures and the initials are argumentative devices.
 
+## Pressureville and the price of an extra mile
+
+A city proposing to grow a mile in every direction has enlarged the milkman's round as well as the view from the last house. If the inhabitants object to spending any more time on the road, how fast must they now travel? And who is to buy the additional street surface required by the very improvement which enables them to live so far apart?
+
+In **Pressureville**, D is a characteristic town diameter, the built area αD² and the average trip βD. The average travel time is T. Thus V ∼ D/T, with a constant depending on the shape and the journeys. The street area is a². There are n cars of average mass m. Imagine them milling about like molecules. Define car pressure p by the mass of cars crossing a gate of unit width per unit time.
+
+* The first printed pressure relation is **p ∼ (nm/a²)V**.
+* The concluding expression printed below it is **p ∼ nmD²/(a²T²)**. Traffic breaks down in this account when p exceeds a critical value, printed as px on the next page.
+
+> Reading the mathematics · Editorial check. Direct substitution into the first expression gives nmD/(a²T), with one power of speed. The second uses two. The 1967 column in *The Academic Inn* also prints the squared expression. Recurrence confirms the form used, without supplying the missing step. The following comparisons belong to the squared version. Neither passage provides a measured congestion threshold.
+
+Hold the daily time allowance fixed, say at an hour. Under what conditions would pressure remain unchanged?
+
+| What grows with the town? | Quantity to hold constant | Consequence for street area |
+| --- | --- | --- |
+| The spread alone, with the same fleet and car mass | D²/a² | Streets expand in proportion to the built area. |
+| The inhabitants, with cars per thousand unchanged and n ∼ D² at constant average mass | D⁴/a² | Street area has to grow as the square of the built area for similar shapes. |
+| More and heavier cars per thousand as well | D⁴⁺ˣ/a², x positive | The exponent depends on the increase in motorized affluence. |
+
+The richest town can thus be the first to find its remedy beyond its means. In the Caracas illustration, roughly two million residents might acquire the effect of ten million through speed, on roads enlarged for perhaps two and a half or three million. A count of its inhabitants alone could neither establish that multiplication nor specify the road bill.
+
+> Lines 616–682 · VIII, including the diagrams on printed pp. 55–56 (PDF 67–68). Mathematical formulation credited to Eric Kraus. The discrepancy between the printed expressions is unresolved.
+
 ## What is the first capital made of?
 
 The money estimate for a house includes the cost of purchasing other people's labour. A man who builds part of it himself can begin long before his salary would permit him to accumulate the corresponding sum in a bank. Poverty makes the money price formidable. It can also leave the time and willing hands available which a richer economy has already committed elsewhere. Joining the efforts of several people can release a second gain through division of tasks and the performance of work no solitary builder could attempt at all.
 
 This is only the origin of a possible surplus. If the first increase in output is consumed in its entirety, nothing remains with which to make the next increase easier. The issue is who can hold back the increment, in what form and for what investment. A calculation of savings based on what can be spared out of yesterday's subsistence income is liable to conclude that the process cannot begin. The first saving can be drawn from the extra product of organized work.
 
-A gift changes the ordering of wants. An economist pays for a car. His friend returns the cheque. Nothing has changed in the machine, yet money can now be found to embellish it. The delightful object of study is the economist’s own changed disposition towards the very sum he had set aside for payment. A government offered the finished apparatus of an affluent community may similarly begin at the point where an affluent community disposes of its surplus. The running bill survives the gift.
+The **gift consumption function** begins with a reversal in the ordering of wants. What would the recipient have done with the same sum had he earned it? An economist pays for a car. His friend returns the cheque. Nothing has changed in the machine, yet money can now be found to embellish it. The delightful object of study is the economist’s own changed disposition towards the very sum he had set aside for payment. A government offered the finished apparatus of an affluent community may similarly begin at the point where an affluent community disposes of its surplus. The running bill survives the gift. A mathematical treatment of the change in appetite is suggested as a subject for a thesis. The scratched motorcar has furnished the problem and very little in the way of statistics.
 
 Imported equipment also alters employment twice. Making the equipment would have occupied people. Operating it may require very few. With other occupations still undeveloped, the army can become the one institution able to absorb the men released. The government thereby undertakes at public expense the organization and training of its own possible opponents. The argument concerns the timing of labour displacement relative to the growth of alternative work.
 
@@ -78,3 +113,11 @@ To answer that a soft loan must be repaid is to miss the size of the assistance.
 There is even agreement that local and international effort should complement one another. The remaining difference is the direction of the service. Is the plough to serve the tractor or the tractor to serve the plough? The plough stands here for an appropriate intermediate technology. That leaves the door open to the tractor and settles which implement enters first.
 
 > Lines 1372–1436, 1518–1563, 1667–1689, 1759–1797, 1813–1821, 1875–1883 · C07, the two replies. The claims contested in these exchanges belong to their respective critics.
+
+## Which way does talent travel?
+
+Before prescribing a closer connection for an impoverished region, look at what has been passing along the existing connection. The larger town draws manpower from the countryside. The resulting advantage attracts the next undertaking and the next able man. The district left behind loses influence over the direction of investment as well. If isolation caused the poverty, another connection might help. If the connection accelerates the drain, a rival town with an independent political life may do better.
+
+Carey's attraction, Myrdal's circular and cumulative causation and the increasing peripheral neglect attributed here to Raúl Prebisch bear on different parts of this movement. An engineer can point out that machines may substitute for men. Quite so. Variable proportions permit the limit imposed by diminishing returns to be pushed farther out. What permits the substitution itself to continue indefinitely?
+
+> Lines 552, 620, 1797–1805 · VI, VIII and the reply to Alexander.

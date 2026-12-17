@@ -1053,6 +1053,566 @@
         "decision": "contextualize",
         "reason": "Retain the occasion and limits of the observed device."
       }
+    },
+    {
+      "id": "M01.01",
+      "source": "Customs Unions (1949)",
+      "locator": "Supplied Markdown lines 220, 232–250, 331–337, 345–351 · Part I, survey notes and political implications",
+      "attribution": "Kohr, public argument or illustration summarized editorially",
+      "group_id": "work01.03",
+      "situation": "Inferring political fusion from a customs instrument",
+      "audience": "Students of treaty design",
+      "available_information": "A proclamation rests on an international settlement. Membership and the political boundary differ.",
+      "constraints": "Compare actual accessions and the unsuccessful Austrian project.",
+      "observation": "Test the authority behind a law and distinguish necessary from sufficient causes.",
+      "conditions": [
+        "Compare actual accessions and the unsuccessful Austrian project."
+      ],
+      "exceptions": [
+        "The suggested prevention of war is a conjecture."
+      ],
+      "conflicts": [],
+      "claim_type": "editorial_synthesis",
+      "runtime_support": [
+        "references/clusters/c01-customs-unions.md#a-decree-a-partial-union-and-a-union-that-never-existed"
+      ],
+      "curation": {
+        "decision": "contextualize",
+        "reason": "Test the authority behind a law and distinguish necessary from sufficient causes. The suggested prevention of war is a conjecture."
+      }
+    },
+    {
+      "id": "M02.01",
+      "source": "Development Without Aid (1973)",
+      "locator": "Supplied Markdown lines 403–449, 475–489, 537–544, 822–848, 940–946, 1002–1006",
+      "attribution": "Kohr, public argument or illustration summarized editorially",
+      "group_id": "work02.01",
+      "situation": "Exit from protective direction",
+      "audience": "Readers assessing development and planning",
+      "available_information": "A specialized export earner competes with a less efficient home producer.",
+      "constraints": "Local capacity can still be acquired.",
+      "observation": "Compare the transport burden and the alternative uses of talent at each stage. Contrast the use of earned and windfall money and compare the local purposes served by goods.",
+      "conditions": [
+        "Local capacity can still be acquired."
+      ],
+      "exceptions": [
+        "Maturity can remove the justification for the control."
+      ],
+      "conflicts": [],
+      "claim_type": "editorial_synthesis",
+      "runtime_support": [
+        "references/clusters/c02-development-without-aid.md#when-to-take-down-the-scaffolding",
+        "references/clusters/c02-development-without-aid.md#what-is-the-first-capital-made-of",
+        "references/clusters/c02-development-without-aid.md#a-third-contestant-enters-a-contest-between-two-superpowers"
+      ],
+      "curation": {
+        "decision": "contextualize",
+        "reason": "Compare the transport burden and the alternative uses of talent at each stage. Maturity can remove the justification for the control."
+      }
+    },
+    {
+      "id": "M02.02",
+      "source": "Development Without Aid (1973)",
+      "locator": "Supplied Markdown lines 616–682 · VIII, including the diagrams on printed pp. 55–56 (PDF 67–68). Mathematical formulation credited to Eric Kraus. The discrepancy between the printed expressions is unresolved",
+      "attribution": "Kohr, mathematical formulation explicitly credited to Eric Kraus. Algebraic comparison is editorial.",
+      "group_id": "traffic.pressure",
+      "situation": "Pressureville",
+      "audience": "Readers assessing development and planning",
+      "available_information": "The two printed powers of speed differ. The three cases follow the second.",
+      "constraints": "Fixed T, similar shape, changing assumptions about car numbers and mass.",
+      "observation": "Keep the competing forms visible and reason through the stated cases conditionally.",
+      "conditions": [
+        "Fixed T, similar shape, changing assumptions about car numbers and mass."
+      ],
+      "exceptions": [
+        "The linear expression cannot yield the squared expression by substitution. Neither gives an observed critical value."
+      ],
+      "conflicts": [],
+      "claim_type": "editorial_synthesis",
+      "runtime_support": [
+        "references/clusters/c02-development-without-aid.md#pressureville-and-the-price-of-an-extra-mile",
+        "references/frameworks.md#velocity-theory-of-population",
+        "references/clusters/c04-academic-inn.md#what-a-formula-can-locate"
+      ],
+      "curation": {
+        "decision": "unresolved",
+        "reason": "Keep the competing forms visible and reason through the stated cases conditionally. The linear expression cannot yield the squared expression by substitution. Neither gives an observed critical value."
+      }
+    },
+    {
+      "id": "M03.01",
+      "source": "The Breakdown of Nations (1957 and 1978 afterword)",
+      "locator": "Supplied Markdown lines 253, 286–290, 719–723, 1203–1215, 1241 · II, VI and IX",
+      "attribution": "Kohr, public argument or illustration summarized editorially",
+      "group_id": "work03.05",
+      "situation": "Administrative division",
+      "audience": "Readers of political and economic arguments",
+      "available_information": "A district has its own administrative office.",
+      "constraints": "Identify the subject, constituency and powers retained.",
+      "observation": "Test local discretion and the person’s ability to act alone.",
+      "conditions": [
+        "Identify the subject, constituency and powers retained."
+      ],
+      "exceptions": [
+        "Convenience to the centre may grow while autonomy stands still."
+      ],
+      "conflicts": [],
+      "claim_type": "editorial_synthesis",
+      "runtime_support": [
+        "references/clusters/c03-breakdown-of-nations.md#who-gained-from-the-division",
+        "references/frameworks.md#boundaries-and-the-reach-of-government"
+      ],
+      "curation": {
+        "decision": "contextualize",
+        "reason": "Test local discretion and the person’s ability to act alone. Convenience to the centre may grow while autonomy stands still."
+      }
+    },
+    {
+      "id": "M03.02",
+      "source": "The Breakdown of Nations (1957 and 1978 afterword)",
+      "locator": "Supplied Markdown lines 753–759, 771 · VI.7–8",
+      "attribution": "Kohr, public argument or illustration summarized editorially",
+      "group_id": "work03.04",
+      "situation": "Pressure to take sides",
+      "audience": "Readers of political and economic arguments",
+      "available_information": "The dispute reaches private life and unrelated work.",
+      "constraints": "Separate an immediate relation to the event from transmission through a connected public.",
+      "observation": "Follow the path of the dispute, the demand for alignment and the loss of personal experience.",
+      "conditions": [
+        "Separate an immediate relation to the event from transmission through a connected public."
+      ],
+      "exceptions": [
+        "The local loss remains real. Freedom from compulsory alignment permits voluntary concern.",
+        "Crisis may warrant temporary concerted action. The argument for continuing it requires separate reasons."
+      ],
+      "conflicts": [],
+      "claim_type": "editorial_synthesis",
+      "runtime_support": [
+        "references/clusters/c03-breakdown-of-nations.md#freedom-from-issues",
+        "references/frameworks.md#freedom-from-issues"
+      ],
+      "curation": {
+        "decision": "contextualize",
+        "reason": "Follow the path of the dispute, the demand for alignment and the loss of personal experience. The local loss remains real. Freedom from compulsory alignment permits voluntary concern."
+      }
+    },
+    {
+      "id": "M03.03",
+      "source": "The Breakdown of Nations (1957 and 1978 afterword)",
+      "locator": "Supplied Markdown lines 1017–1021, 1039–1065, 1077–1089, 1102–1110 · VIII",
+      "attribution": "Kohr, public argument or illustration summarized editorially",
+      "group_id": "work03.03",
+      "situation": "Comparing industrial scales",
+      "audience": "Readers of political and economic arguments",
+      "available_information": "Total product is still growing and markets overlap.",
+      "constraints": "Compare matched stages, marginal returns and control of the next plant.",
+      "observation": "Distinguish replication of production from redistribution of its proceeds and continuity of a network from unity of power.",
+      "conditions": [
+        "Compare matched stages, marginal returns and control of the next plant."
+      ],
+      "exceptions": [
+        "Large equipment can be intrinsic to the service."
+      ],
+      "conflicts": [],
+      "claim_type": "editorial_synthesis",
+      "runtime_support": [
+        "references/clusters/c03-breakdown-of-nations.md#where-a-second-factory-ought-to-begin",
+        "references/frameworks.md#boundaries-and-the-reach-of-government"
+      ],
+      "curation": {
+        "decision": "contextualize",
+        "reason": "Distinguish replication of production from redistribution of its proceeds and continuity of a network from unity of power. Large equipment can be intrinsic to the service."
+      }
+    },
+    {
+      "id": "M04.01",
+      "source": "The Academic Inn (1993 collection)",
+      "locator": "Supplied Markdown lines 2262–2316, 3836–3858, 3875–3879 · Council membership and committee work",
+      "attribution": "Kohr, with the relationship count attributed to V. A. Graicunas.",
+      "group_id": "work04.03",
+      "situation": "Participation and committee size",
+      "audience": "Faculty, students and administrators",
+      "available_information": "Adding a seat changes possible relations and demands on a member’s time.",
+      "constraints": "A decision is wanted and responsibility can be assigned.",
+      "observation": "Separate access to challenge from compulsory joint execution.",
+      "conditions": [
+        "A decision is wanted and responsibility can be assigned."
+      ],
+      "exceptions": [
+        "The joke about conducting war reverses the value assigned to dispatch."
+      ],
+      "conflicts": [],
+      "claim_type": "editorial_synthesis",
+      "runtime_support": [
+        "references/clusters/c04-academic-inn.md#freedom-from-government",
+        "references/frameworks.md#freedom-from-government"
+      ],
+      "curation": {
+        "decision": "contextualize",
+        "reason": "Separate access to challenge from compulsory joint execution. The joke about conducting war reverses the value assigned to dispatch."
+      }
+    },
+    {
+      "id": "M04.02",
+      "source": "The Academic Inn (1993 collection)",
+      "locator": "Supplied Markdown lines 552–604, 795–805, 841–873, 4320–4364, 6513–6550, 6561–6595 · Office, teaching and the distribution of ability",
+      "attribution": "Kohr, public argument or illustration summarized editorially",
+      "group_id": "work04.01",
+      "situation": "Which student, teacher or official has succeeded",
+      "audience": "Faculty, students and administrators",
+      "available_information": "A grant of office, a selective intake and a mark each change the apparent ranking.",
+      "constraints": "Specify the starting date, population and outcome being judged.",
+      "observation": "Compare whole careers and independent intakes. Separate an examination result from affection and lasting contribution.",
+      "conditions": [
+        "Specify the starting date, population and outcome being judged."
+      ],
+      "exceptions": [
+        "The age conversion is satirical. Recruitment can create an exceptional class."
+      ],
+      "conflicts": [],
+      "claim_type": "editorial_synthesis",
+      "runtime_support": [
+        "references/clusters/c04-academic-inn.md#the-wrong-clock-and-the-wrong-class"
+      ],
+      "curation": {
+        "decision": "contextualize",
+        "reason": "Compare whole careers and independent intakes. Separate an examination result from affection and lasting contribution. The age conversion is satirical. Recruitment can create an exceptional class."
+      }
+    },
+    {
+      "id": "M04.03",
+      "source": "The Academic Inn (1993 collection)",
+      "locator": "Supplied Markdown lines 4205–4245 · San Juan Star, 26 April 1967, printed pp. 136–137 (PDF 138–139). Compare the Pressureville diagrams in Development Without Aid",
+      "attribution": "Kohr, column with printed capital P, lower-case p in prose.",
+      "group_id": "traffic.pressure",
+      "situation": "The order of invention and calculation",
+      "audience": "Faculty, students and administrators",
+      "available_information": "The column prints the squared pressure expression.",
+      "constraints": "The saturation argument precedes numerical location.",
+      "observation": "Distinguish conceiving a relation from estimating its threshold.",
+      "conditions": [
+        "The saturation argument precedes numerical location."
+      ],
+      "exceptions": [
+        "The column does not resolve the intervening step in the diagram, and the fee is a joke."
+      ],
+      "conflicts": [],
+      "claim_type": "editorial_synthesis",
+      "runtime_support": [
+        "references/clusters/c04-academic-inn.md#what-a-formula-can-locate"
+      ],
+      "curation": {
+        "decision": "contextualize",
+        "reason": "Distinguish conceiving a relation from estimating its threshold. The column does not resolve the intervening step in the diagram, and the fee is a joke."
+      }
+    },
+    {
+      "id": "M05.01",
+      "source": "The Inner City (1989 collection)",
+      "locator": "Supplied Markdown lines 1325–1398, 1474–1482, 1617–1660, 1709–1798, 1811–1836 · Urbanize the Suburbs and the discussion of rapid transit",
+      "attribution": "Kohr, public argument or illustration summarized editorially",
+      "group_id": "work05.03",
+      "situation": "Capacity relief or renewed congestion",
+      "audience": "Readers of the planning columns",
+      "available_information": "Fixed traffic and a growing suburb are different comparisons.",
+      "constraints": "Identify what can relocate after travel becomes easier.",
+      "observation": "Compare numerical with velocity pressure and repair opposite ends of the daily journey.",
+      "conditions": [
+        "Identify what can relocate after travel becomes easier."
+      ],
+      "exceptions": [
+        "The fixed case permits relief. This column expressly omits the detailed mathematics."
+      ],
+      "conflicts": [],
+      "claim_type": "editorial_synthesis",
+      "runtime_support": [
+        "references/clusters/c05-inner-city.md#when-more-road-really-would-help",
+        "references/frameworks.md#velocity-theory-of-population"
+      ],
+      "curation": {
+        "decision": "contextualize",
+        "reason": "Compare numerical with velocity pressure and repair opposite ends of the daily journey. The fixed case permits relief. This column expressly omits the detailed mathematics."
+      }
+    },
+    {
+      "id": "M05.02",
+      "source": "The Inner City (1989 collection)",
+      "locator": "Supplied Markdown lines 3399–3470, 3548–3574, 3593–3616 · Urban and architectural beauty",
+      "attribution": "Kohr, public argument or illustration summarized editorially",
+      "group_id": "work05.04",
+      "situation": "Whose work gives a town form",
+      "audience": "Readers of the planning columns",
+      "available_information": "Attractions, an outer limit and a local building tradition are available.",
+      "constraints": "Inhabitants can shape the connections by repeated use.",
+      "observation": "Distinguish locating a centre from giving it a recognizable form.",
+      "conditions": [
+        "Inhabitants can shape the connections by repeated use."
+      ],
+      "exceptions": [
+        "An admired building can still damage the relation among streets."
+      ],
+      "conflicts": [],
+      "claim_type": "editorial_synthesis",
+      "runtime_support": [
+        "references/clusters/c05-inner-city.md#implosion-and-the-signature-of-a-town"
+      ],
+      "curation": {
+        "decision": "contextualize",
+        "reason": "Distinguish locating a centre from giving it a recognizable form. An admired building can still damage the relation among streets."
+      }
+    },
+    {
+      "id": "M06.01",
+      "source": "The Overdeveloped Nations (1978 edition)",
+      "locator": "Supplied Markdown lines 436–470, 1298, 1922–1958, 1986–2014 · I, IV and VII, printed pp. 98–99 (PDF 120–121) for both fractions",
+      "attribution": "Kohr, public argument or illustration summarized editorially",
+      "group_id": "work05.03",
+      "situation": "Power and pressure at a given census",
+      "audience": "Readers testing economic and political comparisons",
+      "available_information": "A Britain and India comparison includes integration. The velocity chapter holds available space in view.",
+      "constraints": "Keep the dimensions of the general comparison distinct from the variables in the narrower equation.",
+      "observation": "Compare effective size, then specify whose movement, over what space and for which purpose.",
+      "conditions": [
+        "Keep the dimensions of the general comparison distinct from the variables in the narrower equation."
+      ],
+      "exceptions": [
+        "The historical rank is contingent. No universal four-factor coefficient or measured speed series follows."
+      ],
+      "conflicts": [],
+      "claim_type": "editorial_synthesis",
+      "runtime_support": [
+        "references/clusters/c06-overdeveloped-nations.md#social-size-and-the-velocity-of-population",
+        "references/frameworks.md#social-size-and-effective-size"
+      ],
+      "curation": {
+        "decision": "contextualize",
+        "reason": "Compare effective size, then specify whose movement, over what space and for which purpose. The historical rank is contingent. No universal four-factor coefficient or measured speed series follows."
+      }
+    },
+    {
+      "id": "M06.02",
+      "source": "The Overdeveloped Nations (1978 edition)",
+      "locator": "Supplied Markdown lines 828–860, 878–908 · III, the lux unit and the point of diminishing standards",
+      "attribution": "Kohr, public argument or illustration summarized editorially",
+      "group_id": "work06.02",
+      "situation": "Comparing personal consumption across places and dates",
+      "audience": "Readers testing economic and political comparisons",
+      "available_information": "The same item changes category as conditions change.",
+      "constraints": "Establish remaining access and a comparable personal account.",
+      "observation": "Measure the margin in luxes and locate the turn through changes in that margin.",
+      "conditions": [
+        "Establish remaining access and a comparable personal account."
+      ],
+      "exceptions": [
+        "Ten per cent and three luxes are illustrative and have different units."
+      ],
+      "conflicts": [],
+      "claim_type": "editorial_synthesis",
+      "runtime_support": [
+        "references/clusters/c06-overdeveloped-nations.md#when-a-falling-sale-can-be-an-improvement",
+        "references/frameworks.md#luxometer"
+      ],
+      "curation": {
+        "decision": "contextualize",
+        "reason": "Measure the margin in luxes and locate the turn through changes in that margin. Ten per cent and three luxes are illustrative and have different units."
+      }
+    },
+    {
+      "id": "M06.03",
+      "source": "The Overdeveloped Nations (1978 edition)",
+      "locator": "Supplied Markdown lines 2086–2090, 2098–2130, 2142, 2154–2158, 2250–2252 · VIII, including the notes on stability and Ireland",
+      "attribution": "Kohr, public argument or illustration summarized editorially",
+      "group_id": "periphery",
+      "situation": "Delayed effects and hidden costs",
+      "audience": "Readers testing economic and political comparisons",
+      "available_information": "A regional change of government leaves an old pattern of emigration in place. Employment returns after mechanization.",
+      "constraints": "Allow for acquired habits, maturity and the function of the new work.",
+      "observation": "Distinguish a governing centre from a branch, and productive reabsorption from the cost of scale.",
+      "conditions": [
+        "Allow for acquired habits, maturity and the function of the new work."
+      ],
+      "exceptions": [
+        "Inverse-square language is an analogy. Neither immediate recovery nor a verdict on every public job follows."
+      ],
+      "conflicts": [],
+      "claim_type": "editorial_synthesis",
+      "runtime_support": [
+        "references/clusters/c06-overdeveloped-nations.md#the-law-of-increasing-peripheral-neglect",
+        "references/frameworks.md#boundaries-and-the-reach-of-government",
+        "references/clusters/c06-overdeveloped-nations.md#who-employs-the-men-saved-by-machinery",
+        "references/clusters/c02-development-without-aid.md#which-way-does-talent-travel"
+      ],
+      "curation": {
+        "decision": "contextualize",
+        "reason": "Distinguish a governing centre from a branch, and productive reabsorption from the cost of scale. Inverse-square language is an analogy. Neither immediate recovery nor a verdict on every public job follows."
+      }
+    },
+    {
+      "id": "M06.04",
+      "source": "The Overdeveloped Nations (1978 edition)",
+      "locator": "Supplied Markdown lines 2712–2722 · IX, identity across generations",
+      "attribution": "Kohr, public argument or illustration summarized editorially",
+      "group_id": "work06.06",
+      "situation": "Persistence of a collective distinction",
+      "audience": "Readers testing economic and political comparisons",
+      "available_information": "Successive generations share a language.",
+      "constraints": "Separate the wish to differ from the sign selected.",
+      "observation": "Compare both neighbouring groups and successive cohorts.",
+      "conditions": [
+        "Separate the wish to differ from the sign selected."
+      ],
+      "exceptions": [
+        "Continuity of materials does not prove continuity of preference."
+      ],
+      "conflicts": [],
+      "claim_type": "editorial_synthesis",
+      "runtime_support": [
+        "references/clusters/c06-overdeveloped-nations.md#a-neighbour-in-time"
+      ],
+      "curation": {
+        "decision": "contextualize",
+        "reason": "Compare both neighbouring groups and successive cohorts. Continuity of materials does not prove continuity of preference."
+      }
+    },
+    {
+      "id": "M02.03",
+      "source": "Development Without Aid (1973)",
+      "locator": "Supplied Markdown lines 552, 620, 1797–1805 · VI, VIII and the reply to Alexander",
+      "attribution": "Kohr, discussion of Carey, Myrdal and Prebisch, including the marked reply to Alexander.",
+      "group_id": "periphery",
+      "situation": "A proposal to link an outlying district more closely",
+      "audience": "Readers assessing development and planning",
+      "available_information": "The link may carry scarce talent out faster than it carries opportunity in.",
+      "constraints": "Trace direction, cumulative effects and the missing authority.",
+      "observation": "Distinguish isolation from a drain through an existing connection.",
+      "conditions": [
+        "Trace direction, cumulative effects and the missing authority."
+      ],
+      "exceptions": [
+        "Technical substitution can postpone the limit. C06 describes the law of neglect in the first person."
+      ],
+      "conflicts": [
+        "M06.05"
+      ],
+      "claim_type": "editorial_synthesis",
+      "runtime_support": [
+        "references/clusters/c02-development-without-aid.md#which-way-does-talent-travel"
+      ],
+      "curation": {
+        "decision": "contextualize",
+        "reason": "Distinguish isolation from a drain through an existing connection. Technical substitution can postpone the limit. C06 describes the law of neglect in the first person."
+      }
+    },
+    {
+      "id": "M03.04",
+      "source": "The Breakdown of Nations (1957 and 1978 afterword)",
+      "locator": "Supplied Markdown lines 253–271 · II, crime and the psychology of repetition",
+      "attribution": "Kohr, public argument or illustration summarized editorially",
+      "group_id": "work03.01",
+      "situation": "Explaining repeated atrocities",
+      "audience": "Readers of political and economic arguments",
+      "available_information": "A frequency forecast and apparent indifference are both available.",
+      "constraints": "Separate levels of description and reconstruct the sequence.",
+      "observation": "Test whether habituation developed after repeated acts.",
+      "conditions": [
+        "Separate levels of description and reconstruct the sequence."
+      ],
+      "exceptions": [
+        "Aggregate regularity identifies no particular offender."
+      ],
+      "conflicts": [],
+      "claim_type": "editorial_synthesis",
+      "runtime_support": [
+        "references/clusters/c03-breakdown-of-nations.md#the-law-of-diminishing-sensitivity"
+      ],
+      "curation": {
+        "decision": "contextualize",
+        "reason": "Test whether habituation developed after repeated acts. Aggregate regularity identifies no particular offender."
+      }
+    },
+    {
+      "id": "M04.04",
+      "source": "The Academic Inn (1993 collection)",
+      "locator": "Supplied Markdown lines 4918–5046 · The Hierarchy of Principles, 24 August 1970",
+      "attribution": "Kohr on the Collazo appointment, with a survival example attributed to Aquinas.",
+      "group_id": "M04.04",
+      "situation": "A contested deanship",
+      "audience": "Faculty, students and administrators",
+      "available_information": "Colleagues oppose a choice outside their list on principle.",
+      "constraints": "Separate recommendation, appointment and the search for truth.",
+      "observation": "Name both obligations and the jurisdiction in which one takes priority.",
+      "conditions": [
+        "Separate recommendation, appointment and the search for truth."
+      ],
+      "exceptions": [
+        "An appointment power confers no authority over a scholarly proposition."
+      ],
+      "conflicts": [],
+      "claim_type": "editorial_synthesis",
+      "runtime_support": [
+        "references/clusters/c04-academic-inn.md#the-hierarchy-of-principles"
+      ],
+      "curation": {
+        "decision": "contextualize",
+        "reason": "Name both obligations and the jurisdiction in which one takes priority. An appointment power confers no authority over a scholarly proposition."
+      }
+    },
+    {
+      "id": "M05.03",
+      "source": "The Inner City (1989 collection)",
+      "locator": "Supplied Markdown lines 893–904, 2668–2675, 3324–3349 · New Town Blues, urban requirements and La Puntilla",
+      "attribution": "Kohr extends Carey’s analogy and invokes Edward Wakefield in two differently worded illustrations.",
+      "group_id": "attraction",
+      "situation": "Estimating local viability",
+      "audience": "Readers of the planning columns",
+      "available_information": "A satellite has housing and physical separation.",
+      "constraints": "Identify the direction of attraction and the share of livelihood supplied locally.",
+      "observation": "Distinguish the movement of people from the circulation of local income.",
+      "conditions": [
+        "Identify the direction of attraction and the share of livelihood supplied locally."
+      ],
+      "exceptions": [
+        "The two proposed shares have different denominators and cannot certify a particular town."
+      ],
+      "conflicts": [],
+      "claim_type": "editorial_synthesis",
+      "runtime_support": [
+        "references/clusters/c05-inner-city.md#the-attraction-that-crosses-a-green-belt",
+        "references/clusters/c06-overdeveloped-nations.md#which-attraction-does-the-analogy-explain"
+      ],
+      "curation": {
+        "decision": "contextualize",
+        "reason": "Distinguish the movement of people from the circulation of local income. The two proposed shares have different denominators and cannot certify a particular town."
+      }
+    },
+    {
+      "id": "M06.05",
+      "source": "The Overdeveloped Nations (1978 edition)",
+      "locator": "Supplied Markdown lines 2250–2252, 2832–2848 · VIII and X, analogies and notes",
+      "attribution": "Kohr on Carey and Gresham. The attribution comparison with C02 is editorial.",
+      "group_id": "periphery",
+      "situation": "Two uses of distance",
+      "audience": "Readers testing economic and political comparisons",
+      "available_information": "Carey’s urban pull and the reach of governmental concern point in different directions.",
+      "constraints": "Compare the process and the proposed dependence before using the analogy.",
+      "observation": "Do not transfer a power of distance from one relation to the other.",
+      "conditions": [
+        "Compare the process and the proposed dependence before using the analogy."
+      ],
+      "exceptions": [
+        "Priority of the neglect formulation remains open."
+      ],
+      "conflicts": [
+        "M02.03"
+      ],
+      "claim_type": "editorial_synthesis",
+      "runtime_support": [
+        "references/clusters/c06-overdeveloped-nations.md#which-attraction-does-the-analogy-explain"
+      ],
+      "curation": {
+        "decision": "unresolved",
+        "reason": "Do not transfer a power of distance from one relation to the other. Priority of the neglect formulation remains open."
+      }
     }
   ]
 }

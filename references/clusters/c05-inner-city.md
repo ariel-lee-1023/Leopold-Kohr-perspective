@@ -30,6 +30,14 @@ Even a rival to the capital may need the attraction of being a capital. The star
 
 > Lines 1236–1319, 2216–2297, 3682–3751 · Local markets, political attractions and the distribution of functions.
 
+## The attraction that crosses a green belt
+
+A satellite provided with houses and a green belt can begin at once to grow back towards the city from which it has been separated. In Henry Charles Carey's **Law of Molecular Urban Attraction** distance weakens the pull. Add a modern qualification. Motorized efficiency strengthens it. The traveller can cross the belt long before the houses do. An implosion towards the old capital is precisely what an attractive nucleus in the new town was intended to divert.
+
+The **Wakefield principle** supplies an answer to the objection that the town will be too small to live. How much business do its inhabitants give one another? In one illustration roughly nine inhabitants in ten live by it. In the La Puntilla argument eighty-five to ninety per cent of town income is attributed to internal business. These are different comparisons. Neither pays the bill for imported food and materials. The economy in daily transport can help pay for the splendour of the local square.
+
+> Lines 893–904, 2668–2675, 3324–3349 · New Town Blues, urban requirements and La Puntilla.
+
 ## A successful forecast may never come true
 
 A householder hearing of a storm prepares to protect his house. A planner hearing of a flood of traffic may set about making the house as accommodating as possible to the storm. The losing candidate studies a forecast of his defeat with a view to preventing the predicted event. Why is a traffic projection treated as an instruction to bring it about?
@@ -46,6 +54,16 @@ The car, too, can be a very agreeable luxury. A resident of La Puntilla might li
 
 > Lines 1463–1594, 1602–1644, 1908–2076, 2341–2351, 2385–2492, 3375–3397, 3803–3845, 3940–3951 · Traffic, rail and La Puntilla. The traffic text includes a later interpolation at 1522–1526.
 
+## When more road really would help
+
+Give the same cars of the same weight more room in a town of unchanged extent, population and living standards. There is every reason to expect relief if the other quantities stay put. The **Malthusian Traffic Doctrine** begins with the remarkable capacity of the improvement to disturb the conditions of its success.
+
+Numerical overpopulation adds inhabitants. Velocity overpopulation can multiply the effective population, the number times its speed of circulation, between breakfast and lunch. A projection allowing only for new residents provides for a fraction of the new pressure. The road opens up a suburb, the suburb produces the commuter, the commuter demands another improvement. The comparison with Malthus places the rapid multiplication of pressure against the slower additions possible to street space. A traffic jam can be the final achievement of a programme for accelerating movement.
+
+The verbs required at the two ends of the journey are different. Repopulate the old centre after office hours. A cabinet member inhabiting the splendid building in which he works might lend residence there a prestige that a decree could scarcely confer. Urbanize the dormitory suburb by giving it occupations, a centre and public pleasures. A suburb supplied with a municipal seal and nothing to do after dinner will continue to export its inhabitants. Here is **freedom from distance**. Fewer facilities can serve when people have acquired reasons to stay. Remove the facilities first and the original journey still has to be made.
+
+> Lines 1325–1398, 1474–1482, 1617–1660, 1709–1798, 1811–1836 · Urbanize the Suburbs and the discussion of rapid transit.
+
 ## Where to put a central square
 
 A city is a place to enjoy a crowd. A scattering of buildings in a park may afford the peace for which a person goes to the country and deprive him of the excitement for which he came to town. Four urban requirements follow.
@@ -60,6 +78,14 @@ Nuclear planning chooses the limits and the point of attraction. A great deal of
 The designer of the prize-winning scheme had a Harvard degree and was an urban designer. The original column got both particulars wrong. Even the less violent adjective *grim* will do in place of *monstrous*. The objection that survives every concession concerns the site. St Ives can be a beautiful town without possessing an outstanding individual building. Brasília can exhibit the converse. The merit of a structure gives no sufficient reason for sacrificing the existing relation of streets, triangular openings and buildings in the docklands when the design could be built elsewhere.
 
 > Lines 2632–2763, 2915–2944, 2981–3078, 3436–3574 · Urban form, reply to the designer and the waterfront proposal.
+
+## Implosion and the signature of a town
+
+**Urban beauty** can be produced by the relations of quite ordinary buildings. **Architectural beauty** can survive in a building whose situation has destroyed a beautiful town. A planner who makes a work of art out of the plan may have left the inhabitants very little to do with the city.
+
+Fix a limit and a few powerful points of attraction. The movements of the inhabitants towards them can do a great part of the remaining work by *implosion*. Growth by *explosion* scatters the very forces which might have given the town a form. The architect has the double pleasure of making the place look as though it belonged to its country and quite unmistakably to itself. A returning resident should recognize home above the rooftops. An exact copy of the next town would have satisfied only the first requirement.
+
+> Lines 3399–3470, 3548–3574, 3593–3616 · Urban and architectural beauty.
 
 ## The constitution of an imaginary duchy
 

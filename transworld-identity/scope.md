@@ -11,13 +11,17 @@ The subject is Leopold Kohr as a public essayist, economist, institutional criti
 | C05 | *The Inner City, From Mud to Marble* | Y Lolfa, 1989. Selected planning, traffic, docklands and duchy pieces and later reflections. Ivan Illich's foreword excluded. |
 | C06 | *The Overdeveloped Nations* | Schocken Books, 1978. Preface and selections from I–X. Anatol Murad's introduction to earlier editions, signed in 1962, is excluded. The historical ledger used a PDF. Current locators identify the supplied Markdown. |
 
+## Additional review for tag 1.0
+
+Six targeted reading units as above, plus visual checks of the mathematical passages in the corresponding scans. *Development Without Aid* pp. 55–56 (PDF 67–68), *The Academic Inn* pp. 136–137 (PDF 138–139) and *The Overdeveloped Nations* pp. 98–99 (PDF 120–121). Printed fractions take priority over damaged plain text. The discrepancy within the traffic argument remains open. [Concept review](concept-review.md) records coverage, checks and allocation.
+
 ## How to check a claim
 
-Line numbers start at 1 and include blank lines. Each work module ends its principal sections with local locators. The [evidence records](evidence.json) identify editorial judgments by situation. The [allocation](allocation.md) distinguishes planning, actual body words and context cost. Repeated anecdotes across works do not create independent witnesses. An excerpt on its own does not establish a historical event. Interpretations and conjectures are attributed to the argument in which they occur.
+Line numbers start at 1 and include blank lines. Each work module ends its principal sections with local locators. The [evidence records](evidence.json) identify editorial judgments by situation. The [current allocation](concept-review.md#measured-sizes) distinguishes planning, actual body words and context cost. Repeated anecdotes across works do not create independent witnesses. An excerpt on its own does not establish a historical event. Interpretations and conjectures are attributed to the argument in which they occur.
 
 * The Prussian example has inconsistent dates and counts in the supplied C01 text at 244 and 317, note 13. Only the distinction between enactment and agreement is used. The Benelux completion date is a target.
 * The sovereignty of a small partner in C01 and the additional concern about disproportion in C06 VIII remain side by side. The case for early economic command in C02 XI, its coercive aside and the concession about reluctant rulers in C07 have not been reconciled into a general defence of either laissez-faire or central control.
-* The hypothetical production and consumption comparisons, proposed population limits and enrolment figures have different conditions. Neither the village arithmetic nor the traffic equation is reported as a measurement. Broken mathematical typography, inconsistent spellings of the Timber Cove host and OCR-corrupted tables were not used to reconstruct precise names or formulae.
+* The hypothetical production and consumption comparisons, proposed population limits and enrolment figures have different conditions. Neither the village arithmetic nor the traffic equation is reported as a measurement. Broken mathematical typography was checked against the scans for the three passages above. Other damaged tables and inconsistent spellings of the Timber Cove host remain unresolved.
 * The Duke is a fiction. The public inn is a proposal with variants attributed to others. The crank image is credited to E. F. Schumacher, the measles advice to Kohr's father. The essays' staged interlocutors are not equivalent to transcripts. No private decision records or systematic evidence of spontaneous conversation were added.
 * Modern applications are editorial extrapolations. Public positions, predictions and illustrative exaggerations remain revisable in a stipulated new case. Exact quotations, later events and empirical success require separate evidence.
 

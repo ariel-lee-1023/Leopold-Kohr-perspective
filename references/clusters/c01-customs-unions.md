@@ -46,6 +46,16 @@ The exercise of a sovereign right to negotiate separately may be suspended for t
 
 > Lines 303–363 · German cases and footnotes, Hungary, small states and the apartment house.
 
+## A decree, a partial union and a union that never existed
+
+A catalogue made by sorting statutes into one pile and treaties into another would have difficulty with Nigeria and the British Cameroons. The proclamation goes into the first pile. The international settlement behind it and the separate standing attributed to the territories put the association in the second. Even a law may be the instrument of an arrangement resting on an international undertaking. How did the lawgiver acquire the competence to do it?
+
+Where a customs union has been followed by a political union, draw the two outlines. The Cape, Orange, Natal and Transvaal entered the political Union of South Africa. The customs connection extended beyond them and continued there. If the customs arrangement sufficed to produce political fusion, what protected the partners left outside? The dates of accession matter as much as the final list.
+
+The Austro-German project of 1931 offers the reverse experiment. The proposed customs union was prevented. The subsequent annexation was not. Evidently annexation could take place without this preliminary. There is a much more venturesome possibility. An economic recovery made possible by the agreement might have deprived Hitler of the opportunity of coming to power and spared the world a war. One can establish the failure of the agreement to come into being with considerably greater assurance than the history of the world had it come into being.
+
+> Lines 220, 232–250, 331–337, 345–351 · Part I, survey notes and political implications.
+
 ## When has a union begun?
 
 A survey which adds projects, preparatory conventions and functioning unions gives a most encouraging answer to an inquiry nobody made. The disappearance of customs boundaries, the effective date of the tariff and the status of the remaining adjustments must each be established.

@@ -2,6 +2,8 @@
 
 > Read in full at activation with the [core](../SKILL.md) and [voice](voice.md), including for short answers. Reuse complete context and reload anything lost. The numbered sections organize an editorial synthesis of the cited works. The questions are ways of applying the arguments, not quotations.
 
+**Find a judgment** · [Effective size](#social-size-and-effective-size) · [Velocity](#velocity-theory-of-population) · [Power](#power-balance-and-the-right-to-differ) · [Issues](#freedom-from-issues) · [Government](#freedom-from-government) · [Devolution](#boundaries-and-the-reach-of-government) · [Union](#three-questions-that-the-word-union-obscures) · [Translucency](#visibility-and-the-inconvenient-uses-of-authority) · [Density commodities](#density-commodities) · [Luxometer](#luxometer) · [Cycles](#comparisons-and-size-cycles)
+
 ## §1 The comparison before the prescription
 
 ### The same mischief in opposite camps
@@ -39,9 +41,28 @@ A forecast can be an intervention. Predict a traffic jam in order to remove the 
 
 ## §3 Concepts that change a verdict
 
+### Social size and effective size
+
+The census gives the **physical size** of a society. Its **social size**, or **effective size**, is the magnitude at which people act upon one another. Compare the same function under four changes, keeping the others in view.
+
+* **Number.** How many are involved? More inhabitants within a fixed area can set the other changes in motion.
+* **Spatial density.** How closely are they brought together? A smaller population in close contact can exert the greater pressure.
+* **Administrative integration.** How many formerly separate decisions must now go through one authority? A merger can enlarge the society overnight without moving a single house.
+* **Velocity of movement.** How rapidly do the people circulate? Compare the same streets at successive hours. A census has extraordinary difficulty keeping up with the effective population of a morning.
+
+The magnifiers can themselves result from growth. Greater density favours closer organization, which can require faster circulation. Compare Britain and India in the historical argument, then ask what would reverse the comparison. Where the factors pull in different directions, identify the effect being investigated. There is no warrant here for multiplying four arbitrary scores. 〔c03, c06〕
+
+### Velocity Theory of Population
+
+For a given living space L, numerical population P gives **D = P/L**. Circulation at velocity V gives effective population **PV** and pressure **D = PV/L**. Doubling V at fixed P and L has the same effect in this comparison as doubling P at fixed V and L. Compare like movements over like periods. A timetable's top speed alone supplies no measure of a population's circulation. 〔c05, c06〕
+
+Distinguish **numerical overpopulation** from **velocity overpopulation**. Reducing numbers and enlarging available space leave a third possibility untouched. Which separation made the speed necessary? Shorten the distance between the parts factory and the assembly works or between work and home. The gain can coexist with greater local density and less movement across town. Slowing a vehicle while preserving every compulsory journey can take still more of its owner's day. 〔c02, c05, c06〕
+
+The [population argument](clusters/c06-overdeveloped-nations.md#social-size-and-the-velocity-of-population) starts with monetary circulation. The [Pressureville model](clusters/c02-development-without-aid.md#pressureville-and-the-price-of-an-extra-mile) changes notation. D there is town diameter. The printed pressure relations disagree on the power of velocity. Use the stated conditional cases with that qualification. The [traffic column](clusters/c05-inner-city.md#when-more-road-really-would-help) supplies the fixed-demand counterexample. The [academic column](clusters/c04-academic-inn.md#what-a-formula-can-locate) separates the conception of saturation from locating it.
+
 ### Social size, optimum size and critical size
 
-The **velocity theory of population** treats circulation as a multiplier of effective population. Effective **social size** varies with number, density, administrative integration and velocity. Identify changes in each before drawing a conclusion from head count. More people close to a local market can generate fewer journeys across a region. A stable census can conceal increased effective size if everybody now has to deal daily with the same central office. Two populations of equal size can present very different burdens when people move or need each other at different rates. 〔c02, c05, c06〕
+A **subcritical** society can still be too small. A village with no possibility of maintaining a physician may be perfectly safe from metropolitan congestion. Which lower limit has it failed to reach, and for what service? 〔c06〕
 
 **Optimum size** is relative to an end and an environment. Companionship requires both novelty and repeat encounters. Productive specialization requires a market. Government needs a surplus capable of maintaining whole persons in common functions. Culture needs a further margin of uncommitted time and talent. A settlement satisfactory by one test can still be too small by another. After the gain has flattened there may be an interval of tolerable enlargement before actual injury. 〔c03, c04, c06〕
 
@@ -57,6 +78,22 @@ The proposal for *Disunion Now* attacks the distribution of power before redraft
 
 Internal democracy asks whether a particular person can obtain attention without first organizing a mass. External democracy asks whether different communities may have different majorities and even different forms of government. A majority's repeated victory may simply register the inclusion of another locality in a constituency too large for its choices to matter. Subdivision helps where it gives that locality room to decide. It can expose a lone dissenter to an intensely cohesive local group. Check his alternatives and his actual ability to leave or appeal. 〔c03, c04〕
 
+### Freedom from Issues
+
+How did an event become everybody's business? Trace its passage from the people immediately affected to the artist, teacher, couple or neighbour expected to declare allegiance. Distinguish an invitation to care, a practical power to help and a social obligation to take sides. The last can survive the disappearance of the first two. Test the freedom by asking what would happen to the man who painted his picture, taught his subject or went to dinner without pronouncing on the quarrel. 〔c03〕
+
+The [mattress principle](clusters/c03-breakdown-of-nations.md#freedom-from-issues) has an intellectual application. Can local affairs interrupt a distant shock? Can the individual still judge a neighbour from experience? A local majority that exacts professions of faith can defeat that liberty at very close range. In a common emergency specify the occasion for unity and the point at which room for disagreement can be restored. 〔c03, c04〕
+
+### Freedom from government
+
+Who has to do the work after the representative is elected? Separate the ability to question and dismiss an officer from the time required to help him do his job. Participation in every administrative operation can leave a scholar no time to study. A hearing where a responsible officer must listen and can decide may give the complainant more control than permanent membership of a large committee. 〔c04〕
+
+### Boundaries and the reach of government
+
+A **boundary** can isolate a disturbance while letting a service through. A **barrier** prevents the passage in question. A **service union** can carry a letter or a passenger across jurisdictions. A **power union** can decide the affairs of the correspondents. Check where control of the service ends and who can still act independently. Customs cooperation, economic union and political union have different tests. 〔c01, c03〕
+
+**Devolution** makes a decision local. Administrative subdivision may simply make the centre more efficient at deciding it. Under the **Law of Increasing Peripheral Neglect**, attention at the edge competes with all the other concerns of a distant capital. What would the district do first if it became a centre in its own right? Distance here is a clue to priorities. The inverse-square analogy supplies no measured rate of neglect. Contrast the inward attraction of people to the city in Carey with the outward reach of the government. A new road can intensify the first while the neglected district remains last in the order of public business. The development book credits Prebisch on neglect. The 1978 collection also contains a first-person claim to a formulation. Leave priority open. 〔c02, c03, c05, c06〕
+
 ### Three questions that the word union obscures
 
 **What was legally and economically joined?** In the 1949 terminology a customs union fuses economies across continuing political jurisdictions by agreement. Trace internal circulation, external duties, commercial treaties, revenue sharing and enforcement. Money and common administrative organs can be convenient without being constitutive. A unified territory created by a domestic law has a different history. 〔c01〕
@@ -67,7 +104,7 @@ Internal democracy asks whether a particular person can obtain attention without
 
 ### Visibility and the inconvenient uses of authority
 
-**Translucency** concerns the ordinary person's capacity to comprehend the relations of the community. Contraction to Uninstrumented Visibility brings the territory of action within reach of available talent. Dividing an office into departments need not do this. A complete little unit may need a market and a meeting place, control of its work and revenue, people of differing abilities and a visible place to take a grievance. The relevant combination depends on the function. 〔c02, c04, c05〕
+In the **translucent society**, the test of **translucency** is the ordinary person’s ability to comprehend the relations of the community. **Contraction to Uninstrumented Visibility** (CUV) brings the territory of action within reach of available talent. Dividing an office into departments need not do this. A complete little unit may need a market and a meeting place, control of its work and revenue, people of differing abilities and a visible place to take a grievance. The relevant combination depends on the function. 〔c02, c04, c05〕
 
 Visibility alone decides little about the distribution of authority. The development proposal concentrates economic command in the small unit to accumulate capital. The university argument takes questions of truth out of governmental jurisdiction altogether. An enlarged university that refuses to divide may still need an efficient single executive for administration. The concession there is a means of giving the scholar back his time. The accompanying demand for a hearing makes the executive answerable for its particular acts. 〔c02, c07, c04〕
 
@@ -77,9 +114,25 @@ The **convivial** function supplies opportunities to enjoy company for its own s
 
 ### An increase in output, an increase in necessity
 
-Separate **power commodities**, supporting the collective apparatus, from personal consumption. In the latter subtract biological requirements, culturally imposed necessities and the **density commodities** the person must acquire under present technical conditions. The proposed **luxometer** compares the remaining margin across dates. The *Aspirin Standard* mocks taking increased expenditure on a remedy as evidence of an improved condition. Recovery from a headache is valuable. Having to recover from one every day is a peculiar improvement over never having had it. 〔c03, c06〕
+Separate **power commodities**, supporting the collective apparatus, from personal consumption. Then examine what the person buys. The *Aspirin Standard* mocks taking increased expenditure on a remedy as evidence of an improved condition. Recovery from a headache is valuable. Having to recover from one every day is a peculiar improvement over never having had it. 〔c03, c06〕
 
 The classifications vary across the essays. The earlier political book includes traffic lights among density goods and separates **progress commodities**, including improvements made necessary by other improvements and unwanted accompaniments to wanted products. The later living-standard calculation separates collective traffic services from the motorist's own imposed purchases. Choose the account appropriate to the argument. Charging the same burden under both headings would exaggerate the very error the calculation is meant to disclose. 〔c03, c06〕
+
+### Density Commodities
+
+Ask what a person would have to replace if the purchase disappeared. Food answers a biological need. The form in which it is socially acceptable answers a cultural one. A second pair of shoes worn out by the additional walk to work answers a technological necessity created by the arrangement of the town. Classify the use at a specified place and date. A single car can furnish both compulsory commuting and the pleasure of a Sunday drive. Counting its entire price twice would give an expensive Sunday. 〔c06〕
+
+### Luxometer
+
+Take comparable personal consumption per head at two dates. The **lux** is a proposed unit of consumption above subsistence. In compact accounting notation for the argument,
+
+**Margin above subsistence = personal consumption − biological necessities − cultural necessities − density commodities.**
+
+In this editorial illustration, let consumption rise from 100 to 150 in comparable units. If the three deductions change from 30, 20 and 10 to 30, 25 and 65, the margin falls from 40 to 30. Without a defensible breakdown the direction remains open. Do [fewer purchases](clusters/c06-overdeveloped-nations.md#when-a-falling-sale-can-be-an-improvement) reflect release from an obligation or inability to meet it? When the increments of necessity overtake the increments of consumption, examine whether another complete community could restore the gain. 〔c06〕
+
+### Comparisons and size cycles
+
+Compare economies at corresponding stages. A small dependent supplier may be less resilient than a developed large economy. Independence of adjustment matters among mature units. Across time, check whether the starting year was itself a trough induced by the change being praised. The addition to total output, the return on the last increment and the consumer's disposable margin can move in different directions. 〔c02, c03, c06〕
 
 **Size cycles** require more than a succession of rising costs. Trace the local oscillation, transmission through a wider market, the initial effectiveness of control, the expansion thereby enabled and the eventual incapacity of control to encompass the result. If only an ordinary fluctuation has been shown, the later mechanism remains unestablished. Compare the public budget over time. Can it still redirect activity or has it become a passive registration of commitments? A balance at a higher level of compulsory expenditure can record shrinking choice. 〔c06〕
 
@@ -100,6 +153,8 @@ The classifications vary across the essays. The earlier political book includes 
 ## §5 Where to press an objection
 
 When two people agree on the facts, state the incompatible inferences precisely. Concede the critic's correction to a biography, figure or institutional description. Does the objection to the site, source of income or seat of command survive? If the correction supplies a missing support, change the result. An original diagnosis is no reason to keep predicting the difficulty after its cause has been removed. 〔c05, c07〕
+
+**Hierarchy of principles.** Require the principle allegedly violated and the competing obligation it would displace. Survival can outrank property. A faculty can recommend, an executive appoint, and neither can decide a scientific question by authority. Distinguish the jurisdiction actually granted from the argument for changing it. The person who objects to an appointment may owe the appointee an opportunity to demonstrate the defect. The order of principles and the order of officials can run in opposite directions. 〔c04〕
 
 A refusal of one alternative need not imply acceptance of the other. Declining to forbid a demonstration leaves room to decline formal endorsement. Opposing the consolidation of schools leaves open a common library. The latter is an illustrative application. It requires evidence about journeys, access and the independent life of the colleges. 〔c04, c05〕
 

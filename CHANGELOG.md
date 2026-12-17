@@ -13,9 +13,13 @@ All notable changes to this project are documented here.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project follows [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
-## [Unreleased]
+## Git tag 1.0 — 2026-12-17
 
-### 2026-12-17
+- Added the [judgment index](transworld-identity/concept-review.md#judgment-index), analytic distinctions in the standing framework and source-linked cases across all six works.
+- Restored the two population fractions, Pressureville comparisons, density accounting, the luxometer and the separate freedoms from issues and from government. Recorded the inconsistent powers of velocity in the printed traffic argument.
+- The requested Git tag identifies this snapshot. The historical 1.0.0 entry below describes the September artifact.
+
+### Earlier on 2026-12-17
 
 - Reworked the core, methods, voice and six work modules against selected source passages. Added conditions, opposing cases and distinct replies to critics.
 - Separated historical calibration from everyday reading. Preserved earlier evidence under [transworld-identity](transworld-identity/), with a [word and loading comparison](transworld-identity/allocation.md).

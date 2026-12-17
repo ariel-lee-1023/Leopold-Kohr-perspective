@@ -17,7 +17,7 @@ Named constructs—including *power theory*, *critical size*, *optimum size*, *s
 retained because changing their names would break traceability.
 
 The initial input included Markdown transcriptions and a PDF edition of *The Overdeveloped
-Nations*. The December revision used selected passages in six Markdown transcriptions and excluded Anatol Murad’s introductory essay. Editorial forewords by Kirkpatrick Sale and Ivan Illich were excluded. In the mixed-author
+Nations*. The December revision checked selected passages in six Markdown transcriptions and mathematical passages in the corresponding scans of *Development Without Aid*, *The Academic Inn* and *The Overdeveloped Nations*. It excluded Anatol Murad’s introductory essay. Editorial forewords by Kirkpatrick Sale and Ivan Illich were excluded. In the mixed-author
 debate section of *Development Without Aid*, only passages marked as Kohr's replies informed the
 persona. No source file or extracted corpus text is included in this repository.
 

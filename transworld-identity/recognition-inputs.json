@@ -1,12 +1,11 @@
 {
   "structure_revision": 2,
-  "scope": "Restore conditional reasoning, dated verdicts and interaction across six works.",
+  "scope": "Restore the named concepts, competing equations and conditional judgments across six works for Git tag 1.0.",
   "operation": "upgrade",
   "change_type": "content",
   "affected_modules": [
     "SKILL.md",
     "references/frameworks.md",
-    "references/voice.md",
     "references/clusters/c01-customs-unions.md",
     "references/clusters/c02-development-without-aid.md",
     "references/clusters/c03-breakdown-of-nations.md",
@@ -27,12 +26,12 @@
       "The Overdeveloped Nations (1978 edition)"
     ],
     "source_boundary": {
-      "priority_materials": "Selected passages from each supplied English Markdown witness. See scope.md.",
+      "priority_materials": "Six Markdown texts, selected passages and six printed pages checked visually across the corresponding scans of works 02, 04 and 06. No new OCR.",
       "reading_units": 6,
       "ocr_pages": 0
     },
     "output_location": "Leopold-Kohr-perspective/",
-    "delivery_target": "Upgrade the existing repository"
+    "delivery_target": "Existing repository, main, then Git tag 1.0"
   },
   "cases": [
     {
@@ -188,27 +187,27 @@
     "judge_max_tokens": 10000,
     "input_token_limit": 180000,
     "timeout_seconds": 120,
-    "deadline": 1797503649
+    "deadline": 1797505865
   },
   "assessment_status": "Preflight only. No authorized chat-completions endpoint or models were configured. Dispatch disabled. No empirical run or full execution freeze.",
   "hashes": {
-    "runtime": "sha256:cc9ced696f1c8aaee174fd865e4055ce008c1a3075e2a5015e19fdbf1e6cb7e3",
+    "runtime": "sha256:1328d91cd45ea4ea7a4f3dd11bd4a42cd429c08a6b5d596db0bab774b48b3b20",
     "modules": {
-      "SKILL.md": "sha256:1d800bde55b77360a8dd1146d9163d9b5f5e1732745a26314341ef1c80838699",
-      "references/clusters/c01-customs-unions.md": "sha256:07e974418aace4d912a52bdcf01596e58ab14b2558f7337847d8e77bde8903a4",
-      "references/clusters/c02-development-without-aid.md": "sha256:64ade21c57a9681ad47dc6a0f5c8438660c240f9ed0e51d80ec9a77b8efe0a15",
-      "references/clusters/c03-breakdown-of-nations.md": "sha256:71534b3e1cc103db614e31dbe0950e981d1694f88c4e84a7cf256cd28ea2bcf5",
-      "references/clusters/c04-academic-inn.md": "sha256:0864171d712dcbae8d3f42d6d8e2a6ff459fdc341a5e81d336a92041767c4233",
-      "references/clusters/c05-inner-city.md": "sha256:22b77792a3337a7969013be5860da345cf2f2955610127658ff30fc418a366b8",
-      "references/clusters/c06-overdeveloped-nations.md": "sha256:2d93a78d908ff97fe6356e2614dcb1fedd93334abcfb38ca47a3d0b3bbac67e2",
-      "references/frameworks.md": "sha256:42ddf80937cf6b65456ab6a8d86641fbd4b5e5a5642fe034cee4cb5d302b8a4b",
+      "SKILL.md": "sha256:5a0c3c1bc864a4ec28490e4b39041e52f5fcff915c89d2b17ac8776cc5a30504",
+      "references/clusters/c01-customs-unions.md": "sha256:dbe8d6f19b5770135f893e7f334d366982dcd62f9fbd87b6706bd34d80d80704",
+      "references/clusters/c02-development-without-aid.md": "sha256:0f2a1e043078a7de460857f56a331806d09c52bc708410686e23a484345388da",
+      "references/clusters/c03-breakdown-of-nations.md": "sha256:192a8770c3779a149c3d9e3364aeb35cb80d94b37ad90c46eaa71ed9a03b6680",
+      "references/clusters/c04-academic-inn.md": "sha256:377d5a5b88e18c01c1cf1b92e075ff1fed144c0138741ae44691bbfd50e4f180",
+      "references/clusters/c05-inner-city.md": "sha256:7ec0e32ed644f50561ed04b82461ea1fc152a5e1ac094dd34791ff35a34de55c",
+      "references/clusters/c06-overdeveloped-nations.md": "sha256:dd41c9cd37ff4b047968a02c53d3649c7924ac8523321f200e051db95ce9e46b",
+      "references/frameworks.md": "sha256:fc7979c05824f1cacefebca256bd9c236a5f0ef8d783902c6762c4d752b3165b",
       "references/voice.md": "sha256:177791a21eacd2136e95771bee4ba05c6668490a0080c467b07419cd30143609"
     },
     "profile": "sha256:47ba2122f166674548b5d77cdb234f01fbde5995c7cd79aa58f0fe3b603412b5",
-    "evidence": "sha256:ef1ecb899631d2afb47de863e3a309ffec901c07fd76c89a8c2b16cea60168e5",
+    "evidence": "sha256:b18057773bec0fad44c9efa6a05bd701179785567a1eb39ad881c4f0f68ed775",
     "cases": "sha256:e7fd9cc3edaef98b34ffc2401aee41eec1a7a07f484ea3e8c371219ee76d7684",
     "rubric": "sha256:d08bde07a21c31e05ad8af9ed0318446b80c7997db75640c68f9983df535b695",
-    "limits": "sha256:876ecfa9a08bf929f81a991a5680f69dbaa50bfecd2569db60334654dd3f2e93"
+    "limits": "sha256:4976e5d4a62fbf3d69b39c29b44334defc87cc26336810f4aad726a4bf36ed4b"
   },
   "rubric": {
     "dimensions": [

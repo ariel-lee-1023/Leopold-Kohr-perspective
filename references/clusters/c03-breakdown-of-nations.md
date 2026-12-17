@@ -20,6 +20,14 @@ Marx's mode of production explains a great deal within an epoch. What explains t
 
 > Lines 103–163, 178–231, 243–312, 330–386 · I–II, especially II.3–8.
 
+## The law of diminishing sensitivity
+
+A statistician may venture a remarkably definite forecast of the number of offences in a city next month. Which citizen has he thereby convicted? The regularity claimed for the aggregate leaves a question of choice for the particular person.
+
+The **law of diminishing sensitivity** has a disturbing resemblance to diminishing utility. With each additional helping, the pleasure of the diner declines. With each repetition of an offence, what declines? The perpetrator can feel successively less guilt and the spectators less shock. At the extreme the former takes a craftsman's pride in the procedure. A mentality offered as the original explanation may itself have developed in the course of repetition. The number of occasions, the power to continue and the subsequent deadening of feeling are three different parts of the explanation.
+
+> Lines 253–271 · II, crime and the psychology of repetition.
+
 ## Divide the contestants, the grievance and even the week
 
 Whether Alsace belongs to France or Germany is a question kept alive by the existence of France and Germany as rival claimants. A different division of the continent allows Alsace to belong to the Alsatians. A frontier commission choosing the juster of the two large claimants leaves both claimants in business.
@@ -33,6 +41,16 @@ A tyrant in Bavaria could be a calamity to a Bavarian. The political question is
 There is even a lower danger. A little group fighting for collective survival can close ranks so tightly against an ostracized member as to be an enormous power in relation to him. More room, more variety and a degree of growth may give him his first chance to exist as an individual. The relevant denominator has changed from a neighbouring state to one isolated person.
 
 > Lines 290, 352–372, 410–446, 505–529, 1439 · II notes, III–IV and afterword notes.
+
+## Who gained from the division?
+
+The **size theory of social misery** connects the production of power with the possibility of using it. Density, integration and increasing speed can be both consequences of numerical growth within a given area and sources of further effective enlargement. To hold a growing force in check one may enlarge the police or reduce the force to be policed. The first solution repeats the question at the level of the police.
+
+Sovereignty, unlike the population, does not double at the next census. Divided equally among N inhabitants, an individual's nominal portion is 1/N. The practical question is whether he can still trouble an office without organizing a multitude. A written liberty has a particularly useful ally in an authority too weak to interfere. The power of neighbours over a solitary dissenter requires a separate reckoning.
+
+A conqueror finds small administrative districts exceedingly convenient. **Devolution** requires that the people in them can decide something the conqueror would have liked to decide himself. Who instructs the delegate? Which affairs actually cease to come before the superior office? That office may require overwhelming strength within a very narrow competence.
+
+> Lines 253, 286–290, 719–723, 1203–1215, 1241 · II, VI and IX.
 
 ## Why a political frontier sometimes fails to divide anything
 
@@ -58,7 +76,7 @@ The change can be heard in the grammar of public life. Who acts, and who is coun
 
 A majority within the country can also be a minority in the place governed. The republican North could outvote the monarchists of southern Italy in the national count. Why should the democratic right of the South to prefer a monarchy settle nothing about the institutions under which the South lives? External democracy extends the choice to the boundaries within which majorities are formed. Switzerland's cantons offer more possibilities for differing than would three consolidated linguistic provinces.
 
-The same freedom includes a rather neglected liberty to have no opinion on the great issue of the evening. One region's absorbing quarrel need not occupy every dinner table in another. An artist might even paint a picture with no bearing on the political crisis whatever. Three distinct advantages for culture enter here.
+An artist can exercise his [freedom from issues](#freedom-from-issues) even in the choice of a subject. Division offers three further advantages for culture.
 
 * Jealousy and ambition remain available. A prince who cannot conquer the neighbouring principality may still try to surpass its theatre or employ a better painter. Division alters the outlets for an unamiable passion.
 * A smaller burden of keeping the machinery of society in operation leaves time to make things valuable chiefly for the pleasure of making and contemplating them.
@@ -67,6 +85,32 @@ The same freedom includes a rather neglected liberty to have no opinion on the g
 A town must be large enough to afford differences, skilled occupations and the leisure to cultivate them. Even what can be surveyed at one view changes with technical means. The suggestion of eight or ten million under modern conditions of survey is tentative. Protection, cultural variety and the possibility of government place different demands on numbers. They confer no perpetual title to independence on a particular census figure.
 
 > Lines 685–759, 797–835, 843–896, 1148 · VI–VII.
+
+## Freedom from Issues
+
+How is one to build a house if one must first settle a quarrel between two schools of architecture, two conceptions of society and, quite possibly, two hemispheres? A teacher has to locate his position in a pedagogical battle. An artist has to explain why he painted a picture with nothing whatever to say about the crisis. The professor who has served the truth begins to suspect that he has neglected his public duties.
+
+There is a physical side to this intellectual affliction. Put minds close enough together and they will conduct an excitement which hardly any of them originated. The springs of the old mattress were so obligingly connected that a movement at one end depressed a sleeper at the other. A remote quarrel travels from the frontier to the lunch table and from the lunch table to bed. A man may enjoy the fullest liberty of stating his position and have lost the liberty of doing without one.
+
+A multitude of boundaries interrupts the transmission. A locality has preoccupations of its own which absorb the shock and which, in their turn, have difficulty disturbing the next province. A death at one's door may cause the keenest grief. The saving consists in being spared a permanent, anonymous bereavement over everybody's dead. Grief can once more have an occasion and an end.
+
+In a neighbourhood a disagreeable man can be disliked for the considerable personal contribution he has made to the result. A delightful man may be loved without an examination of his patriotism. The advantage extends far beyond a quiet evening. It restores the acquaintance on which a personal judgment can be based.
+
+A common peril can demand a temporary military alliance. The test comes with the peace. Britain could dismiss its wonderfully united wartime administration and recover the considerable democratic pleasure of party disagreement. A people able to afford some governmental bungling can afford some private freedom.
+
+> Lines 753–759, 771 · VI.7–8, Freedom from Issues and the qualification concerning crisis.
+
+## Where a second factory ought to begin
+
+Compare a mature large economy with Switzerland at maturity. Choosing Haiti at a quite different stage makes an excellent demonstration of the advantages of maturity. There is a corresponding trick with dates. A recovery from the miseries of nineteenth-century concentration can be credited to the twentieth century without proving an advance over the conditions preceding concentration.
+
+Aggregate product can keep rising while the returns to successive additions of effort diminish. Under the **law of diminishing productivity**, the last possible article from a plant may be the most expensive article in the shop. A second mechanically independent plant can begin again with the productive early increments. A second owner can restore competition as well. Division of labour within a factory explains economies often credited to the size of the concern. Railways and steel have unusually large equipment requirements. No single workshop size follows.
+
+Redistributing the income after its accumulation leaves the productive concentration to do the same work again. Dividing the sources of production changes the original distribution of power.
+
+A retailer, a wholesaler and the maker of a rare article need markets of different radii. The same frontier can be a **boundary** to political power without being a **barrier** to all three. A sleeping car can continue across it. A **service union** makes the journey continuous. A **power union** gives a common master to people who could have continued to manage their separate affairs.
+
+> Lines 1017–1021, 1039–1065, 1077–1089, 1102–1110 · VIII.
 
 ## How strong ought a federal government to be?
 

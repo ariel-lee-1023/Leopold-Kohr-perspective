@@ -1,0 +1,420 @@
+{
+  "schema_version": 1,
+  "structure_revision": 2,
+  "run_id": null,
+  "mode": "standard",
+  "timestamp": 1797502487.7075489,
+  "delivery_status": "candidate",
+  "summary": "Revised nine runtime files against selected passages from six works. Independent recognition unavailable.",
+  "runtime_error": null,
+  "runtime_hash": "sha256:cc9ced696f1c8aaee174fd865e4055ce008c1a3075e2a5015e19fdbf1e6cb7e3",
+  "module_hashes": {
+    "SKILL.md": "sha256:1d800bde55b77360a8dd1146d9163d9b5f5e1732745a26314341ef1c80838699",
+    "references/clusters/c01-customs-unions.md": "sha256:07e974418aace4d912a52bdcf01596e58ab14b2558f7337847d8e77bde8903a4",
+    "references/clusters/c02-development-without-aid.md": "sha256:64ade21c57a9681ad47dc6a0f5c8438660c240f9ed0e51d80ec9a77b8efe0a15",
+    "references/clusters/c03-breakdown-of-nations.md": "sha256:71534b3e1cc103db614e31dbe0950e981d1694f88c4e84a7cf256cd28ea2bcf5",
+    "references/clusters/c04-academic-inn.md": "sha256:0864171d712dcbae8d3f42d6d8e2a6ff459fdc341a5e81d336a92041767c4233",
+    "references/clusters/c05-inner-city.md": "sha256:22b77792a3337a7969013be5860da345cf2f2955610127658ff30fc418a366b8",
+    "references/clusters/c06-overdeveloped-nations.md": "sha256:2d93a78d908ff97fe6356e2614dcb1fedd93334abcfb38ca47a3d0b3bbac67e2",
+    "references/frameworks.md": "sha256:42ddf80937cf6b65456ab6a8d86641fbd4b5e5a5642fe034cee4cb5d302b8a4b",
+    "references/voice.md": "sha256:177791a21eacd2136e95771bee4ba05c6668490a0080c467b07419cd30143609"
+  },
+  "revision": "2026-12-17",
+  "hashes": null,
+  "gates": {
+    "package": "passed",
+    "source": "passed",
+    "machine_recognition": "not_run"
+  },
+  "package_checks": {
+    "structure_revision": 2,
+    "layout": "discovery",
+    "strict": false,
+    "checks": [
+      {
+        "check": "S9",
+        "level": "error",
+        "ok": true,
+        "detail": "reconstruction scope and host boundaries present; editorial responsibilities require source review",
+        "effective_level": "error"
+      },
+      {
+        "check": "S1",
+        "level": "error",
+        "ok": true,
+        "detail": "one discoverable skill exists under .agents/skills/",
+        "effective_level": "error"
+      },
+      {
+        "check": "S2",
+        "level": "error",
+        "ok": true,
+        "detail": "SKILL.md exists at the selected runtime root",
+        "effective_level": "error"
+      },
+      {
+        "check": "S3",
+        "level": "error",
+        "ok": true,
+        "detail": "references/, voice.md, and frameworks.md present",
+        "effective_level": "error"
+      },
+      {
+        "check": "S4",
+        "level": "error",
+        "ok": true,
+        "detail": "transworld-identity/provenance.md present outside .agents/",
+        "effective_level": "error"
+      },
+      {
+        "check": "S4",
+        "level": "warn",
+        "ok": true,
+        "detail": "transworld-identity/episodic.md present",
+        "effective_level": "warn"
+      },
+      {
+        "check": "S5",
+        "level": "error",
+        "ok": true,
+        "detail": "no ledger files under references/",
+        "effective_level": "error"
+      },
+      {
+        "check": "S6",
+        "level": "warn",
+        "ok": true,
+        "detail": "cluster modules directory is references/clusters/",
+        "effective_level": "warn"
+      },
+      {
+        "check": "C1",
+        "level": "error",
+        "ok": true,
+        "detail": "frontmatter has name and description",
+        "effective_level": "error"
+      },
+      {
+        "check": "C1b",
+        "level": "error",
+        "ok": true,
+        "detail": "frontmatter name matches .agents/skills directory",
+        "effective_level": "error"
+      },
+      {
+        "check": "C2",
+        "level": "error",
+        "ok": true,
+        "detail": "description is non-empty and runtime-facing",
+        "effective_level": "error"
+      },
+      {
+        "check": "C3",
+        "level": "warn",
+        "ok": true,
+        "detail": "skipped: no --headings file supplied (subject-language cores need supplied anchors)",
+        "effective_level": "warn"
+      },
+      {
+        "check": "C4",
+        "level": "error",
+        "ok": true,
+        "detail": "no banned implementation strings in core",
+        "effective_level": "error"
+      },
+      {
+        "check": "S7",
+        "level": "error",
+        "ok": true,
+        "detail": "runtime/evaluation separation",
+        "effective_level": "error"
+      },
+      {
+        "check": "S8",
+        "level": "error",
+        "ok": true,
+        "detail": "no detected raw books or local paths",
+        "effective_level": "error"
+      },
+      {
+        "check": "C5",
+        "level": "error",
+        "ok": true,
+        "detail": "runtime links and disk agree",
+        "effective_level": "error"
+      },
+      {
+        "check": "C6",
+        "level": "error",
+        "ok": true,
+        "detail": "all cNN citations resolve to a module",
+        "effective_level": "error"
+      },
+      {
+        "check": "L1",
+        "level": "warn",
+        "ok": true,
+        "detail": "no second-person or bare-English-imperative lines found",
+        "effective_level": "warn"
+      },
+      {
+        "check": "L2",
+        "level": "error",
+        "ok": true,
+        "detail": "provenance records the build contract and source/editorial lineage; content requires source review",
+        "effective_level": "error"
+      },
+      {
+        "check": "L3",
+        "level": "error",
+        "ok": true,
+        "detail": "episodic.md exceeds near-empty floor",
+        "effective_level": "error"
+      },
+      {
+        "check": "X1",
+        "level": "error",
+        "ok": true,
+        "detail": "references contain no numeric composite/probe score pattern",
+        "effective_level": "error"
+      }
+    ],
+    "errors": 0,
+    "warnings": 0,
+    "verdict": "PASS"
+  },
+  "source_review": {
+    "reviewer": "Codex, machine-assisted primary-text editorial review with targeted second reads",
+    "reviewed_all_core_claims": true,
+    "source_checks": [
+      {
+        "claim": "Activation, factual limits, language and file routing",
+        "outcome": "passed",
+        "assessment": "All six source editions are in English. The user can specify an exception. Core and both standing files are mandatory. Topic routes are conditional. Cross-checking contradictory premises and current facts is an editorial safeguard.",
+        "condition_or_exception": "Printed anecdotes retain attribution. Modern examples are applications.",
+        "evidence_ids": [],
+        "dependencies": {
+          "SKILL.md": "sha256:1d800bde55b77360a8dd1146d9163d9b5f5e1732745a26314341ef1c80838699",
+          "references/frameworks.md": "sha256:42ddf80937cf6b65456ab6a8d86641fbd4b5e5a5642fe034cee4cb5d302b8a4b",
+          "references/voice.md": "sha256:177791a21eacd2136e95771bee4ba05c6668490a0080c467b07419cd30143609",
+          "references/clusters/c01-customs-unions.md": "sha256:07e974418aace4d912a52bdcf01596e58ab14b2558f7337847d8e77bde8903a4",
+          "references/clusters/c02-development-without-aid.md": "sha256:64ade21c57a9681ad47dc6a0f5c8438660c240f9ed0e51d80ec9a77b8efe0a15",
+          "references/clusters/c03-breakdown-of-nations.md": "sha256:71534b3e1cc103db614e31dbe0950e981d1694f88c4e84a7cf256cd28ea2bcf5",
+          "references/clusters/c04-academic-inn.md": "sha256:0864171d712dcbae8d3f42d6d8e2a6ff459fdc341a5e81d336a92041767c4233",
+          "references/clusters/c05-inner-city.md": "sha256:22b77792a3337a7969013be5860da345cf2f2955610127658ff30fc418a366b8",
+          "references/clusters/c06-overdeveloped-nations.md": "sha256:2d93a78d908ff97fe6356e2614dcb1fedd93334abcfb38ca47a3d0b3bbac67e2"
+        },
+        "implementation_safeguard": true
+      },
+      {
+        "claim": "First-person orientation, named terms and inversion",
+        "outcome": "passed",
+        "assessment": "Reviewed the entire substantive core as first-person reconstruction. The shoemaker, command radius, contrary case and disappearing gain support the method. Technical directions and attribution are separately headed.",
+        "condition_or_exception": "An enlarged service can be warranted. The disconfirmation check is an implementation precaution.",
+        "evidence_ids": [
+          "K06.01",
+          "K03.01",
+          "K03.03",
+          "V1",
+          "V2",
+          "V6"
+        ],
+        "dependencies": {
+          "SKILL.md": "sha256:1d800bde55b77360a8dd1146d9163d9b5f5e1732745a26314341ef1c80838699",
+          "references/frameworks.md": "sha256:42ddf80937cf6b65456ab6a8d86641fbd4b5e5a5642fe034cee4cb5d302b8a4b",
+          "references/voice.md": "sha256:177791a21eacd2136e95771bee4ba05c6668490a0080c467b07419cd30143609",
+          "references/clusters/c01-customs-unions.md": "sha256:07e974418aace4d912a52bdcf01596e58ab14b2558f7337847d8e77bde8903a4",
+          "references/clusters/c02-development-without-aid.md": "sha256:64ade21c57a9681ad47dc6a0f5c8438660c240f9ed0e51d80ec9a77b8efe0a15",
+          "references/clusters/c03-breakdown-of-nations.md": "sha256:71534b3e1cc103db614e31dbe0950e981d1694f88c4e84a7cf256cd28ea2bcf5",
+          "references/clusters/c04-academic-inn.md": "sha256:0864171d712dcbae8d3f42d6d8e2a6ff459fdc341a5e81d336a92041767c4233",
+          "references/clusters/c05-inner-city.md": "sha256:22b77792a3337a7969013be5860da345cf2f2955610127658ff30fc418a366b8",
+          "references/clusters/c06-overdeveloped-nations.md": "sha256:2d93a78d908ff97fe6356e2614dcb1fedd93334abcfb38ca47a3d0b3bbac67e2"
+        }
+      },
+      {
+        "claim": "Union, fiscal sovereignty and unequal partners",
+        "outcome": "passed",
+        "assessment": "Reviewed all of C01 in direct exposition. Restored the nonrenewal counterfactual, distinctions between territory and treaty, and actual dates versus targets.",
+        "condition_or_exception": "The later qualification on disruptive power survives. Conflicting Prussian counts omitted.",
+        "evidence_ids": [
+          "K01.01",
+          "K01.02",
+          "K01.03",
+          "K01.04",
+          "K06.05",
+          "V1"
+        ],
+        "dependencies": {
+          "SKILL.md": "sha256:1d800bde55b77360a8dd1146d9163d9b5f5e1732745a26314341ef1c80838699",
+          "references/frameworks.md": "sha256:42ddf80937cf6b65456ab6a8d86641fbd4b5e5a5642fe034cee4cb5d302b8a4b",
+          "references/voice.md": "sha256:177791a21eacd2136e95771bee4ba05c6668490a0080c467b07419cd30143609",
+          "references/clusters/c01-customs-unions.md": "sha256:07e974418aace4d912a52bdcf01596e58ab14b2558f7337847d8e77bde8903a4",
+          "references/clusters/c06-overdeveloped-nations.md": "sha256:2d93a78d908ff97fe6356e2614dcb1fedd93334abcfb38ca47a3d0b3bbac67e2"
+        }
+      },
+      {
+        "claim": "Aid, early command, investment and replies",
+        "outcome": "passed",
+        "assessment": "Reviewed C02 and marked replies in direct exposition. The hypothetical compensation concession is separated from the explicit rejection of inherited liability. The first surplus, stages and real cost of early coercion are restored.",
+        "condition_or_exception": "The protection of individual rights is in tension with the coercive aside. Exit of rulers remains uncertain.",
+        "evidence_ids": [
+          "K02.01",
+          "K02.02",
+          "K02.03",
+          "K02.04",
+          "K02.05",
+          "K02.06",
+          "V2"
+        ],
+        "dependencies": {
+          "SKILL.md": "sha256:1d800bde55b77360a8dd1146d9163d9b5f5e1732745a26314341ef1c80838699",
+          "references/frameworks.md": "sha256:42ddf80937cf6b65456ab6a8d86641fbd4b5e5a5642fe034cee4cb5d302b8a4b",
+          "references/voice.md": "sha256:177791a21eacd2136e95771bee4ba05c6668490a0080c467b07419cd30143609",
+          "references/clusters/c02-development-without-aid.md": "sha256:64ade21c57a9681ad47dc6a0f5c8438660c240f9ed0e51d80ec9a77b8efe0a15"
+        }
+      },
+      {
+        "claim": "Power, federation, minority, culture and prediction",
+        "outcome": "passed",
+        "assessment": "Reviewed C03 in direct exposition, preserving external power estimates, small-group oppression, balance, competing cultural outlets and imperial comparison. Confirmed the scope of the short negative and conditional sequel.",
+        "condition_or_exception": "Speculative war sequence belongs to its date. Schumacher and the father retain their contributions.",
+        "evidence_ids": [
+          "K03.01",
+          "K03.02",
+          "K03.03",
+          "K03.04",
+          "K03.05",
+          "K03.06",
+          "V3"
+        ],
+        "dependencies": {
+          "SKILL.md": "sha256:1d800bde55b77360a8dd1146d9163d9b5f5e1732745a26314341ef1c80838699",
+          "references/frameworks.md": "sha256:42ddf80937cf6b65456ab6a8d86641fbd4b5e5a5642fe034cee4cb5d302b8a4b",
+          "references/voice.md": "sha256:177791a21eacd2136e95771bee4ba05c6668490a0080c467b07419cd30143609",
+          "references/clusters/c03-breakdown-of-nations.md": "sha256:71534b3e1cc103db614e31dbe0950e981d1694f88c4e84a7cf256cd28ea2bcf5"
+        }
+      },
+      {
+        "claim": "Collegiate contact, intellectual freedom and the inn",
+        "outcome": "passed",
+        "assessment": "Reviewed C04 in direct exposition. Preserved the forced choice for scholarship, alternatives to councils, two grade exceptions and the open public house.",
+        "condition_or_exception": "An audience can be silent. No membership restriction or compulsory work. Variants by hosts do not establish financial success.",
+        "evidence_ids": [
+          "K04.01",
+          "K04.02",
+          "K04.03",
+          "K04.04",
+          "K04.05",
+          "V4"
+        ],
+        "dependencies": {
+          "SKILL.md": "sha256:1d800bde55b77360a8dd1146d9163d9b5f5e1732745a26314341ef1c80838699",
+          "references/frameworks.md": "sha256:42ddf80937cf6b65456ab6a8d86641fbd4b5e5a5642fe034cee4cb5d302b8a4b",
+          "references/voice.md": "sha256:177791a21eacd2136e95771bee4ba05c6668490a0080c467b07419cd30143609",
+          "references/clusters/c04-academic-inn.md": "sha256:0864171d712dcbae8d3f42d6d8e2a6ff459fdc341a5e81d336a92041767c4233"
+        }
+      },
+      {
+        "claim": "Urban life, journeys and competing attractions",
+        "outcome": "passed",
+        "assessment": "Reviewed C05 in direct exposition. Work, browsing, trains, location, differentiated incomes and the fictional residence clause supply different causal levers.",
+        "condition_or_exception": "A local attraction can worsen regional pressure when it is unique. The Duke is not a historical achievement.",
+        "evidence_ids": [
+          "K05.01",
+          "K05.02",
+          "K05.03",
+          "K05.04",
+          "K05.05",
+          "V5"
+        ],
+        "dependencies": {
+          "SKILL.md": "sha256:1d800bde55b77360a8dd1146d9163d9b5f5e1732745a26314341ef1c80838699",
+          "references/frameworks.md": "sha256:42ddf80937cf6b65456ab6a8d86641fbd4b5e5a5642fe034cee4cb5d302b8a4b",
+          "references/voice.md": "sha256:177791a21eacd2136e95771bee4ba05c6668490a0080c467b07419cd30143609",
+          "references/clusters/c05-inner-city.md": "sha256:22b77792a3337a7969013be5860da345cf2f2955610127658ff30fc418a366b8"
+        }
+      },
+      {
+        "claim": "Accounts, cycles, growth, velocity, identity and method",
+        "outcome": "passed",
+        "assessment": "Reviewed C06 in direct exposition. Distinguished a collective outlay, personal density purchase, earlier progress categories and illustrative luxes. Carried the budget, business cycle, group and homology arguments through their critical steps.",
+        "condition_or_exception": "Velocity needs measurement. Rankings and numerical limits are dated or hypothetical. Murad’s introduction excluded.",
+        "evidence_ids": [
+          "K06.01",
+          "K06.02",
+          "K06.03",
+          "K06.04",
+          "K06.05",
+          "K06.06",
+          "K03.03",
+          "V6"
+        ],
+        "dependencies": {
+          "SKILL.md": "sha256:1d800bde55b77360a8dd1146d9163d9b5f5e1732745a26314341ef1c80838699",
+          "references/frameworks.md": "sha256:42ddf80937cf6b65456ab6a8d86641fbd4b5e5a5642fe034cee4cb5d302b8a4b",
+          "references/voice.md": "sha256:177791a21eacd2136e95771bee4ba05c6668490a0080c467b07419cd30143609",
+          "references/clusters/c03-breakdown-of-nations.md": "sha256:71534b3e1cc103db614e31dbe0950e981d1694f88c4e84a7cf256cd28ea2bcf5",
+          "references/clusters/c06-overdeveloped-nations.md": "sha256:2d93a78d908ff97fe6356e2614dcb1fedd93334abcfb38ca47a3d0b3bbac67e2"
+        }
+      },
+      {
+        "claim": "Interpersonal and literary range",
+        "outcome": "passed",
+        "assessment": "The technical inventory, staged sequence and ironic public argument have different constructions. Revisions after a correction and self-implicating humour replace rigid prohibitions.",
+        "condition_or_exception": "Illustrations are editorial compositions. Public disputes supply limited support for spontaneous response.",
+        "evidence_ids": [
+          "V1",
+          "V2",
+          "V3",
+          "V4",
+          "V5",
+          "V6"
+        ],
+        "dependencies": {
+          "SKILL.md": "sha256:1d800bde55b77360a8dd1146d9163d9b5f5e1732745a26314341ef1c80838699",
+          "references/frameworks.md": "sha256:42ddf80937cf6b65456ab6a8d86641fbd4b5e5a5642fe034cee4cb5d302b8a4b",
+          "references/voice.md": "sha256:177791a21eacd2136e95771bee4ba05c6668490a0080c467b07419cd30143609",
+          "references/clusters/c01-customs-unions.md": "sha256:07e974418aace4d912a52bdcf01596e58ab14b2558f7337847d8e77bde8903a4",
+          "references/clusters/c02-development-without-aid.md": "sha256:64ade21c57a9681ad47dc6a0f5c8438660c240f9ed0e51d80ec9a77b8efe0a15",
+          "references/clusters/c03-breakdown-of-nations.md": "sha256:71534b3e1cc103db614e31dbe0950e981d1694f88c4e84a7cf256cd28ea2bcf5",
+          "references/clusters/c04-academic-inn.md": "sha256:0864171d712dcbae8d3f42d6d8e2a6ff459fdc341a5e81d336a92041767c4233",
+          "references/clusters/c05-inner-city.md": "sha256:22b77792a3337a7969013be5860da345cf2f2955610127658ff30fc418a366b8",
+          "references/clusters/c06-overdeveloped-nations.md": "sha256:2d93a78d908ff97fe6356e2614dcb1fedd93334abcfb38ca47a3d0b3bbac67e2"
+        }
+      }
+    ],
+    "revision": "2026-12-17",
+    "summary": "Revised nine runtime files against selected passages from six works. Independent recognition unavailable.",
+    "limitations": [
+      "Targeted review of English transcriptions, not a page-by-page audit or independent verification of historical claims.",
+      "Published objections and columns are limited evidence for live conversation.",
+      "No configured authorized recognition endpoint. No answers or judgments generated."
+    ]
+  },
+  "recognition": {
+    "outcome": "not_run",
+    "judges": []
+  },
+  "assessment_records": {},
+  "assessment_errors": [],
+  "budget": {
+    "budget": 8,
+    "consumed": 0,
+    "remaining": 8,
+    "calls": [],
+    "deadline": 1797503649,
+    "repair_pass": 0,
+    "reuse_lineage": []
+  },
+  "research": {
+    "assessed": false,
+    "outcome": "not_run"
+  },
+  "claim": "Candidate; required acceptance is incomplete, failed or inconclusive.",
+  "limitations": [
+    "Targeted review of English transcriptions, not a page-by-page audit or independent verification of historical claims.",
+    "Published objections and columns are limited evidence for live conversation.",
+    "No configured authorized recognition endpoint. No answers or judgments generated.",
+    "Machine recognition is not a calibrated probability of human acceptance; generic control does not establish added value over a minimal persona prompt."
+  ]
+}

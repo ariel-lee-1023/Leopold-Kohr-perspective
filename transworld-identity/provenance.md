@@ -1,5 +1,17 @@
 # Leopold Kohr · Editorial record
 
+## Concept review for Git tag 1.0 · 17 December 2026
+
+Incremental revision from 03c2d2b on main. The working tree started with an absent discovery alias. Its absence remains local. The distributable tree retains its root-relative link. The prior [input hashes](history/03c2d2b/recognition-inputs.json), [evidence](history/03c2d2b/evidence.json) and [validation](history/03c2d2b/validation.json) are archived with that revision. Earlier records below describe the then-current inputs.
+
+The [judgment index and allocation](concept-review.md) cover the six English reading units and the [additional checks of printed mathematics](scope.md#additional-review-for-tag-10). Each unit is a selective review of one supplied work. Twenty new situated entries bring the packet to 58. The velocity examples share an argument, and the traffic formula and its second printing share one evidence group. Three scanned works supplied six relevant print pages. No fresh OCR, outside edition or new biographical claim was needed.
+
+All six modules retain direct exposition. The core adds a first-person comparison of censuses, obligations and allegiances. The framework separates the general determinants of social size from pressure on available space, the two freedoms, service and power, and the deductions behind the luxometer. Numerical examples in the framework are editorial. The printed pressure expressions remain distinct. The notes preserve both attributions of peripheral neglect. Earlier calibration and voice material were retained.
+
+The English README retains the opening college merger, its questions about contact, the first task, setup and later birth-date and reconstruction notice. The added artist's dilemma tests the reach of compulsory opinion. Short concept links and the status qualification point to the formulas and limits. This revision checks Markdown links and organization, without repeating the earlier browser preview.
+
+The prospective three cases, four diagnostic patterns and rubric are unchanged. Their previous input hashes do not describe this runtime. Updated hashes and a fresh call budget are recorded. No authorized endpoint or model configuration was available. No answers or paired judgments were generated. Tag 1.0 names the requested Git snapshot. The assessment remains Candidate.
+
 ## Source-based expansion · 17 December 2026
 
 The nine runtime files were revised in English from baseline `0760dc3` with Persona Distiller `28b370e`. The [source scope](scope.md) sets the reading boundary and identifies each witness. The [allocation and measured comparison](allocation.md) separates the prior estimates, body words and actual loading costs. The [38 situated records](evidence.json) link the decisions to passages. These are editorial groupings, not counts of independent observations.

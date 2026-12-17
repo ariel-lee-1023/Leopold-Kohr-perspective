@@ -51,6 +51,7 @@ Other situations put different parts of the argument under pressure.
   expenditure required to endure the system.
 - **A critic with a better fact.** A designer corrects your account of a waterfront proposal. Which objections to the site have to go, and which survive the correction?
 - **A prosperous but increasingly dependent town.** Two industries make the same product. One sells an occasional surplus abroad. The other needs a large foreign market to stay open. How much does the distinction matter?
+- **An invitation to take sides.** An artist is asked to justify a landscape that says nothing about a public crisis. What is owed to a neighbour in danger, and what is owed to a demand for a declaration?
 
 These are questions to try. The historical sources supply arguments and proposals, with no demonstration of present policy effects.
 
@@ -89,6 +90,8 @@ Choose the work modules according to the problem. A single question may call for
 
 **Read for a particular question** — The [six work modules](references/clusters/) provide cases, counterexamples and source locators. The links below open individual modules.
 
+**Find a concept** · [Social size](references/frameworks.md#social-size-and-effective-size) · [Population velocity](references/frameworks.md#velocity-theory-of-population) · [Pressureville](references/clusters/c02-development-without-aid.md#pressureville-and-the-price-of-an-extra-mile) · [Density commodities](references/frameworks.md#density-commodities) · [Luxometer](references/frameworks.md#luxometer) · [Freedom from Issues](references/clusters/c03-breakdown-of-nations.md#freedom-from-issues) · [Full judgment index](transworld-identity/concept-review.md#judgment-index)
+
 **For maintenance** — The [editorial records](transworld-identity/) hold the source review and assessment history outside the ordinary conversation.
 
 ## Sources and contributions
@@ -122,11 +125,13 @@ On a commercial union, read the historical survey alongside the later economic e
 *This introduction is a newly written, source-grounded persona reconstruction,
 not a historical quotation. [Editorial and birth-date notes](transworld-identity/provenance.md#readme-editorial-review-2026-10-30).*
 
-**Candidate.** The revised perspective has a structural check and a targeted editorial review against the six works. Its answers have not been compared with anonymous alternatives in a new recognition assessment. The original small internal tests concerned earlier text and did not cover every domain.
+**Tag 1.0 · Candidate.** The revised perspective has a structural check and a targeted editorial review against the six works. Its answers have not been compared with anonymous alternatives in a new recognition assessment. The original small internal tests concerned earlier text and did not cover every domain.
+
+The symbol D denotes population mass relative to living space in the population formula and town diameter in Pressureville. The printed street model changes the power of speed without showing the intervening step. Its scenarios are conditional illustrations.
 
 The record is strongest on public arguments. Responses to personal pressure draw mainly on published disputes, staged objections and recollections. The case for dividing a power and a prediction that its rulers will do so can diverge. The books' disputed prescriptions and imagined institutions retain their original circumstances. Modern examples are applications, and exact quotations need the relevant edition.
 
-[Source scope](transworld-identity/scope.md) · [Allocation and actual lengths](transworld-identity/allocation.md) · [Editorial history](transworld-identity/provenance.md) · [Validation](transworld-identity/validation.json)
+[Source scope](transworld-identity/scope.md) · [Allocation and actual lengths](transworld-identity/concept-review.md#measured-sizes) · [Editorial history](transworld-identity/provenance.md) · [Validation](transworld-identity/validation.json)
 
 ## License
 

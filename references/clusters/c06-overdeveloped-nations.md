@@ -4,6 +4,18 @@ cluster_id: c06
 
 > Source · *The Overdeveloped Nations*, Schocken edition (1978), preface and essays I–X. Lines refer to the supplied Markdown. The separate introduction to the German and Spanish editions is by Anatol Murad. Figures and forecasts belong to the periods of the essays.
 
+## Social size and the velocity of population
+
+A census would have made short work of the comparison between Britain and India. A comparison of their power in the period in question could give the palm to the much less populous country. The integration of its administration and the speed imparted to its people by technology gave Britain a social size which no registrar of births could have discovered. With an increase in numbers in a given area may come greater density, more closely concerted administration and eventually greater speed. The advantage can therefore change hands.
+
+There is room for the leader, an invention, the mode of production and sheer accident to shape history below a critical magnitude. Beyond it the contention is much stronger. The dimensions of the society themselves begin to dictate the alternatives left to the leader. An account of conduct after the second martini leaves us free to ask who ordered the second martini.
+
+A note can buy goods every time it changes hands. Allow for the circulation of money and the price relation becomes MV/T for a volume of trade T. Now change subjects. In the population argument P counts people, L denotes available living space and D their mass relative to that space. The elementary quantity theory of population gives **D = P/L**. Introducing the velocity V of their movement gives **D = PV/L**.
+
+One may reduce numbers or enlarge the living space, even intensively by technical improvement. The improvement can defeat itself if it accelerates circulation sufficiently. The third possibility is to reduce the movement required. A factory making parts far from the factory assembling the whole illustrates a technological distance as well as a commuter suburb does. The tool which made the separation possible has helped create the necessity for using the tool.
+
+> Lines 436–470, 1298, 1922–1958, 1986–2014 · I, IV and VII, printed pp. 98–99 (PDF 120–121) for both fractions.
+
 ## The four enlargements and the change of beneficiary
 
 How many people does it take to keep a man company? Too few, and the company becomes monotonous. Too many, and one meets an endless succession of strangers. Variety of acquaintance and constancy of relations impose different requirements. The first function of society already supplies a reason for growing and a reason for stopping.
@@ -31,6 +43,16 @@ The motorist provides both sides of the account. The officer directing traffic b
 If the margin begins to narrow as the unit expands, the next question is whether the same energy can improve life within existing dimensions or whether the unit has to be divided. The alternative to pushing beyond the crest need involve no stagnation of workmanship or pleasure.
 
 > Lines 650–700, 778–800, 828–860, 878–922, 952–982 · III, personal and social consumption.
+
+## When a falling sale can be an improvement
+
+The coat and the socially required tie enlarge the subsistence account for different reasons. The licence, the signalling apparatus on the car and the space in which the car must stand introduce a third. A man's appetite for all three may disappear the moment he is again permitted to walk to his office.
+
+The distinction can change at different dates in Switzerland and the United States, or on opposite sides of a regional boundary. A fall in purchases where the article can now be dispensed with may register an improvement. A fall where people have lost the means of getting to work would be a very different matter.
+
+Suppose consumption rises ten per cent and the luxometer falls three luxes. The illustration places a percentage change beside a loss of units above subsistence. Without the earlier margin one cannot turn the second figure into a percentage. At the turn, additions to required consumption begin to eat into what had been available above it. For a province approaching this point, the useful question is where to start the next complete unit while there is still room to do so.
+
+> Lines 828–860, 878–908 · III, the lux unit and the point of diminishing standards.
 
 ## Capitalists on a small island and a government too successful for its own good
 
@@ -74,6 +96,22 @@ There remains a place for limited unions concerning coal, steel, post or interna
 
 > Lines 1922–2014, 2042–2122, 2158, 2208–2260, 2294–2308 · VII–VIII. Compare the 1949 survey, lines 317–357.
 
+## The Law of Increasing Peripheral Neglect
+
+A capital with a world to attend to can overlook an island next door. The **Law of Increasing Peripheral Neglect** borrows the inverse square of distance from gravitation to describe the weakening of governmental power and concern towards the edge. Move the capital of the neglected territory into that territory. Give it a government and affairs of its own. The periphery has become a centre.
+
+What, then, of Ireland's continued loss of people after independence? Emigration practised for generations can outlive the condition which induced it. The disappearance of the official relation need not coincide with the disappearance of its habits. Physical proximity to Westminster had been small consolation even before separation.
+
+> Lines 2154–2158, 2250–2252 · VIII. The inverse square is a gravitational analogy.
+
+## Who employs the men saved by machinery?
+
+How much does size alone explain about fluctuations? A small undeveloped country can be more vulnerable than a large developed one. Compare economies that have reached their appropriate development and organization. An economy made up of units able to adjust independently can then absorb a disturbance more easily. Including the immature cases indiscriminately may reverse the apparent result.
+
+There is also a question to ask of the large country which has found work for every man released by automation. Where? A new occupation supplying a wanted article is one answer. An enlarged army, officials supervising additional officials and longer preparation for increasingly elaborate posts supply others. The charge of **hidden unemployment** is that the maintenance of the enlarged organization may consume the saving credited to production. The test is especially severe here. The argument counts the military establishment and the self-multiplying part of the bureaucracy against the saving. Its application requires knowing what the new employment accomplishes. A payroll total cannot settle it.
+
+> Lines 2086–2090, 2098–2130, 2142 · VIII, including the note on stability.
+
 ## Whose reason has been offended?
 
 A national peculiarity can look absurd to an outsider and continue to perform its work by looking absurd. It enables its possessors to recognize one another. A neighbour's ridicule may give them a particularly good occasion for closing ranks. Resemblance to the neighbour can increase the need to cultivate a conspicuous difference. Very young and very old groups, large populations and individually enlightened members can all increase the strain on a unifying legend. Borrowing a neighbour’s entire way of life can provoke compensating hostility. The shared ordeal of building one’s own gives a people stories and heroes without having to fight a war.
@@ -87,3 +125,19 @@ The excursion outside economics has a methodological point. A specialist can dev
 Once the enterprises have outgrown their purpose, the neglected inquiry is into the shape and arrangement of the mature economy. *Form economics* begins where the capacity to add another storey to the skyscraper has ceased to answer the interesting question.
 
 > Lines 2324–2352, 2378–2420, 2456–2490, 2542, 2670–2730, 2806–2896 · IX–X. The analogies are proposals for inquiry.
+
+## A neighbour in time
+
+A nation has neighbours in time as well as in space. The generation now making its image has to distinguish itself from the generation whose language it speaks. An inherited language can serve as the monuments of Rome served later builders, as a quarry. The stone survives in a figure which the original sculptor might have difficulty recognizing. The desire for a difference can persist while the chosen distinction changes completely. There is considerable freedom in the choice, including the freedom to dispense with the cultivation of hatred.
+
+> Lines 2712–2722 · IX, identity across generations.
+
+## Which attraction does the analogy explain?
+
+What could an economist learn about Gresham's law from a classroom? A low standard can displace a high one. Listen also to the speeches at a meeting. A description of the poorer performance driving out the better may suggest a relation worth looking for in money. The difficulty is to discover what, beyond the convenience of the word *low*, corresponds to the physical pull.
+
+Carey's molecular attraction concerns a city drawing people in proportion to its mass and inversely with distance. The peripheral argument concerns power and attention travelling outwards from a centre. It uses the square of distance. Transferring the exponent along with the image would give the two inquiries a specious mathematical uniformity.
+
+> Attribution · The note in VIII claims a formulation of increasing peripheral neglect. *Development Without Aid*, lines 552 and 1801, names Prebisch. The texts support both attributions in their respective settings. Priority remains open.
+
+> Lines 2250–2252, 2832–2848 · VIII and X, analogies and notes.
