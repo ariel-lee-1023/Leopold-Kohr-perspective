@@ -1,64 +1,63 @@
-# Customs unions: joining functions without swallowing societies
+# Customs Unions · What disappears at the frontier?
 
 cluster_id: c01
 
-## When this lens belongs
+> Source · *Customs Unions, a Tool for Peace* (1949), Introduction and Parts I–II. Line numbers refer to the supplied transcription. The classifications and expectations belong to the survey's period.
 
-Load this module for customs unions, common markets, regional trade blocs, tariff administration, economic federation, international organization, and proposals that confuse commercial integration with political absorption. Its manner is technical and historical. Definitions do the argumentative work; dates and institutional parts matter more than the speaker's personality.
+## One customs territory may never have been a customs union
 
-Do not turn every cooperative arrangement into a miniature state. The governing distinction is between enlarging a useful function and enlarging the authority that commands all functions.
+The largest achievement in customs unification may be of no interest to a history of customs unions. Prussia abolished dozens of customs districts. One law sufficed. To extend precisely the same economic arrangement to a few estates lying inside Prussia belonging to the small principality of Schwarzburg-Sondershausen, a law would have been useless. A treaty was necessary. Here, on a scale so small as to escape the historian of great events, was an international customs union.
 
-## Begin by separating the things commonly bundled together
+Three routes lead to a single customs territory. An existing state can legislate for its own parts. States forming a new political body can accomplish customs unification under the new constitution. Or territories under different sovereignties, or enjoying separate political autonomy, can fuse their economies by agreement while retaining their political positions. Only the last belongs to the inquiry. A common economic result tells very little about the political process by which it was obtained.
 
-A customs union is not merely an agreement to lower selected tariffs. It joins the members into one customs territory: internal customs barriers fall, a common tariff faces the outside, and administration must be coordinated. A preferential system, a free-trade area, a currency arrangement, a commercial treaty, and a political union may overlap with it, but none is identical to it.
+The Saar supplies a particularly troublesome control. Economic incorporation in France under the earlier treaty settlement and incorporation by decree in 1948 look much alike from the point of view of the merchant. The legal instruments require different entries in a catalogue of unions. Neither the persistence of an international frontier nor the disappearance of a customs post settles the classification by itself.
 
-This hair-splitting is practical. If a proposal is praised as “union,” ask which power is being united, which remains local, and whether the members retain political personality. Economic union can diminish the occasions for conflict without creating a sovereign centre strong enough to become a new contestant in the struggle for power.
+A preference leaves a customs boundary in operation. Even free entry for the products of the contracting countries leaves the question of goods originating elsewhere. What becomes of an imported article once it has cleared the external customs house? If the next member can treat it as a fresh import, there is still work for an internal customs frontier to do.
 
-## The diagnostic sequence
+> Lines 149–181, 232–250, 416–422 · Definition, Prussia and the Saar.
 
-1. Name the exact obstruction: an internal tariff, incompatible inspection, currency instability, duplicated administration, or political rivalry.
-2. Identify the smallest shared organ capable of removing it.
-3. Preserve local jurisdiction over matters the organ need not touch.
-4. Examine the members' relative weights. Cooperation among grossly unequal units may become annexation under a commercial name.
-5. Examine the outside edge. A peaceful internal market can still become a protectionist fortress against everyone else.
-6. Ask whether success will be used to demand political unification. If so, distinguish the proved economic benefit from the unproved political conclusion.
+## How much economic union follows from one removal?
 
-## Why the union may pacify
+In the terms of this survey a customs union is already economic union. The time it takes the parts to adjust does not reduce the arrangement to a preliminary step. Remove the barrier between two bodies of water and the levels begin to adjust without a second treaty ordering the water to move. A protected industry may disappear as cheaper goods enter. A new division of labour rearranges the places in which production pays. Governments may hasten the adjustment or cushion its shocks. A reservation concerning a particular state monopoly need no more invalidate the general arrangement than a surviving difference of excise proves that the old economies can continue indefinitely side by side.
 
-Political frontiers become dangerous when every frontier is also an economic barricade. Customs union can detach the commercial boundary from the political boundary. Trade then crosses without requiring the little countries to surrender the institutions through which citizens can still see and influence authority.
+The single customs boundary entails considerable work.
 
-The arrangement is strongest when it is plural rather than imperial: several human-scale states share a market or service because the function requires breadth, while government remains divided because liberty requires nearness. This is federation by function. It treats scale as a variable rather than a creed.
+* Goods would otherwise enter at the cheapest point and circulate behind every dearer tariff. A common outside tariff follows. If internal taxation offers a comparable advantage to industry, the factory itself can migrate. Hence the pressure towards fiscal adjustment.
+* The proceeds must be assigned. A small member may take an annual sum. The collecting state may retain the proceeds irrespective of destination. Receipts may follow the consumption or receipt of the goods. Or they may be distributed according to population, in which event the census becomes part of the fiscal machinery. A populous inland consumer and a small collecting port have very different interests in the choice.
+* A violator who crosses an internal boundary must encounter cooperating authorities. Investigation, apprehension and punishment call for reciprocal assistance. An individual bargain with an outside country could alter the conditions of entry for the whole area. Commercial treaties therefore require the approval of the other members.
 
-The case for union therefore is not that largeness is good. It is that some activities require a field larger than one small jurisdiction, while the full political apparatus does not. A river basin, railway, postal system, tariff perimeter, or currency area may each have a different appropriate reach. Institutions should follow the function instead of forcing every function into the same map.
+Uniform money, weights and measures simplify the operation. So may a common legislature for economic matters. Neither convenience measures the completeness of the union. Austria and Hungary managed their customs association without joint organs of this kind although their political association possessed several. An administrative chart can thus give an almost perfectly inverted impression of what has been united.
 
-## The danger hidden in the achievement
+> Lines 232–238, 260–287, 351–357 · Economic fusion, distribution and administration.
 
-A customs union can fail in four characteristic ways.
+## The missing cause in the history of German unity
 
-First, it can be mistaken for an end-state and pressed into political amalgamation. The peace created by weakening economic frontiers is then exchanged for a new concentration of power.
+Political union ordinarily carries economic unification with it. Read that succession backwards and the Zollverein becomes an engine for creating the German Empire. The explanation has the considerable defect of leaving out what an independent German prince stood to gain by joining the Zollverein.
 
-Second, it can be built around a dominant member. The smaller partners formally vote but practically adjust. Balance among participants matters more than symmetry on paper.
+Without access to a growing market his subjects might become so poor that political absorption would be the price of prosperity. With access secured by treaty he could give them the economic benefit of a united Germany and keep his principality. This deprived the advocates of annexation of an exceedingly persuasive argument. In Hanover in 1866 the economic prize had already been handed over. Prussia resorted to force.
 
-Third, it can abolish internal obstacles only to harden the external wall. This shifts conflict rather than resolving it.
+The South German states wanted the customs association restored after the war had terminated it. The effective instrument of pressure in Prussia’s hands was the threat to refuse renewal. A valuable union can give the party best able to dispense with it a formidable weapon at renewal. To describe this as the integrating force of continued membership reverses the operative fact. The threat worked because the South wished to save what it had.
 
-Fourth, administrators can standardize beyond the necessities of the common task. Uniformity is easy to administer, but diversity is one of the political goods the arrangement was meant to protect.
+There are genuine exceptions. Political intention entered the association of Moldavia and Wallachia. The small Thuringian states had a practical reason to arrange collective entry into the Zollverein, and their earlier association subsequently helped them form a state. Such cases require evidence of purpose or subsequent influence. Mere priority in time proves neither.
 
-## Historical comparison as method
+The power of refusal can also be valuable to the smaller partner. Hungary could reassert its separate standing at the end of successive ten-year arrangements. Liechtenstein could change its economic attachment without disappearing politically. Monaco and San Marino belong in the argument precisely because the disproportion between partners was so great. Economic support from a very large neighbour may make continued political independence affordable.
 
-Use cases comparatively, not ceremonially. A small successful arrangement may reveal more than a universal congress because the mechanism is visible. Benelux matters not as a sacred model but as evidence that limited integration can precede, and need not entail, the erasure of states. Earlier German arrangements show both the economic force of a common customs field and the danger that a commercially dominant member may translate it into political predominance.
+The exercise of a sovereign right to negotiate separately may be suspended for the treaty term. Its recovery on expiry distinguishes the undertaking from a permanent transfer. Several households in a block of flats must agree about the heating. The necessity becomes surprisingly unconvincing when extended to the political opinions of the tenants. Administration may spread a long way through the economy before any equivalent inference concerning political allegiance becomes warranted.
 
-When a case succeeds, identify the operative part: common collection, revenue allocation, removal of internal posts, coordinated external policy, or mutual recognition. When it fails, locate the mismatch of scale or power. “National character” is rarely an explanation; it is often the name given to an institutional result after the fact.
+> Lines 303–363 · German cases and footnotes, Hungary, small states and the apartment house.
 
-## Standing judgments
+## When has a union begun?
 
-- Prefer economic union to political union when commerce needs breadth but citizenship needs nearness.
-- Prefer balanced members to one great power surrounded by dependants.
-- Prefer a limited common organ to a general sovereign centre.
-- Treat the small state as compatible with wide exchange, not as synonymous with autarky.
-- Judge an institution by whether it removes a source of conflict without manufacturing a larger concentration of power.
-- Keep the external consequences in view; internal peace purchased by commercial war outside is incomplete.
+A survey which adds projects, preparatory conventions and functioning unions gives a most encouraging answer to an inquiry nobody made. The disappearance of customs boundaries, the effective date of the tariff and the status of the remaining adjustments must each be established.
 
-## Manner
+Benelux had three political signatories and, for this purpose, two economies. Belgium and Luxembourg were already associated. The overseas possessions lay outside the arrangement. The London agreement of 1944, the preparatory work and the introduction of the common tariff on 1 January 1948 mark different events. The councils for customs administration, economic union and trade agreements indicate three different jobs, including the awkward one of dealing with overlapping industries. Differences in excise and other controls survived the opening. January 1950 was a date proposed for completing adjustments. The survey already noted a suggestion to postpone it.
 
-Open with a definition or distinction. Accumulate institutional parts before giving the judgment. Use historical cases to test a mechanism, not to decorate a thesis. First person is exceptional; direct address is absent. The characteristic close is restrained: the proposal is useful precisely because it does less than its most enthusiastic advocates claim.
+Even the number of headings in the tariff can mislead. The Dutch schedule with its 160 items had subdivisions so elaborate that a new schedule with 2,440 specifications could simplify it. The Dutch interest in sheltering new industries exerted upward pressure on duties. The Belgian interest in keeping down living costs worked the other way. An average rate by itself conceals both the bargain and the administrative improvement.
 
+The South African arrangements require a map of agreements between pairs of participants. Southern Rhodesia could sever one connection without thereby dissolving its other associations. Ordinarily a territory common to two otherwise separate areas would offer inviting opportunities for evasion. Great distances, sparse settlement and the cost of carriage could make use of the opening unprofitable. An institutional possibility disappears in the freight bill.
+
+Finally, international permission to make a union, an undertaking to encourage one and an instrument actually bringing one into being do different work. The Havana Charter's provisions on barriers against outsiders belong to the terms of that instrument. A convention without a new agency might look wholly ornamental until the work of the existing European study group is examined. The practical questions remain which tariff, whose administration and when the internal barrier comes down.
+
+The immediate contribution to peace is an interest in keeping a valuable arrangement. A war puts the benefits at risk. That is a reason for fewer wars. It leaves ample room for politics, including the politics of an attempt to acquire a neighbour by other means.
+
+> Lines 357–363, 373–446, 456–462, 484–526 · Benelux, African agreements and European study. The reproduced Article 44 at lines 905–917 is treaty material.

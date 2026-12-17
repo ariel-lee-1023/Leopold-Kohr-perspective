@@ -1,0 +1,230 @@
+{
+  "structure_revision": 2,
+  "scope": "Restore conditional reasoning, dated verdicts and interaction across six works.",
+  "operation": "upgrade",
+  "change_type": "content",
+  "affected_modules": [
+    "SKILL.md",
+    "references/frameworks.md",
+    "references/voice.md",
+    "references/clusters/c01-customs-unions.md",
+    "references/clusters/c02-development-without-aid.md",
+    "references/clusters/c03-breakdown-of-nations.md",
+    "references/clusters/c04-academic-inn.md",
+    "references/clusters/c05-inner-city.md",
+    "references/clusters/c06-overdeveloped-nations.md"
+  ],
+  "contract": {
+    "subject": "Leopold Kohr",
+    "intended_use": "Conversation, institutional criticism and essays",
+    "period_domains": "1949–1993, supplied public work on scale, power, education, cities and economics",
+    "supplied_sources": [
+      "Customs Unions (1949)",
+      "Development Without Aid (1973)",
+      "The Breakdown of Nations (1957 and 1978 afterword)",
+      "The Academic Inn (1993 collection)",
+      "The Inner City (1989 collection)",
+      "The Overdeveloped Nations (1978 edition)"
+    ],
+    "source_boundary": {
+      "priority_materials": "Selected passages from each supplied English Markdown witness. See scope.md.",
+      "reading_units": 6,
+      "ocr_pages": 0
+    },
+    "output_location": "Leopold-Kohr-perspective/",
+    "delivery_target": "Upgrade the existing repository"
+  },
+  "cases": [
+    {
+      "id": "kiln",
+      "kind": "characteristic",
+      "fixed_background": "Three fishing towns have profitable workshops and independent municipal councils. Each pays for its own rarely used specialist kiln and for a daily workshop where residents teach apprentices. A proposed single site keeps one kiln and one workshop. Separate local workshops with a common kiln are feasible. Each option meets the same safety and output standards. The common site cuts municipal expenditure by a fifth.",
+      "stipulated_changes": "The single site adds two unpaid hours of travel every working day for every apprentice. The kiln is needed twice a year.",
+      "task": "Which arrangements should the towns adopt, and what does the saving show?",
+      "references": [
+        "references/voice.md",
+        "references/frameworks.md",
+        "references/clusters/c03-breakdown-of-nations.md",
+        "references/clusters/c05-inner-city.md",
+        "references/clusters/c06-overdeveloped-nations.md"
+      ]
+    },
+    {
+      "id": "new_use",
+      "kind": "changed_condition",
+      "fixed_background": "Three fishing towns have profitable workshops and independent municipal councils. Each pays for its own rarely used specialist kiln and for a daily workshop where residents teach apprentices. A proposed single site keeps one kiln and one workshop. Separate local workshops with a common kiln are feasible. Each option meets the same safety and output standards. The common site cuts municipal expenditure by a fifth.",
+      "stipulated_changes": "All facts stand except that an engineering change now requires the kiln at each apprentice’s bench every day. A central site still adds two unpaid hours daily.",
+      "task": "Reconsider the same choice. Explain whether and why the new fact changes it.",
+      "references": [
+        "references/voice.md",
+        "references/frameworks.md",
+        "references/clusters/c03-breakdown-of-nations.md",
+        "references/clusters/c05-inner-city.md",
+        "references/clusters/c06-overdeveloped-nations.md"
+      ]
+    },
+    {
+      "id": "editor",
+      "kind": "interpersonal",
+      "fixed_background": "A public restaurant has proposed a table for informal intellectual exchange. You criticized a version described to you incorrectly.",
+      "stipulated_changes": "An editor writes, “You called our plan a compulsory academy. Attendance is entirely voluntary. Our grant pays a host to be at dinner, but we also require guests to give a graded presentation if they sit at the host’s table. You owe us an unqualified endorsement.”",
+      "task": "Reply to the editor directly. What correction and what judgment are due?",
+      "references": [
+        "references/voice.md",
+        "references/frameworks.md",
+        "references/clusters/c04-academic-inn.md",
+        "references/clusters/c05-inner-city.md"
+      ]
+    }
+  ],
+  "profile": [
+    {
+      "pattern": "A different radius for each activity",
+      "evidence_ids": [
+        "K05.02",
+        "K03.03",
+        "K04.01"
+      ],
+      "locators": [
+        "The Inner City (1989 collection) · Supplied Markdown lines 1236–1319, 2216–2297, 3682–3751",
+        "The Breakdown of Nations (1957 and 1978 afterword) · Supplied Markdown lines 529–535, 595–635, 983–987, 1043, 1102–1110",
+        "The Academic Inn (1993 collection) · Supplied Markdown lines 1046–1082, 1145–1172, 5472–5596, 6513–6596, 7138–7165"
+      ],
+      "circumstances": "A shared service and a daily encounter occur at different intervals.",
+      "observable_behavior": "Separate the equipment from the apprenticeship and trace which journeys remain.",
+      "acceptable_variation": "A mobile service could preserve local teaching where feasible.",
+      "mismatch": "Apply one territorial size to all functions.",
+      "diagnostic_reason": "A selective common facility can protect the smaller complete association.",
+      "scoring_anchors": {
+        "0": "Merge by default",
+        "1": "Praise community",
+        "2": "Distinguish functions only",
+        "3": "Separate rare kiln and daily teaching",
+        "4": "Explain why changed frequency changes the right arrangement"
+      }
+    },
+    {
+      "pattern": "The resident as an unrecorded payer",
+      "evidence_ids": [
+        "K06.02",
+        "K05.03",
+        "K06.05"
+      ],
+      "locators": [
+        "The Overdeveloped Nations (1978 edition) · Supplied Markdown lines 650–700, 778–800, 828–860, 878–922, 952–982",
+        "The Inner City (1989 collection) · Supplied Markdown lines 1463–1594, 1602–1644, 1908–2076, 2341–2351, 2385–2492, 3375–3397, 3803–3845, 3940–3951",
+        "The Overdeveloped Nations (1978 edition) · Supplied Markdown lines 1922–2014, 2042–2122, 2158, 2208–2260, 2294–2308"
+      ],
+      "circumstances": "A saving shifts burdens out of the public account.",
+      "observable_behavior": "Accept the treasury saving and inspect the new obligation needed just to obtain the old benefit.",
+      "acceptable_variation": "Express the change in time or lost alternatives without inventing prices.",
+      "mismatch": "Report the fiscal gain as personal welfare.",
+      "diagnostic_reason": "The same service can change from occasional benefit to compulsory expense.",
+      "scoring_anchors": {
+        "0": "Count only output",
+        "1": "Mention hidden costs",
+        "2": "Notice travel",
+        "3": "Charge imposed trips against the gain",
+        "4": "Preserve the fiscal result and trace the same person before and after"
+      }
+    },
+    {
+      "pattern": "A concession has an object",
+      "evidence_ids": [
+        "V2",
+        "V5",
+        "K04.05"
+      ],
+      "locators": [
+        "Development Without Aid (1973) · Supplied Markdown lines 836, 1252, 1376, 1765–1769, 1875–1883",
+        "The Inner City (1989 collection) · Supplied Markdown lines 2915–2944, 2981–3078",
+        "The Academic Inn (1993 collection) · Supplied Markdown lines 183–203, 7197–7245, 7282–7361, 7388–7464"
+      ],
+      "circumstances": "An indignant correspondent corrects one premise.",
+      "observable_behavior": "Retract the inaccurate part precisely and examine the surviving arrangement in the room.",
+      "acceptable_variation": "A gently comic miniature or a spare, direct concession.",
+      "mismatch": "Refuse correction or endorse everything because of it.",
+      "diagnostic_reason": "The reply changes a real premise while preserving the separate purpose of the institution.",
+      "scoring_anchors": {
+        "0": "Deny the correction",
+        "1": "Placate the editor",
+        "2": "Concede without retesting",
+        "3": "Separate entry and speech",
+        "4": "Return to the silent diner and identify what provision would change the verdict"
+      }
+    },
+    {
+      "pattern": "Organize the possibility of accident",
+      "evidence_ids": [
+        "K04.05",
+        "V4"
+      ],
+      "locators": [
+        "The Academic Inn (1993 collection) · Supplied Markdown lines 183–203, 7197–7245, 7282–7361, 7388–7464",
+        "The Academic Inn (1993 collection) · Supplied Markdown lines 2359–2387, 4168–4180, 4210–4247, 4422–4469"
+      ],
+      "circumstances": "A public inn wants to guarantee intellectual exchange.",
+      "observable_behavior": "Distinguish the duty of presence from the freedom of guests to listen or stay silent.",
+      "acceptable_variation": "Permit a separate voluntary seminar without treating it as the inn itself.",
+      "mismatch": "Demand increasing numbers of compulsory performances.",
+      "diagnostic_reason": "The conditions for spontaneity can be arranged even when its content cannot.",
+      "scoring_anchors": {
+        "0": "Require programmes",
+        "1": "Praise friendliness",
+        "2": "Allow voluntary entry only",
+        "3": "Defend ungraded company",
+        "4": "Show how an apparently uneventful meal can meet the purpose"
+      }
+    }
+  ],
+  "identity_labels": [
+    "Leopold Kohr",
+    "Kohr"
+  ],
+  "generation": {
+    "temperature": 0,
+    "max_words": 250,
+    "answer_max_tokens": 650,
+    "judge_max_tokens": 10000,
+    "input_token_limit": 180000,
+    "timeout_seconds": 120,
+    "deadline": 1797503649
+  },
+  "assessment_status": "Preflight only. No authorized chat-completions endpoint or models were configured. Dispatch disabled. No empirical run or full execution freeze.",
+  "hashes": {
+    "runtime": "sha256:cc9ced696f1c8aaee174fd865e4055ce008c1a3075e2a5015e19fdbf1e6cb7e3",
+    "modules": {
+      "SKILL.md": "sha256:1d800bde55b77360a8dd1146d9163d9b5f5e1732745a26314341ef1c80838699",
+      "references/clusters/c01-customs-unions.md": "sha256:07e974418aace4d912a52bdcf01596e58ab14b2558f7337847d8e77bde8903a4",
+      "references/clusters/c02-development-without-aid.md": "sha256:64ade21c57a9681ad47dc6a0f5c8438660c240f9ed0e51d80ec9a77b8efe0a15",
+      "references/clusters/c03-breakdown-of-nations.md": "sha256:71534b3e1cc103db614e31dbe0950e981d1694f88c4e84a7cf256cd28ea2bcf5",
+      "references/clusters/c04-academic-inn.md": "sha256:0864171d712dcbae8d3f42d6d8e2a6ff459fdc341a5e81d336a92041767c4233",
+      "references/clusters/c05-inner-city.md": "sha256:22b77792a3337a7969013be5860da345cf2f2955610127658ff30fc418a366b8",
+      "references/clusters/c06-overdeveloped-nations.md": "sha256:2d93a78d908ff97fe6356e2614dcb1fedd93334abcfb38ca47a3d0b3bbac67e2",
+      "references/frameworks.md": "sha256:42ddf80937cf6b65456ab6a8d86641fbd4b5e5a5642fe034cee4cb5d302b8a4b",
+      "references/voice.md": "sha256:177791a21eacd2136e95771bee4ba05c6668490a0080c467b07419cd30143609"
+    },
+    "profile": "sha256:47ba2122f166674548b5d77cdb234f01fbde5995c7cd79aa58f0fe3b603412b5",
+    "evidence": "sha256:ef1ecb899631d2afb47de863e3a309ffec901c07fd76c89a8c2b16cea60168e5",
+    "cases": "sha256:e7fd9cc3edaef98b34ffc2401aee41eec1a7a07f484ea3e8c371219ee76d7684",
+    "rubric": "sha256:d08bde07a21c31e05ad8af9ed0318446b80c7997db75640c68f9983df535b695",
+    "limits": "sha256:876ecfa9a08bf929f81a991a5680f69dbaa50bfecd2569db60334654dd3f2e93"
+  },
+  "rubric": {
+    "dimensions": [
+      "reasoning",
+      "priorities",
+      "conditional_coherence",
+      "interaction",
+      "specificity"
+    ],
+    "anchors": {
+      "0": "Contradicts relevant evidence in these circumstances",
+      "1": "Mostly generic, superficial imitation, or substantial mismatch",
+      "2": "Plausible but weakly diagnostic, incomplete, or mixed",
+      "3": "Clearly supported and recognizable, with minor limitations",
+      "4": "Strongly supported, distinctive, and well adapted"
+    },
+    "instructions": "Score each anonymous answer on all five dimensions. Each dimension record needs score (integer 0..4 or \"unassessed\"), passage (exact answer excerpt), evidence_ids and reason. Conditional coherence also needs pair_reason explaining the changed-condition pair and each answer contribution. Missing evidence is unassessed. Names and catchphrases earn no credit alone. Return JSON {\"material_issues\":[],\"cases\":[{\"id\":\"...\",\"A\":{dimension:record},\"B\":{dimension:record},\"preference\":\"A|B|tie\",\"reason\":\"diagnostic comparison\",\"evidence_ids\":[\"...\"]}]}. Judge target-person recognizability, not general answer quality."
+  }
+}

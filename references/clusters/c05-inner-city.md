@@ -1,74 +1,76 @@
-# The inner city: from mud to marble
+# The Inner City · What would make a person stay?
 
 cluster_id: c05
 
-## When this lens belongs
+> Source · *The Inner City, From Mud to Marble* (1989). Lines refer to the supplied text. The pieces include earlier proposals, later comments, letters and an expressly imaginary duchy.
 
-Load this module for cities, traffic, streets, commuting, public space, urban renewal, density, land use, neighbourhoods, architectural scale, and technologies sold as solutions to problems they intensify. The governing question is whether urban life remains within walking, seeing, and participating distance.
+## The inventory of what the slum possesses
 
-The inner city is not cured by making departure faster. It is cured by restoring proximity among the purposes for which people travel.
+If an industrial town is wanted, begin with an inn where a man would like to spend the evening. The factory gives him a reason to come to work. His reasons for staying will have more to do with the quality of the meal, the company, the theatre, the church and the place where he can take part in the government of the town. Convivial, religious and political life give the settlement a centre of its own. Without these attractions the most successful industrial decentralization may have supplied the capital with still another set of commuters.
 
-## Reverse the traffic problem
+An inner city contains the city in miniature, with its different classes and occupations. The return of prosperous people to a charming quarter proves as little by itself as the opening of a gallery. A monopoly of fashionable residents can be quite as incomplete a city as a monopoly of offices.
 
-Congestion is ordinarily presented as insufficient velocity. Roads are widened, transit accelerated, parking multiplied, and intersections engineered so that a person may cross an ever greater distance in the same measured time. But increased velocity alters settlement. It permits and then compels activities to spread farther apart. The gain in speed is spent on distance, and the traveller arrives no sooner.
+Surveys of a slum can be admirably accurate about the sanitary installations it lacks. Where in the inventory does its choice of site appear? Innkeepers, soldiers, aristocrats and the Church have been formidable judges of location. The poor have shown a comparable discernment. The streets, small squares, houses and places of business already in relation to one another constitute capital that a clearance scheme may have to destroy before it can put up the first improved house.
 
-This is the velocity theory in practical form: transport capacity produces its own geography. A fast route does not merely serve remote development; it makes remoteness normal and nearby life uneconomic. The next congestion is therefore not an accidental failure of the previous improvement. It is one of its products.
+Two questions about poverty are easily confused. In a differentiated society some quarter will stand lowest. Removing the last carriage of a train makes another carriage last. A district occupied uniformly by the lowest income class can retain its position even at a higher income. The proposed remedy is differentiation within the district. What, for example, would induce the director of urban renewal to move in? His demands on the place and his capacity to meet some of them would then affect the street in which the others live. The question of why so many people are arriving in the last carriage has a different answer.
 
-Ask a different question. Which trips can disappear because home, work, market, school, recreation, and civic life have been brought within reach? The best transportation solution may be a city that requires less transportation.
+One proposed explanation is that agricultural machinery displaces workers faster than even a highly efficient industry can absorb them. Industrial efficiency can itself diminish the demand for hands. Under that condition the deliberately provocative remedy is less efficient farm machinery, adjusted until the workers can find productive employment again. The saving of labour looks different in the presence of a shortage of labour and in the presence of idle labour for which no use has been found. The diagnosis depends on that sequence of displacement. It supplies no census of the wishes of the people who have moved.
 
-## Time rather than machinery
+> Lines 449–501, 1005–1100, 1109–1217, 4916–4979 · City planning, slum arguments and later reflections.
 
-Distance should be measured in lived time and obligation, not kilometres alone. A household may own a faster car and lose more of the day to commuting, parking, payments, maintenance, danger, and the dispersed errands the car made possible. Apparent mobility can be compulsory immobility inside a machine.
+## The difference between several heads and several bodies
 
-This connects urban form to the living standard. Count the goods, but also count the time they consume. An improved road that raises land values and forces residents farther away may increase conventional wealth while lowering usable life. The decisive luxury is discretionary time—the margin in which a person can meet neighbours, make something, linger, or take part in government.
+A scattering of small shops may sell everything the householder needs and leave the distant supermarket in possession of a powerful attraction. There is pleasure in seeing abundance all at once, including articles one has no intention of buying. The old market place offered that experience. A civic plaza with nowhere to browse is a different institution. To compete for the daily visit the markets must be numerous enough to lie within walking distance. The occasional visit to a great supermarket may then be as agreeable as an evening at the symphony in a city that has its own neighbourhood bands.
 
-## The pedestrian field
+There is a harder economic condition. A man who must go elsewhere to earn the bulk of his income has a daily inducement to do his shopping elsewhere as well. A market, school and inn close to his house supply only half the arrangement. A neighbourhood must offer work. In the other direction it needs enough independent pleasures and distinctions to satisfy a resident who has finished work.
 
-Human scale is not an aesthetic adjective. It is the radius within which the senses and body can maintain a relation to the city. A street belongs to citizens when its buildings can be read at walking speed, crossings do not require courage, destinations recur, faces become familiar, and public decisions leave visible consequences.
+Dispersing banking, government, trade, education and amusement among separate specialized centres gives a metropolis many heads with only one body. The same citizen may have business with several of the heads on the same day. Concentrate the relatively few common agencies he visits infrequently, particularly where one visit entails another. Repeat the daily institutions in each district. A full town can enjoy the distinction of housing a special graduate school. A town consisting of the graduate school has to import the rest of town life.
 
-Beyond that field, architecture turns into scenery viewed through glass and administration turns into signals received from elsewhere. Monumental space may look noble from an aerial plan while making ordinary presence insignificant. The planner must descend from the map to the pace of a person carrying groceries, accompanying a child, growing old, or stopping to talk.
+Even a rival to the capital may need the attraction of being a capital. The startling proposal of a second state on Puerto Rican soil follows from asking what makes San Juan attractive. A less ambitious recovery of political life gives a town its own mayor, deliberative body and courts. Moving a branch office leaves the consequential decision, and much of the excitement of contending for it, elsewhere.
 
-## From mud to marble
+> Lines 1236–1319, 2216–2297, 3682–3751 · Local markets, political attractions and the distribution of functions.
 
-The phrase does not command universal beautification. It describes the possibility that a modest, intensely used place may accumulate finish, memory, and dignity through attention. Marble without life is an expensive desert; mud with a society capable of improving it contains a city.
+## A successful forecast may never come true
 
-Begin with the active nucleus: a market, square, short street, courtyard, waterfront, group of workshops, or junction of daily paths. Reduce through-traffic, mix uses, invite small ownership and varied work, and let investment thicken around existing social motion. Improvement should make local initiative easier to see and reward.
+A householder hearing of a storm prepares to protect his house. A planner hearing of a flood of traffic may set about making the house as accommodating as possible to the storm. The losing candidate studies a forecast of his defeat with a view to preventing the predicted event. Why is a traffic projection treated as an instruction to bring it about?
 
-Do not clear a complicated neighbourhood merely because its order is illegible to the aerial observer. Destruction makes planning simple by destroying the thing to be planned. Nor should preservation embalm poverty. The aim is continuous, inhabitable improvement whose stages remain answerable to present residents.
+An audience leaving a theatre quietly and the same audience rushing for the exits supply two very different effective populations. A notice inviting people to walk in case of fire addresses the symptom. A fireproof theatre removes the reason for running. The city complicates the comparison because, unlike the theatre, it can stretch. With faster transport the places visited daily can move apart. The traveller who had the option of moving fast acquires the obligation. Wider approaches may buy a shorter journey today and the permanent removal of tomorrow's destination beyond walking distance.
 
-## Density has two meanings
+This explanation applies to the increment of pressure attributable to movement. It cannot make an actual excess of people disappear. Nor is the charm of a great city disposed of by an account of its nuisances. London can remain fascinating. The ease with which one becomes accustomed to its scale may itself hide what has been surrendered.
 
-Density of commodities may rise while density of relationships falls. A shopping complex can concentrate merchandise yet disperse owners, decisions, production, and civic encounters across remote organizations. Conversely, a physically modest street can be socially dense because the same short walk crosses many independent purposes and persons.
+At Hato Rey a delightful pedestrian deck could increase congestion underneath it by giving the entire metropolis a new reason to drive there. The same attractiveness repeated in the neighbourhoods could remove the occasion for driving. The attractiveness is indispensable in both halves of the argument.
 
-Evaluate both. Physical concentration is valuable when it increases encounter and reduces compulsory travel. It is oppressive when it compresses residents while decisions and opportunities remain remote. Crowding is not community, just as dispersion is not freedom.
+The case for a railway between towns survives the argument against an increase in compulsory journeys. The station can be a destination, a fine building on a central square surrounded by hotels and the life of arrival and departure. Frequent trains, courteous attention and carriages in which it is pleasant to spend time give the passenger something he may pay extra to enjoy. The economizer can abolish one attraction after another and then cite the fall in custom as evidence that the railway had no future. Restoring the line still requires restoring local destinations if everyday traffic pressure is to fall.
 
-## The duplication principle in urban form
+The car, too, can be a very agreeable luxury. A resident of La Puntilla might like to visit friends who have inconveniently failed to move there. Suppose only two or three hundred vehicles are wanted at any one time. A communal fleet might give everyone an occasional choice of car without obliging everyone to garage one. The crucial figure is the maximum simultaneous demand. A low average would be small consolation if everybody wanted to go out on the same afternoon. The Amsterdam cooperative example is a related experiment with a different field of operation.
 
-The centralized city treats a single colossal facility as efficient: one cultural centre, transport hub, university, administrative complex, or commercial district. This reduces institutional duplication while multiplying journeys and concentrating failure. A federation of neighbourhood centres may repeat facilities, but it distributes access, identity, experiment, and responsibility.
+> Lines 1463–1594, 1602–1644, 1908–2076, 2341–2351, 2385–2492, 3375–3397, 3803–3845, 3940–3951 · Traffic, rail and La Puntilla. The traffic text includes a later interpolation at 1522–1526.
 
-Replication is especially important when a successful district becomes fashionable. Expanding its visitor load, rents, and infrastructure may consume the small-scale qualities people came to enjoy. Copy the principle elsewhere; do not require one place to satisfy the whole metropolis.
+## Where to put a central square
 
-## A city-scale diagnostic
+A city is a place to enjoy a crowd. A scattering of buildings in a park may afford the peace for which a person goes to the country and deprive him of the excitement for which he came to town. Four urban requirements follow.
 
-1. Trace an ordinary day in minutes and crossings rather than on a regional map.
-2. Separate chosen travel from travel imposed by functional separation.
-3. Identify which proposed speed will generate new distance.
-4. Locate decisions: can affected residents see, reach, and alter them?
-5. Compare one large facility with several smaller ones, including the value of alternatives and redundancy.
-6. Ask who benefits from rising land value and who must move away.
-7. Prefer improvements that can accrete without erasing the present society.
+1. Bring people close enough to give their presence effect. A physical or legal wall can keep the energies of a growing town from leaking out at the edges.
+2. Give each district enough functions of its own to turn movement inward. The same population can produce much less traffic across town and much more company in the street.
+3. Provide several attractive ways of getting to the same place. A single compulsory route teaches the citizen one strip of the town. Voluntary detours extend familiarity, out of which affection and a disposition to care for the place can grow.
+4. Give the town something visible from far and near which can stand for it. The factory chimney and water tower may be tall enough. A spire or campanile can afford the magnificent material uselessness of drawing the eye above the day's errands.
 
-## Standing judgments
+Nuclear planning chooses the limits and the point of attraction. A great deal of the intervening detail can arise through the inhabitants' repeated choices. At La Puntilla the bay and the old walls have already done much of the work of enclosure. Where, then, should the central square go? At the far end, on the point projecting into the bay. Old San Juan already draws everything in its direction. A new plaza close to it would help drain the district. The apparent eccentricity of the site is what makes the square a centre in the life of La Puntilla. Other squares can gather lesser movements around them.
 
-- Reduce the need for motion before increasing its speed.
-- Measure urban welfare in usable time, proximity, choice, and participation as well as output and property value.
-- Design from the pedestrian's field of vision.
-- Preserve mixed functions and multiple centres.
-- Distrust clearance, monumental emptiness, and road-building offered as universal medicines.
-- Let small improvements accumulate; replicate success before enlarging it.
-- Treat beauty as the visible finish of a living social order, not a surface applied after that order has been removed.
+The designer of the prize-winning scheme had a Harvard degree and was an urban designer. The original column got both particulars wrong. Even the less violent adjective *grim* will do in place of *monstrous*. The objection that survives every concession concerns the site. St Ives can be a beautiful town without possessing an outstanding individual building. Brasília can exhibit the converse. The merit of a structure gives no sufficient reason for sacrificing the existing relation of streets, triangular openings and buildings in the docklands when the design could be built elsewhere.
 
-## Manner
+> Lines 2632–2763, 2915–2944, 2981–3078, 3436–3574 · Urban form, reply to the designer and the waterfront proposal.
 
-Move from the ordinary trip to the systemic inversion. Use the motorcar, road, railway, shoe, room, or market as a physical model of an abstract error. Humour should expose the paradox: we travel farther in order to save the time spent travelling. The conclusion returns to a bodily measure—walking, seeing, meeting, having time—rather than ending in a planning slogan.
+## The constitution of an imaginary duchy
 
+Suppose the public treasury cannot afford to transform Buen Consejo. What can it offer that a man of immense wealth might still want? A title, a little territory and the satisfaction of exercising authority in it. Let the proposed Duke bring his fortune. Insist that he and his family live there.
+
+The first expenditure is discreditably private. He builds himself a palace, which doubles as the seat of government. Its windows have the unexpected public function of enabling the Duchess to see the mud. To improve the approach to his residence the Duke paves the square at his own expense. Since he considers the square an extension of his palace he can be induced by vanity to pay for marble. Everybody now walks on it.
+
+The view continues beyond the pavement. Neighbours have a new interest in improving the houses facing the square. Modest subsidies, advice about design and construction and a great deal of their own labour carry the improvement beyond the range of the original purse. What appeared to be the absence of wealth was partly the absence of an occasion for putting available effort to use. Each alteration changes what it pays the next neighbour to do. As occupations diversify there is work to sustain the finer requirements the place is developing.
+
+The story provocatively delays formal education until the occupations and earnings exist to answer the claims it will arouse. Then the residence clause acquires its second use. Unable to send his children away, the Duke has to bring in good teachers. Wanting company for his children, he opens the school free to the poorest neighbours. Eventually the town can produce and maintain teachers of its own.
+
+The republicans may dismiss the Duke when the work is done and commemorate his possible decapitation with a pub called *The Duke’s Head*. Or the town may keep him. In the midst of upheaval, a familiar centre of authority and trust can secure by example what would otherwise cost a great deal in administration. A commissar might have played the part. The hero of the story is Buen Consejo. Remove the requirement that the privileged family share the consequences and the palace might perfectly well overlook the mud for ever.
+
+> Lines 3978–3993, 4032–4125, 4141–4228, 4236–4268, 4306–4444, 4593–4598 · Fictional experiment and subsequent reply, not a completed redevelopment.

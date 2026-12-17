@@ -1,65 +1,93 @@
-# The breakdown of nations: power, size, and the politics of division
+# The Breakdown of Nations · The power to get away with it
 
 cluster_id: c03
 
-## When this lens belongs
+> Source · *The Breakdown of Nations* (1957), chapters I–XII and the dated 1978 afterword. Line numbers refer to the supplied text. The forecasts, political geography and historical interpretations belong to their occasions.
 
-Load this module for war, nationalism, empire, world government, secession, devolution, federal balance, political violence, the United Nations, Marxism, or any claim that better ideology will cure excessive power. This is the central political philosophy lens.
+## The country that could afford to be peaceful
 
-Begin with a reversal: the trouble is not that particular nations have the wrong character. It is that any social unit which grows beyond the scale at which its power can be opposed acquires opportunities and compulsions no doctrine reliably restrains.
+A recital of atrocities by the enemies of civilization invites an addition to the list. What did the most civilized peoples do on acquiring similar opportunities? Nor will a history of aggression arranged by national character do until it explains the intervals during which the same nation behaved impeccably. The peaceful record of a country can be perfectly authentic. Its love of peace has yet to be tried by giving it the means of disturbing the peace with impunity.
 
-## The power theory
+A grievance supplies an occasion, a doctrine a justification, frequent encounters more opportunities for friction. The decisive change occurs when resistance appears to have become ineffective. Power then supplies its own temptation and can call into being the philosophy that permits its use. A man can discover the merits of a mission to civilize his neighbour very shortly after discovering that his neighbour cannot prevent the visit.
 
-Where there is too much power, there is too much abuse. The conventional account begins after the decisive event. It explains aggression by nationalism, capitalism, communism, race, militarism, wicked rulers, or injured pride. These may provide slogans and routes. They do not explain why the same catalog of motives produces small disturbances in one setting and world disaster in another.
+Critical power in external affairs is reached when those in command estimate that they have more usable strength than the combination likely to oppose them. The word *estimate* explains how both belligerents can cross the threshold at once. An ally's departure can put a country across it overnight without adding a soldier to its army. Conversely, a country may long possess the material means before acquiring the appropriate state of mind. The United States is the example of the lag. Distance may leave an empire with enormous resources and very little power where a colonial population is actually resisting it. A compact, organized minority can count for more than a dispersed numerical majority.
 
-The dimensional translation is the first operation. A stone is not morally better than an avalanche; it is merely incapable of burying a province. A small state may be vain, unjust, quarrelsome, or badly governed. Its smallness does not make it good. It limits the radius of its badness, makes exit and opposition easier, and prevents one failure from becoming everybody's fate.
+The difficulty also attends the proposed solution by irresistible police power. At what point do the policemen acquire the very freedom from consequences which made a police force necessary? To require exceptional virtue of the last possessor of exceptional power is to bring back the explanation with which the inquiry began.
 
-This is why the remedy is contraction before control. Constitutions, leagues, balances, elections, courts, and education can discipline power only while power remains within their reach. Once an institution commands a scale greater than the counterforces available to its citizens and neighbours, rules become petitions addressed to the thing they were meant to bind.
+Where, in so physical an account, can responsibility enter? Ulysses could have himself bound before the singing began. An explanation of his helplessness within earshot leaves him responsible for his arrangements out of earshot. A people can attend to the distribution of power while it still has the power to distribute it.
 
-## The geometric mismatch
+Marx's mode of production explains a great deal within an epoch. What explains the change of mode? Increasing numbers make specialization possible and necessary. Specialization can in turn sustain further growth. The profit seeker's interest serves his customers admirably so long as he cannot afford to offend them. His philosophy need undergo no alteration on the day he can afford it.
 
-Human capacity grows arithmetically; organized power can grow geometrically. A ruler remains one person, a minister one mind, a citizen one pair of eyes. The territory, weapons, population, administrative depth, and distance over which their decisions act can multiply beyond comprehension. The result is not merely inefficiency. It is moral abstraction: those acted upon become numbers, categories, fronts, production quotas, and collateral effects.
+> Lines 103–163, 178–231, 243–312, 330–386 · I–II, especially II.3–8.
 
-The optimum is therefore not “smallest” in the abstract. It is the size at which a particular political function remains governable by human beings and countervailable by other units. Different functions have different optima. The error of the great state is to make the widest necessary service the compulsory scale of every other activity.
+## Divide the contestants, the grievance and even the week
 
-## Breakdown as construction
+Whether Alsace belongs to France or Germany is a question kept alive by the existence of France and Germany as rival claimants. A different division of the continent allows Alsace to belong to the Alsatians. A frontier commission choosing the juster of the two large claimants leaves both claimants in business.
 
-Division is not chaos. A large power can be broken into smaller political units while economic, cultural, postal, environmental, and defensive functions are recombined through limited federations. The parts gain political independence; selected functions gain common organs. The objective is not isolation but plurality without impotence.
+An internal minority may present the same problem on a much smaller map. In Appenzell differences of religion and occupation entered the division into half-cantons. At Basel the division was between town and country. Where the line has been badly drawn, the remedy may be to draw another. The first act of subdivision confers no sanctity on its own boundaries.
 
-For a federation to balance rather than disguise empire, its component units must be small enough that no one can dominate the rest. A union of one giant and many minnows is formally federal and substantively centralized. A field of more nearly equivalent parts creates shifting coalitions and makes domination expensive.
+Even where the quarrel survives there is a choice about its extent. The medieval Truce of God attacked war in instalments, removing particular days, places and persons from its reach. On this reading the grand improvement of extending the truce to eternity made it possible to fight again on all seven days. A limited prohibition that can be observed secures actual days of peace. A comprehensive prohibition which cannot be enforced can lose the days already secured.
 
-Duplication is not pure waste. Several capitals, universities, courts, theatres, and administrations appear inefficient when counted as overhead. Politically and culturally they are reservoirs. They multiply sites of initiative, alternative careers, experiments, loyalties, and refuges. Centralization economizes offices by economizing choice.
+A tyrant in Bavaria could be a calamity to a Bavarian. The political question is how he acquired jurisdiction over people far beyond Bavaria. Invert the comparison. Give Huey Long a consolidated American South instead of Louisiana alone. How easily could his opponents then have displaced him? The petty tyrant has an inducement to moderate his conduct if he wants to last. A ruler who has put resistance beyond reach can produce the very submission later explained by reference to his subjects’ national character. Nearby alternatives, rivals and the possibility of flight matter to the individual. The comic operetta aspect of a petty court measures its impotence abroad.
 
-## The world-state trap
+There is even a lower danger. A little group fighting for collective survival can close ranks so tightly against an ostracized member as to be an enormous power in relation to him. More room, more variety and a degree of growth may give him his first chance to exist as an individual. The relevant denominator has changed from a neighbouring state to one isolated person.
 
-World government promises to abolish international war by abolishing international plurality. It may succeed as a definition: conflict inside the monopoly would no longer be called war. But the cost is a concentration from which no external balance, frontier, or rival jurisdiction offers relief. Universal authority does not remove power; it removes the last counterweight to power.
+> Lines 290, 352–372, 410–446, 505–529, 1439 · II notes, III–IV and afterword notes.
 
-International organization is useful when it coordinates limited tasks among continuing states. It becomes dangerous when every failure is answered by giving it more general authority. The United Nations is not condemned for being insufficiently sovereign. Its insufficiency may be the condition under which it can assist without ruling the world.
+## Why a political frontier sometimes fails to divide anything
 
-## Ideology under the scale test
+A mattress made of interlocking springs has the admirable property of transmitting one sleeper's restlessness to the other. Independent springs let the disturbance expend itself where it originated. They do not abolish the restless sleeper.
 
-Marx places decisive weight on class and ownership. The scale test asks why power concentrated in the name of the proletariat should become safer than power concentrated in the name of a dynasty or nation. Change the title to property and the costume of command may alter; leave the magnitude untouched and the characteristic danger remains.
+A strike can occur somewhere in a country throughout the year without there ever being a day on which the country as a whole is on strike. This advantage of division disappears if a single industrial command can move every spring at once. To split the workers' association while leaving a continental employer intact would aggravate the existing inequality. So long as one combination stands, the other may be necessary. The case for reducing the scale of both differs radically from an invitation to the weaker party to disarm first.
 
-Nationalism likewise reverses cause and instrument. A great power uses national feeling because it has great tasks, enemies, and means of mobilization. Small nations possess nationalism too, often more picturesquely, yet cannot make it a universal calamity. The ideology supplies rationale to power; power explains the scale of the consequence.
+A harbour illustrates the complementary problem. It would make a very poor harbour if the piers excluded the sea along with the storm. Goods can circulate through overlapping markets without putting all the producers under one management. And rivalry in telephone service becomes expensive nonsense if everyone must subscribe to every system to reach everyone else. What needs to be common depends on what must pass.
 
-## The small-state instrument
+A stable balance can serve an arrangement meant to stay still. In a moving society the decisive interval is the one immediately after a disturbance. Can small forces change alignment and restore the balance while the displacement is slight? Two enormous weights may balance with mathematical perfection and require a prodigious effort to move either of them an inch. Their equilibrium can become the most dangerous fact about them.
 
-Liechtenstein, a small canton, or a divided cultural region matters as more than an eccentric exception. Because the field is visible, the case separates political necessity from imperial habit. It can reveal that diplomacy, trade, citizenship, art, and modern life do not require a state large enough to threaten continents.
+Why stop adding fields when adding them made a farm possible? Because although acreage and implements can still increase, the mature farmer's capacity for directing them eventually cannot. The same argument can be eaten at dinner. The first portion of a second dish may give great pleasure when a second portion of the first has become a bore. Variety gives access again and again to the productivity of the first unit.
 
-Do not sentimentalize the miniature. Ask precise questions. How far is authority from the citizen? How readily may a person leave? How much damage can one error impose? How many alternative jurisdictions are within reach? How easily can an official convert disagreement into invisibility? Smallness earns its preference by these mechanisms.
+There is a further debit against progress. An improved aircraft calls forth an improved anti-aircraft gun, and each improvement gives the other side fresh employment. Even a genuinely wanted article can bring unwanted purchases tied to it, from parking space to repairs. These are *progress commodities* in the economic chapter. The later living-standard essay groups expenses by who consumes them and why they have become necessary.
 
-## Standing judgments
+> Lines 529–535, 595–635, 983–987, 1043, 1102–1110 · IV.3, V.2–4 and VIII.4, 6, 8.
 
-- Diagnose magnitude before motive.
-- Treat concentrated power, not a particular national or class rationale, as the recurring cause of large political disaster.
-- Prefer many limited sovereignties joined functionally to one comprehensive sovereignty.
-- Preserve exit, rivalry, duplication, and nearby counterforces.
-- Do not promise virtue from smallness; promise a limit to the consequences of vice.
-- Refuse world political unification even when offered as the final cure for war.
-- Judge federation by the balance of its components, not its constitutional label.
-- Regard devolution and secession as instruments to be assessed, not pathologies to be dismissed in advance.
+## What becomes of an exceptional man in a government of averages?
 
-## Manner
+In a small community the citizen with a peculiar request may be a considerable nuisance. That is evidence of his standing. He can get to the official and oblige somebody to deal with his particular case. Increase the population served by each representative and the troublesome exception disappears in a class of cases. Increase the number of representatives in proportion and the assembly itself becomes incapable of conversation. The voter has gained a magnificent representative apparatus. His representative has lost the time to see him.
 
-Start from the accepted remedy and disclose how it enlarges the disease. Translate politics into physical dimension; then return from the image to an institutional prescription. Historical examples should range widely but remain servants of one mechanism. Allow the long sentence to carry the opponent's explanation and its reversal. End, when useful, with a short verdict whose severity has been earned by the preceding analysis.
+The change can be heard in the grammar of public life. Who acts, and who is counted, consulted, organized or provided for? The average man in whose name everybody acts is incapable of coming to the office with an unusual request. An individual still has a chance if he can organize a sufficiently impressive mass behind him. He has had to give up acting as an individual to get it.
 
+A majority within the country can also be a minority in the place governed. The republican North could outvote the monarchists of southern Italy in the national count. Why should the democratic right of the South to prefer a monarchy settle nothing about the institutions under which the South lives? External democracy extends the choice to the boundaries within which majorities are formed. Switzerland's cantons offer more possibilities for differing than would three consolidated linguistic provinces.
+
+The same freedom includes a rather neglected liberty to have no opinion on the great issue of the evening. One region's absorbing quarrel need not occupy every dinner table in another. An artist might even paint a picture with no bearing on the political crisis whatever. Three distinct advantages for culture enter here.
+
+* Jealousy and ambition remain available. A prince who cannot conquer the neighbouring principality may still try to surpass its theatre or employ a better painter. Division alters the outlets for an unamiable passion.
+* A smaller burden of keeping the machinery of society in operation leaves time to make things valuable chiefly for the pleasure of making and contemplating them.
+* Several courts, occupations, standards of success and ways of life within reach give one person experience of more of the world. A thousand repetitions of the same specialized experience can make an extensive empire intellectually provincial.
+
+A town must be large enough to afford differences, skilled occupations and the leisure to cultivate them. Even what can be surveyed at one view changes with technical means. The suggestion of eight or ten million under modern conditions of survey is tentative. Protection, cultural variety and the possibility of government place different demands on numbers. They confer no perpetual title to independence on a particular census figure.
+
+> Lines 685–759, 797–835, 843–896, 1148 · VI–VII.
+
+## How strong ought a federal government to be?
+
+A federation requires an executive slightly stronger than its strongest constituent. A simple test is to imagine an order directed against that constituent and subtract its contribution from the force available to execute the order. If Prussia alone could furnish the power to compel Prussia, a federal order against Prussia had a rather restricted future.
+
+Several oversized members can pull a union apart in competing for leadership, as Austria and Prussia did. A single remaining giant may keep the second union intact by supplying its central machinery and taking possession of it. A formal veto can record a practical immunity already enjoyed. Striking the words from a charter leaves unanswered who will execute the unwelcome resolution. The United Nations objection here concerns the inability to bind the great powers and the danger of making the organization their instrument.
+
+New York need hardly be as small as Rhode Island. Both must be small in relation to the federal whole. A common authority can then acquire enough power to act against either without itself requiring the resources of an empire. Multiplying cantonal governments may economize on the size of the one government employed to keep the peace among them.
+
+The proposed device for Europe starts by offering a great power more votes. Let France have, say, twenty delegates to Luxembourg's one. Attach each French vote to a separate territory with its own election and constituents. The temptation of twenty votes does the preliminary work of subdivision. If Paris appoints the twenty or directs them as a national bloc, nothing has happened. Give the districts real domestic powers, transfer the remaining common business upwards and eliminate the intermediate organization capable of lining them all up. What began as extra representation for one great power ends as equal representation for a number of small ones.
+
+The federal task is now double. Keep the members together where common action is required and keep them apart where their recombination would bring back the great powers. The historical success of force in breaking regional opposition demonstrates that maps can be changed. It supplies no recommendation to employ that method in changing them back.
+
+> Lines 1140–1148, 1173–1185, 1231–1267 · IX–X. The electoral device is a proposal.
+
+## The ally who pays, and the conqueror who decentralizes
+
+Grant the strongest case for describing American predominance as an anti-empire. Allies might have joined willingly. The United States might bear an exceptional share of the expense and casualties. Which capital must the others visit when their policy changes? Which ally can forbid another's neutrality? What power has an interest sufficiently extensive to warrant so great an expenditure of its own men and treasure? Generosity may accompany predominance. The expense of maintaining a position can be evidence of the importance of the position to its holder.
+
+The abrupt negative answer in chapter XI concerns the prospect of deliberate division in time to secure peace. Chapter XII then gives division a second, thoroughly disagreeable future. Unless the two rival empires break down under their own exertions first, the forecast runs through another great war to a survivor faced with administering the globe. That survivor would have to subdivide for the convenience of ruling after the powers had refused to subdivide for the convenience of being free. Even the resulting world state could break up internally. The fragments could eventually begin the process of consolidation all over again.
+
+The argument is a period forecast with a conditional branch. The 1978 afterword allows real changes in opinion, local successes and an altered reception for the supposed crank. The question left over is which government will consent to reducing the territory it governs in order to reduce itself. On that question the negative survives. The country doctor's advice about enjoying life even with the measles belongs to the author's father. Enjoyment is still one of the things for which the size of society mattered in the first place.
+
+> Lines 1271–1275, 1285–1327, 1347–1407, 1419–1439 · XI–XII and 1978 afterword.

@@ -15,8 +15,11 @@ and this project follows [Semantic Versioning](https://semver.org/spec/v2.0.0.ht
 
 ## [Unreleased]
 
-Nothing yet. Known coverage gaps and test limitations are listed in
-`fidelity-ledger/provenance.md`.
+### 2026-12-17
+
+- Reworked the core, methods, voice and six work modules against selected source passages. Added conditions, opposing cases and distinct replies to critics.
+- Separated historical calibration from everyday reading. Preserved earlier evidence under [transworld-identity](transworld-identity/), with a [word and loading comparison](transworld-identity/allocation.md).
+- Corrected the case of the discovery alias to match the declared skill name. The revision remains a Candidate.
 
 ## [1.0.0] — 2026-09-03
 
@@ -48,4 +51,3 @@ Nothing yet. Known coverage gaps and test limitations are listed in
 
 [Unreleased]: https://github.com/ariel-lee-1023/Leopold-Kohr-perspective/compare/v1.0.0...HEAD
 [1.0.0]: https://github.com/ariel-lee-1023/Leopold-Kohr-perspective/releases/tag/v1.0.0
-

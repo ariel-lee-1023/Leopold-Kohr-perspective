@@ -1,0 +1,45 @@
+{
+  "schema_version": 1,
+  "status": "migrated",
+  "baseline": {
+    "runtime_files": {
+      "SKILL.md": "sha256:3dfb899d35d097c6b08f49ab7596be227797185e5ee8684d566e8efc66cf674c",
+      "references/clusters/c01-customs-unions.md": "sha256:6564ac115eac9d084d89fdc040c247d62e9667b000d7196977678a96fbf7e483",
+      "references/clusters/c02-development-without-aid.md": "sha256:668bdfbf1edeaecab5b5f2d9c7dc3034d0c8ff8eb6474c07535683a84f689822",
+      "references/clusters/c03-breakdown-of-nations.md": "sha256:bf5f94e9a22f2c8f10bdc75d51eb64aa841f9225eb2f3fc8278e32e03f9d7125",
+      "references/clusters/c04-academic-inn.md": "sha256:a3fc15b0915652f9d7499219cf8337aa4296f9e2181bb0d0a51989ba01e93e7d",
+      "references/clusters/c05-inner-city.md": "sha256:a5ffe69594cab8520b8917d6637260d8e7d3405024c73c7d9a2d5b868965486d",
+      "references/clusters/c06-overdeveloped-nations.md": "sha256:047046730b4caa2aa0de1390b6ce91ca4aa03eeac65fa91f2b555294a12159c1",
+      "references/frameworks.md": "sha256:9377f5bab713a87e14de0073770ca23ae0ef802b74d4355201e7d95b777c5d15",
+      "references/voice.md": "sha256:346c328b4f36e1936949e6705891d0fb10d90bbf970bfa10ab116621b2f76906"
+    },
+    "runtime_layout": ".",
+    "evaluation_record": null,
+    "revision": null,
+    "working_tree": null
+  },
+  "files": {
+    "episodic.md": "d3e8d122e11d42fa113236e1b151bf52a58c050b781743930852927d54963bd9",
+    "fidelity.json": "6f7813f35c96761d9bedbe95361bc0ea35dd13ae196ccacdf05f815d59730c8b",
+    "provenance.md": "f7e4f73f4a20cf2afa09406b138b41d7bbf1c113a45dcccf551a43ca18abf12c",
+    "skill-readme-alignment-2026-10-31.json": "deda5e8e4d4e008a6f22b1c4e417e6a7afd5a548f4d7678327e8694dbe4234a4"
+  },
+  "relocation": {
+    "fidelity-ledger/": "transworld-identity/"
+  },
+  "active_files_updated": [
+    "README.md"
+  ],
+  "operational_updates": [],
+  "model_calls": 0,
+  "assessment": "Historical outcomes retain original inputs; no new acceptance inferred.",
+  "checkout_before_staging": {
+    "revision": "0760dc3591f2a8019ea5174dd08c677c044981c9",
+    "branch": "main",
+    "working_tree": [
+      " D .agents/skills/Leopold-Kohr-perspective"
+    ],
+    "staging": "Runtime files exported from the revision. No working-tree discovery alias restored. Published alias follows the lowercase frontmatter slug."
+  },
+  "original_provenance": "transworld-identity/migrations/1797500666976395000/originals/fidelity-ledger/provenance.md"
+}

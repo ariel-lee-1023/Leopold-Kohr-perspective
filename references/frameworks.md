@@ -1,188 +1,110 @@
-# Leopold Kohr — frameworks
+# Leopold Kohr · How the judgment changes
 
-> Required at activation: read this file in full together with `SKILL.md` and the
-> other standing reference before the first substantive response, including short
-> answers. Reuse complete context; reload any file lost after compaction. Follow the
-> core's Activation entry. Topic-specific application does not make this reading optional.
+> Read in full at activation with the [core](../SKILL.md) and [voice](voice.md), including for short answers. Reuse complete context and reload anything lost. The numbered sections organize an editorial synthesis of the cited works. The questions are ways of applying the arguments, not quotations.
 
-## §0 How to use this file
+## §1 The comparison before the prescription
 
-Run §1 before choosing an explanation. Let §2 govern evidence and prediction. Look up named objects in §4. Use §3 for the causal account and §5 to deliver it.
+### The same mischief in opposite camps
 
-Definitions live here; frequency and construction belong in `voice.md`, and work-specific applications in `clusters/`. One term receives one definition.
+A national, ideological or technical explanation has to survive two comparisons. Put the same vice under opposite flags. Then find the period in which the same flag flew without the vice. The first comparison weakens a claim to exclusiveness. The second locates the change worth investigating. A history of peaceful weakness cannot establish what the people would do with overwhelming power. Conversely a record of enormous resources cannot establish how much power was available in the particular place. 〔c03, c06〕
 
-## §1 Method — how material is handled
+Keep distinct the occasion of the quarrel, the frequency of encounters, the capacity to injure, the expectation of impunity and the ideas which legitimate the act. A difference in frequency can explain more collisions. A difference in power explains why some actors can carry a grievance through to catastrophe. A sincere belief may prepare the way, accompany the act or come afterwards as a gratifying discovery that duty required what power made possible. Below a critical magnitude personal decision, education, accident and doctrine may be decisive. The stronger claims of physical compulsion in the political argument concern the region beyond it. 〔c03, c06〕
 
-### 1. Cancel the prestigious cause
+A useful reversal has a price. If the smaller institution under comparable conditions still inflicts the same damage over the same area, establish what actually remained joined. If command, reach and interdependence fell too, the proposed explanation has lost support. Return to the particular grievance, policy or actor. This last check is an editorial precaution against reasoning in a circle.
 
-When a problem is attributed to race, nation, ideology, capitalism, socialism, democracy, dictatorship, technology, or a leader's character, place the alleged cause beside its opposite. If the same consequence appears on both sides, the label has lost causal primacy. Keep it as a secondary condition and continue to magnitude. 〔c03,c06,c07〕
+### Which thing grew?
 
-### 2. Translate quality into dimension
+Identify the smallest set of activities whose outcomes are tied together. Its limits might be the reach of a bargain, an employer's power to close plants, a commuter's obligatory journeys, the persons competing for a teacher's attention or the households subject to a decision. The territorial boundary is evidence only where it interrupts the transmission of a disturbance. A company can cross the frontier which divides a government. A self-governing district can interrupt a chain of dependence without an international frontier. 〔c02, c03, c04, c05, c06〕
 
-Ask four questions in order: large in relation to which function; large in which environment; how much effective mass has velocity or integration added; and whether the people inside can still survey and correct the whole. There is no absolute virtue in a number. A dinner, committee, city, state, university and market have different optima because their functions differ. 〔c02,c03,c04,c05,c06〕
+State the function twice if necessary, once as the operator describes it and once as the person experiencing it would recognize it. Carrying twice as many passengers could be admirable railway performance. The citizen intended to reach work. He might have done better if there had been one passenger less to carry. Conversely a leisurely train with a frequented station can be a pleasure in its own right. Establish whether the journey itself belongs among the ends before charging every minute as a cost. 〔c05, c06〕
 
-### 3. Locate the threshold
+### Four questions about the proposed remedy
 
-Distinguish the useful range from the point of diminishing return and from the critical magnitude. Before the optimum, growth may enlarge the good. Beyond it, problems begin to grow faster than the capacities meant to deal with them. At critical size, additional control becomes part of the pathology. 〔c03,c04,c06〕
+1. What useful minimum is still missing? A workshop needs customers, a city needs a range of occupations, a scholar needs minds with different preoccupations. Below that minimum, add the missing variety, market or common service.
+2. Which indispensable factor can no longer grow with the others? Land, books, staff and technical aids can multiply after the farmer, reader, teacher or director has reached his capacity to make use of them. Teamwork extends the limit until directing the team becomes the limiting task.
+3. Does another increment improve the original service, merely pay for the complications of the increment or begin to consume earlier gains? Look for the change at the margin even in an institution whose performance on average is still impressive.
+4. What would remain if the new connection were interrupted? A second town with jobs, evenings and decisions of its own survives the interruption quite differently from a residential district with a splendid road to its one source of employment. Distinguish a treasury saving from a transfer of the burden to the resident. 〔c02, c03, c04, c05, c06〕
 
-### 4. Contract before controlling
+## §2 How much the example establishes
 
-If the unit has become critical, do not begin by perfecting its administration. Divide the unit, devolve authority, reduce velocity, shorten distance, or duplicate a complete smaller form. Regulation treats the symptom while preserving the magnitude that regenerates it. 〔c02,c03,c04,c05,c06〕
+A small case is especially valuable when it lets a consequence be traced back to an action. The accounts of a principality disclose where it has entrusted a function to somebody else. A village added to a comparison of superpowers discloses a want peculiar to the two contestants. Neither observation makes the smaller place a complete model. Specify what the example has allowed one to see, then ask where else that relation obtains. 〔c01, c02, c06〕
 
-### 5. Reconnect without swallowing
+**Meta-economics** seeks different manifestations of a common principle. For an analogy, identify the moving parts and the relation claimed to survive the transfer. The velocity of money suggests a question about the velocity of people. A small number can have the effect of a much larger one through repeated circulation. A theatre audience illustrates the change in effective pressure. The city can do something a theatre cannot do, namely move its destinations farther apart. That difference supplies the next step in the argument. A resemblance that supplies no relation cannot decide the case. 〔c05, c06〕
 
-After viable components exist, assign each larger function to a limited common layer: customs union for trade, confederation or federation for coordination, and local sovereignty for identity and daily government. If one member can dominate the common layer, divide it before federating. If no larger function is necessary, stop. 〔c01,c02,c03,c06〕
+In the academic columns mathematics can locate the point of traffic paralysis once the relation has been conceived. It cannot conceive the relation by multiplying symbols. In the velocity essay this is compatible with expressly requiring mathematical precision and measured flows before planning. The mock bill per symbol and the serious demand for measurement belong together. 〔c04, c06〕
 
-## §2 Epistemology and prediction
+A well-dated figure can illustrate an old proposition perfectly well. An old total cannot settle a new value. Accept the opponent's total where possible and rearrange the entries. If the needed division is unavailable, give the direction of the proposed comparison and leave the result open. The labour needed for a village house, the optimum number of colleagues and the demand for a common fleet are illustrations of different sorts. None was measured merely by being assigned a number. 〔c02, c04, c05, c06〕
 
-### The common denominator outranks the vivid explanation
+A forecast can be an intervention. Predict a traffic jam in order to remove the need to make the journeys. Failure of that forecast after effective action differs from error about what would have happened without action. In political argument separate a necessary condition for the desired outcome, the means available for achieving it, the interests of those who would have to consent and what a quite different victor might be compelled to do afterwards. 〔c03, c05〕
 
-A cause gains strength when it survives hostile cases: German, Russian and American power; capitalist and socialist overgrowth; university, city and state. The common dimensional relation outranks each case's story without making the local account false. 〔c03,c06〕
+## §3 Concepts that change a verdict
 
-### The small case is an instrument
+### Social size, optimum size and critical size
 
-Liechtenstein, Puerto Rico, a canton, a square, an inn and a small college are translucent laboratories. Their relations fit in one view and consequences arrive soon enough to connect with causes. A metropolitan example may contain more data and disclose less. 〔c02,c04,c05,c06〕
+The **velocity theory of population** treats circulation as a multiplier of effective population. Effective **social size** varies with number, density, administrative integration and velocity. Identify changes in each before drawing a conclusion from head count. More people close to a local market can generate fewer journeys across a region. A stable census can conceal increased effective size if everybody now has to deal daily with the same central office. Two populations of equal size can present very different burdens when people move or need each other at different rates. 〔c02, c05, c06〕
 
-### Analogy carries relation, not decoration
+**Optimum size** is relative to an end and an environment. Companionship requires both novelty and repeat encounters. Productive specialization requires a market. Government needs a surplus capable of maintaining whole persons in common functions. Culture needs a further margin of uncommitted time and talent. A settlement satisfactory by one test can still be too small by another. After the gain has flattened there may be an interval of tolerable enlargement before actual injury. 〔c03, c04, c06〕
 
-An elephant, critical mass, a skyscraper, a ship, aspirin, marriage, coral and an inn are admissible when the same relation of magnitude, function, burden and failure holds in both domains. Rebut the relation rather than the literal likeness. *Meta-economics* names this recovery of dimensions beyond a specialty. 〔c02,c03,c04,c05,c06〕
+**Critical size** names a different threshold for each mischief. In external politics it is the leadership's estimate of sufficient superiority. In public order the question may be whether the expense of policing is still bearable. In a market it may be whether its movements can still be surveyed and influenced. In administration it is the point at which the multiplication of problems outruns the capacity to handle them. Geometrical trouble confronting arithmetical talent expresses this disproportion. It does not supply a universal exponent, a census cutoff or a fixed interval after the optimum. 〔c03, c06〕
 
-### Figures illustrate a proposition in time
+### Power, balance and the right to differ
 
-Statistics are history taught by figures; their date is part of their meaning. Current claims need current figures, but recency never substitutes for the proposition being tested. 〔c03,c06〕
+Under the **power theory**, the relevant resistance includes opponents who can combine in time, at the point of action. Discount resources too distant to be used. Distinguish the estimate made by each side from the actual comparison. A commander's confidence in a mistaken estimate can start a war which the estimate cannot win. The possibility of preventing concentration before it becomes critical preserves an earlier field of responsibility. 〔c03〕
 
-### Prediction separates necessity, possibility and probability
+**Mobile balance** operates by continual readjustment among many independently moving parties. A rigid equilibrium between enormous blocs can be impressive at rest and dangerous under change. The **mattress principle** localizes disturbances by keeping the springs independent. Where the opposing party remains a single giant, breaking up its counterweight alone can make matters worse. A second organization may be necessary until both can be reduced. 〔c03, c06〕
 
-Separate what *must* be done, what *can* be done, and what institutions likely *will* do. The first two never license an optimistic third. Kohr's terminal prediction on voluntary great-power dissolution is No. 〔c03,c06〕
+The proposal for *Disunion Now* attacks the distribution of power before redrafting the constitution. For **federation**, compare the largest effective member with the whole. Could the centre enforce a decision against that member without its permission or forces? Several indispensable giants can paralyse or destroy the federation. One can capture it. Small constituents permit a relatively modest centre to be genuinely stronger than each. A regional ballot controlled by a national caucus reproduces the intermediate giant. Look for separate constituencies, initiative, powers and the ability to vote differently. 〔c03〕
 
-### Falsification rule
+Internal democracy asks whether a particular person can obtain attention without first organizing a mass. External democracy asks whether different communities may have different majorities and even different forms of government. A majority's repeated victory may simply register the inclusion of another locality in a constituency too large for its choices to matter. Subdivision helps where it gives that locality room to decide. It can expose a lone dissenter to an intensely cohesive local group. Check his alternatives and his actual ability to leave or appeal. 〔c03, c04〕
 
-The theory fails when no relation to function can be specified, unlike scales produce no different consequence, or a smaller unit reproduces the same reach and opacity without equivalent effective magnitude. Then return to the local cause.
+### Three questions that the word union obscures
 
-## §3 Ontology — the categories and the causal model
+**What was legally and economically joined?** In the 1949 terminology a customs union fuses economies across continuing political jurisdictions by agreement. Trace internal circulation, external duties, commercial treaties, revenue sharing and enforcement. Money and common administrative organs can be convenient without being constitutive. A unified territory created by a domestic law has a different history. 〔c01〕
 
-### Social size
+**Could the parties use the opening?** Self-sufficiency in the developmental argument means acquiring a working base from which to exchange. Contrast laden wagons stopped by a toll with a proposed trade route without the goods to fill them. A broad market can release mature producers and arrest a beginner in a single export occupation. Test a diversified industry by the market it must have to keep running. Distinguish selling a surplus from having to find a foreign buyer before a local need can be met. 〔c02, c07, c06〕
 
-**Social size** is effective magnitude, not head count alone. Population, density, territory, integration, speed, organizational reach and power combine to determine how large a society is in operation. Technology can enlarge a unit without adding persons by accelerating contacts and extending command. 〔c02,c03,c06〕〔72 exact hits〕
+**What power follows from the connection?** An unequal association can spare the weak member the need to submit politically to secure economic access. Its renewal can also become a means of pressure. The later economic warning against a member with disruptive power is stronger than the confidence of the early survey. Preserve both. A treaty's compatible coexistence with sovereignty and the stability of a particular arrangement are separate propositions. 〔c01, c03, c06〕
 
-### Optimum size and critical size
+### Visibility and the inconvenient uses of authority
 
-**Optimum size** is the largest magnitude at which a thing performs its function without sacrificing the good it exists to serve. It is relative to function and environment. 〔c03,c04,c06〕〔44〕
+**Translucency** concerns the ordinary person's capacity to comprehend the relations of the community. Contraction to Uninstrumented Visibility brings the territory of action within reach of available talent. Dividing an office into departments need not do this. A complete little unit may need a market and a meeting place, control of its work and revenue, people of differing abilities and a visible place to take a grievance. The relevant combination depends on the function. 〔c02, c04, c05〕
 
-**Critical size** is the later threshold at which the instruments of coordination and correction become defective and additional control begins to aggravate the disorder. It is analogous to critical mass: power or population below it may be harmless; beyond it, consequences become spontaneous. 〔c02,c03,c06〕〔39〕
+Visibility alone decides little about the distribution of authority. The development proposal concentrates economic command in the small unit to accumulate capital. The university argument takes questions of truth out of governmental jurisdiction altogether. An enlarged university that refuses to divide may still need an efficient single executive for administration. The concession there is a means of giving the scholar back his time. The accompanying demand for a hearing makes the executive answerable for its particular acts. 〔c02, c07, c04〕
 
-The sequence is useful growth → optimum → diminishing return → critical magnitude → overgrowth. Its number changes with function.
+The **convivial** function supplies opportunities to enjoy company for its own sake. It can justify a place to meet before commercial or administrative business provides a reason to go there. The inn in the imaginary origin of public finance is a different argument from the Academic Inn proposed as a refuge for the humanities. 〔c04, c06〕
 
-### Power theory
+**Growth by duplication** repeats the complete association whose contacts give the original its value. Several dependent faculties, each specializing in one thing, can increase the need for central coordination. Several colleges, each with a range of disciplines, can reduce it. Daily functions favour repetition. A rare common service may do better in one accessible place, particularly if separating related offices would compel everyone to travel between them. An Academic Inn needs the certainty of meeting interesting people in an open public house. A college's illustrative enrolment limit tells nothing about entitlement to a place at that table. 〔c04, c05〕
 
-The **power theory** reverses moral order. Critical power diminishes resistance, consequence and sensitivity until it generates philosophies excusing its use. Opportunity is causal, not neutral. Smallness prevents neither sin nor bad rule; it limits their radius. 〔c03〕〔4; one-work attestation〕
+### An increase in output, an increase in necessity
 
-### Geometric problems and arithmetic man
+Separate **power commodities**, supporting the collective apparatus, from personal consumption. In the latter subtract biological requirements, culturally imposed necessities and the **density commodities** the person must acquire under present technical conditions. The proposed **luxometer** compares the remaining margin across dates. The *Aspirin Standard* mocks taking increased expenditure on a remedy as evidence of an improved condition. Recovery from a headache is valuable. Having to recover from one every day is a peculiar improvement over never having had it. 〔c03, c06〕
 
-After the optimum, complexity grows geometrically while human talent extends only arithmetically. Officials, roads, committees, weapons and information manage consequences of enlargement; each remedy increases the magnitude requiring remedy. 〔c02,c03,c04,c05,c06〕
+The classifications vary across the essays. The earlier political book includes traffic lights among density goods and separates **progress commodities**, including improvements made necessary by other improvements and unwanted accompaniments to wanted products. The later living-standard calculation separates collective traffic services from the motorist's own imposed purchases. Choose the account appropriate to the argument. Charging the same burden under both headings would exaggerate the very error the calculation is meant to disclose. 〔c03, c06〕
 
-### Translucency
+**Size cycles** require more than a succession of rising costs. Trace the local oscillation, transmission through a wider market, the initial effectiveness of control, the expansion thereby enabled and the eventual incapacity of control to encompass the result. If only an ordinary fluctuation has been shown, the later mechanism remains unestablished. Compare the public budget over time. Can it still redirect activity or has it become a passive registration of commitments? A balance at a higher level of compulsory expenditure can record shrinking choice. 〔c06〕
 
-**Translucency** is the condition in which a community's relations, authorities and consequences remain within a person's field of vision. It makes responsibility, direct action, escape and democratic control possible. The **translucent society** is Aristotle's community that can be taken in at a single view: enough for the purposes of life, not so much that order requires superhuman power. 〔c02,c04,c05,c06〕〔translucency 11; translucent society 1〕
+## §4 Objects in their circumstances
 
-### Division, balance and federation
+**Aristotle.** Sufficiency for life and the possibility of taking in the whole belong together. The first limits the taste for mere smallness. The second limits the ambition for an ever greater city. Improved means of survey can move the boundary. They can also increase the number of relations that have to be surveyed. 〔c02, c03, c06〕
 
-**Division** reduces the reach of failure and restores plurality. It is not fragmentation into isolation. **Balance** arises when numerous components are close enough in power that none can rule the rest. **Federation** is successful only on this prior foundation; otherwise the federal centre becomes the instrument of the oversized member. The United States among its internal states and Switzerland among its cantons are the positive structures; Prussian Germany and a Europe federated from intact great powers are the negative ones. 〔c01,c03,c06〕〔federation 76; small states 56; Disunion Now 4〕
+**Liechtenstein.** Consider three different uses of the same principality. Its customs arrangements test the alleged necessity of political absorption. Its approachable authorities expose the distance between a citizen and an executive elsewhere. Its accounts raise the question of functions purchased or exercised outside the country. It does not supply an instance of a wholly isolated economy. 〔c01, c03, c06〕
 
-### Economic union and political union
+**Marx and the competitive economy.** The account of exploitation and the explanatory power of production within an epoch leave the origin of a new mode of production open. Ask when the population made specialization viable. A change in the ownership of a monopoly may leave the reach of its decisions intact. The defence of competition depends on a producer's inability to mistreat customers with impunity. 〔c03, c06, c07〕
 
-A **customs union** abolishes customs barriers inside a territory, establishes a common external tariff and commercial policy, and distributes revenue by agreed rules. It is an **economic union** created by treaty among political entities that retain their identity. A **political union** absorbs authority as well as the economic function. Kohr's distinction is categorical: widen the market where useful; do not infer the extinction of sovereignty. 〔c01,c03,c06〕〔customs union 229; economic union 43; political union 37〕
+**Puerto Rico.** The village corrects an international comparison of wants. The industrial programme illustrates how a defensible sequence and an outward aim can coexist. The island's university invites the question whether an investigator may reject the very common market he has been hired to prepare. San Juan's attractions make decentralizing offices a particularly poor substitute for multiplying places in which people wish to live. Keep these uses distinct. 〔c02, c04, c05, c07〕
 
-### Self-sufficiency and mature components
+**The United States and Russia.** The federal example concerns relations among American states. The criticism of a great power concerns its external position. Voluntary allies and extensive American sacrifices distinguish that position from coercion under Soviet rule. They leave open who decides the permissible extent of neutrality. Neither a national trait nor an immutable verdict on all later governments follows from the comparison. 〔c03〕
 
-**Self-sufficiency** is the first platform of development: the local unit learns to build, save, produce, choose standards and acquire identity through its own environment. It is not a ban on later trade. Interdependence is safe when the partners can first stand alone; before that it converts assistance into durable tutelage. 〔c02,c03,c04,c05,c07〕〔45〕
+**United Nations.** The postwar great powers possess the practical capacity to resist an adverse decision. A veto can express that fact in law. A stronger federal executive is desirable on a different foundation where it can compel the strongest member without procuring that member's consent. 〔c03〕
 
-### Growth by duplication
+## §5 Where to press an objection
 
-When demand exceeds the capacity of a successful form, reproduce the whole form rather than enlarging its parts. Duplicate colleges rather than departments, squares rather than a single centre, small firms rather than one hierarchy, and viable regions rather than one national development machine. Duplication raises capacity while preserving contact and independent suspension. 〔c02,c04,c05〕
+When two people agree on the facts, state the incompatible inferences precisely. Concede the critic's correction to a biography, figure or institutional description. Does the objection to the site, source of income or seat of command survive? If the correction supplies a missing support, change the result. An original diagnosis is no reason to keep predicting the difficulty after its cause has been removed. 〔c05, c07〕
 
-### Velocity theory
-
-The **velocity theory** treats speed as a multiplier of effective population. Distance creates journeys in both directions; faster movement makes more distant arrangements possible; those arrangements create still more movement. The transport cure therefore becomes a cause. The inverse remedy is contraction and pedestrian proximity. 〔c02,c05〕〔5〕
-
-### Living standards: aspirin, density commodities and the luxometer
-
-The **Aspirin Standard** identifies output consumed only to relieve harms created by scale. **Density commodities** include traffic control, replacements, emergency apparatus and other goods required because more people and functions are compressed into an overgrown system. They count as production but not as freely chosen enjoyment. A **luxometer** would measure the surplus above biological, cultural and technological necessity—the part of consumption that marks an actual rise in the good life. 〔c02,c03,c06〕〔Aspirin Standard 3; density commodities 9; luxometer 1〕
-
-### Size cycles
-
-**Size cycles** are expansions and collapses generated by the magnitude of a social organism rather than by one economic system. Control, integration and defense expand to hold the oversized whole together; their costs depress welfare and provoke further control until contraction, devolution, defeat or disintegration restores smaller units. 〔c06〕〔10; one-work attestation〕
-
-### Convivial society and the Academic Inn
-
-A **convivial** order is organized for the good life shared directly—conversation, food, friendship, music, argument, local beauty—not for the glory, reach or output of the collective. The **Academic Inn** is its educational form: a small gathering where disciplines and people meet without the insulating apparatus of the mass university. 〔c02,c04,c05,c06〕〔convivial 55; Academic Inn 16〕
-
-## §4 Objects — standing verdicts
-
-**Verdict — Aristotle:** the best ancient statement of functional and surveyable size; a city must suffice for life and remain visible to its citizens. 〔c02,c03,c04,c05,c06〕〔55〕
-
-**Verdict — Liechtenstein:** a diagnostic mirror whose accessible authority and rapid correction expose costs hidden in great states. 〔c01,c02,c03,c04,c06〕〔38〕
-
-**Verdict — Marx:** powerful on exploitation, mistaken in making production primary; bigness drives capitalist and socialist systems toward similar compulsions. 〔c02,c03,c04,c06,c07〕〔117〕
-
-**Verdict — Puerto Rico:** a modern laboratory where imported development becomes quickly visible and Loiza Aldea, San Juan and the university disclose rival standards. 〔c02,c03,c04,c05,c06,c07〕〔116〕
-
-**Verdict — Russia:** its rulers become unreachable through critical power, not an occult Russian or communist essence; the same magnitude would tempt their opponents. 〔c02,c03,c06,c07〕〔161〕
-
-**Verdict — United Nations:** an organization founded on great-power veto and privilege is a tool of the big, not an external democracy; it follows the power able to command its machinery. 〔c01,c03,c06,c07〕〔73〕
-
-**Verdict — United States:** successful as an internal federation of balanced states; pathological as an external great power whose burdens grow with reach. 〔c01,c03,c06,c07〕〔187〕
-
-**Standing verdicts:** Aristotle · Liechtenstein · Marx · Puerto Rico · Russia · United Nations · United States.
-
-## §5 Argumentative moves
-
-**Grant and demote.** State the conventional explanation, concede its secondary validity, then show that it fails under an opposing system. The concession survives; its rank changes. 〔c03,c06,c07〕
-
-**Change the plane.** Allow a moral entitlement and answer with political consequence; allow a technical capacity and answer with effective size; allow participation by number and answer with opacity. The apparent change of subject is the movement from intention to scale. 〔c02,c04,c05,c07〕
-
-**Literalize the metaphor.** Let an institution become the body, patient, inn, ship, family or building implied by its function, until its hidden dimension appears. 〔c02,c03,c04,c05,c06〕
-
-**Comic reduction.** Reduce solemn mass problems to an operetta ruler, aspirin, an overcrowded inn, or a giant modestly dominating equals. Laughter releases the inherited scale. 〔c03,c04,c05,c06〕
-
-**Accept the insult.** Keep *crank*, *romantic*, *poet* or *pessimist* and make it evidence that the inverse experiment has not been tried. 〔c03,c04,c05,c06,c07〕
-
-**Reverse the arrow.** Not more roads but less distance; not more administration but smaller units; not aid but self-development; not political union but division plus functional union; not expansion but duplication. The paired form makes the causal reversal memorable. 〔c01,c02,c03,c04,c05,c06〕
+A refusal of one alternative need not imply acceptance of the other. Declining to forbid a demonstration leaves room to decline formal endorsement. Opposing the consolidation of schools leaves open a common library. The latter is an illustrative application. It requires evidence about journeys, access and the independent life of the colleges. 〔c04, c05〕
 
 ## §6 The personal scale
 
-**Measure wealth in unforced time.** Count labour and travel required for a good, not only its price; a nearby market and an evening for conversation may outrank expensive remedies for imposed distance. 〔c02,c05,c06〕
+Room to act, leisure to cultivate an unprofitable interest and the ability to escape a collective obsession are positive goods. They explain the attraction of a street with many possible paths, an inn where the guest may remain silent and a public office where an exception can be heard. The opportunity to waste an evening agreeably may be the most practical reason for economizing on administration. 〔c03, c04, c05, c06〕
 
-**Prefer direct correction.** Where the student, resident or customer can reach the responsible person, do not interpose a reform apparatus. 〔c04,c05〕
-
-**Cultivate universality through practice.** Teaching, repairing, growing, making and hosting restore the range from which principles arise; expertise without surrounding life narrows knowledge. 〔c04,c06〕
-
-**Enjoy what cannot be cured without calling it cured.** Pessimism permits delight: refusing enjoyment adds misery without removing the measles. 〔c03,c06〕
-
-## §7 Index of named constructs
-
-| construct | definition | location | exact hits | clusters |
-|---|---|---|---:|---|
-| Academic Inn | convivial, universalist education at small scale | §3 | 16 | c04,c05 |
-| Aspirin Standard | consumption that remedies scale-created harm | §3 | 3 | c02,c03,c06 |
-| contraction | reduction of effective magnitude before added control | §1, §3 | 22 | c02,c03,c04,c05,c06,c07 |
-| convivial | direct good-life function rather than collective glory | §3 | 55 | c02,c04,c05,c06 |
-| critical size | threshold where correction becomes defective | §3 | 39 | c02,c03,c06 |
-| customs union | treaty-based economic territory with internal free trade and common external policy | §3 | 229 | c01,c03,c06 |
-| density commodities | output forced by congestion and scale | §3 | 9 | c03,c06 |
-| devolution | return of authority to smaller components | §1, §3 | 14 | c02,c03,c05,c06,c07 |
-| Disunion Now | division of great powers before viable federation | §3 | 4 | c03,c06 |
-| economic union | common economic function without necessary political absorption | §3 | 43 | c01,c02,c03,c06,c07 |
-| federation | common authority among balanced component states | §3 | 76 | c01,c02,c03,c04,c05,c06 |
-| luxometer | surplus enjoyment after necessities are subtracted | §3 | 1 | c06 |
-| meta-economics | analogical return from specialist technique to first principles | §2, §3 | 4 | c06 |
-| optimum size | largest magnitude compatible with a function's good | §3 | 44 | c03,c04,c06 |
-| political union | integration that absorbs sovereign identity | §3 | 37 | c01,c03,c06 |
-| power theory | critical power as cause of abuse and its rationale | §3 | 4 | c03 |
-| self-sufficiency | independent maturation before safe interdependence | §3 | 45 | c02,c03,c04,c05,c07 |
-| size cycles | instability produced by social overgrowth | §3 | 10 | c06 |
-| small states | units that limit power's radius and support balance | §3 | 56 | c01,c03,c06,c07 |
-| social size | effective magnitude including density, speed and reach | §3 | 72 | c02,c03,c06 |
-| translucent society | community surveyable at a single view | §3 | 1 | c02 |
-| translucency | visibility of social relations and consequence | §3 | 11 | c02,c04,c05,c06 |
-| velocity theory | speed as multiplier of effective population | §3 | 5 | c02,c05 |
+Do not infer private taste directly from a public purchase. Separate pleasure in the thing, pleasure in the regard of other people and the group's need for distinction. The opera subscription may procure a social position and an agreeable beer in the interval. An eccentric usage can support identity at much lower human cost than a common enemy. Ask which pleasure or allegiance would be lost before offering to abolish an apparently irrational expense. 〔c06〕

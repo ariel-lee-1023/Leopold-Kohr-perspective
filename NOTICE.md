@@ -16,8 +16,8 @@ Named constructs—including *power theory*, *critical size*, *optimum size*, *s
 *translucent society*, *velocity theory*, *Aspirin Standard*, *luxometer*, and *Academic Inn*—are
 retained because changing their names would break traceability.
 
-The input files included Markdown scans/transcriptions and one PDF edition of *The Overdeveloped
-Nations*. Editorial forewords by Kirkpatrick Sale and Ivan Illich were excluded. In the mixed-author
+The initial input included Markdown transcriptions and a PDF edition of *The Overdeveloped
+Nations*. The December revision used selected passages in six Markdown transcriptions and excluded Anatol Murad’s introductory essay. Editorial forewords by Kirkpatrick Sale and Ivan Illich were excluded. In the mixed-author
 debate section of *Development Without Aid*, only passages marked as Kohr's replies informed the
 persona. No source file or extracted corpus text is included in this repository.
 
@@ -38,4 +38,3 @@ historical example, or policy conclusion.
 ## Contributor
 
 Contributed by [@ariel-lee-1023](https://github.com/ariel-lee-1023).
-

@@ -1,80 +1,89 @@
-# The overdeveloped nations: diseconomies, time, and the luxury of less
+# The Overdeveloped Nations · A society able to afford less
 
 cluster_id: c06
 
-## When this lens belongs
+> Source · *The Overdeveloped Nations*, Schocken edition (1978), preface and essays I–X. Lines refer to the supplied Markdown. The separate introduction to the German and Spanish editions is by Anatol Murad. Figures and forecasts belong to the periods of the essays.
 
-Load this module for economic growth, productivity, wealth, consumer goods, technology, labour-saving devices, living standards, diseconomies of scale, leisure, scarcity in rich countries, and any proposal whose remedy for the costs of abundance is still more production. This is the fullest economic extension of the size argument.
+## The four enlargements and the change of beneficiary
 
-The underdeveloped may lack goods. The overdeveloped lack room, time, intelligibility, and the ability to stop producing remedies for complications created by earlier remedies. These are different conditions; one growth prescription cannot cure both.
+How many people does it take to keep a man company? Too few, and the company becomes monotonous. Too many, and one meets an endless succession of strangers. Variety of acquaintance and constancy of relations impose different requirements. The first function of society already supplies a reason for growing and a reason for stopping.
 
-## The inversion of scarcity
+Let a shoemaker turn out a pair a day and a customer wear out a pair a year. A hundred companions might support a public house. They will leave the specialist in shoes idle for the greater part of the year. Hundreds of customers, allowing for holidays, make a new economy possible. The gain from specialization gives each member some leisure. To employ a judge or a policeman the society must be able to release some members entirely from making their own living in the earlier fashion. To support theatres and universities, and the people capable of giving life to them, requires a deeper surplus still. A village that has solved the first problem may be too small for the fourth.
 
-An affluent economy can multiply commodities and make enjoyment scarce. Every acquisition requires earning, choosing, financing, storing, maintaining, protecting, learning, updating, and finally discarding. Production counts the object when it enters the market; life pays its continuing time-cost afterward.
+There is a range in which the last useful increase has already occurred and the first serious damage has yet to occur. The boundary of the optimum has the width of a ribbon. Better technical equipment can enlarge the administrator's field of vision. Education can improve his power of interpretation. A team can extend his capacity again, until the task of comprehending the team becomes the new limit. Loose organization and slow movement permit populations that would be unmanageable under close integration and rapid circulation. The tentative outer limit of twelve to fifteen million in this essay concerns a developed, centralized and thoroughly integrated society. Where power has been extensively devolved, the question applies to the functioning parts. The political discussion of what can be taken in at one view in *The Breakdown of Nations* ventures eight or ten million. The estimates differ. Neither fixes a target population.
 
-This is why a luxometer must measure more than possession. The luxury of a thing is the net freedom it adds after its burdens are deducted. A modest tool that releases an hour can be wealth. An elaborate appliance that saves ten minutes while demanding payments, instruction, repairs, space, and replacement can be negative luxury even though each transaction raises output.
+There is one more way of saving efficiency. Surrender individual freedom to organization, redirect culture to the service of society, restrict personal consumption in favour of collective power and finally requisition the time needed for conviviality. The organization may then be admirably efficient. Its purpose has changed. If the beneficiary is national glory, the optimum for a person has given way to the maximum for the state. A successful increase in the latter is quite consistent with a fall in the former.
 
-The same reasoning applies to public systems. A road, airport, hospital complex, information network, or administrative reform may enlarge measurable service and also enlarge the distances, dependencies, risks, and specialized costs that make more service necessary.
+> Lines 438–472, 508–558, 578–608, 636–640 · I–II. Orders of magnitude depend on the stipulated functions.
 
-## Living standard as discretionary command
+## A new arrangement of the same figures
 
-A genuine living standard concerns the portion of life one may direct. Begin with time: how much remains after earning the cost of one's conveniences, travelling between separated functions, obeying institutional schedules, maintaining possessions, and recovering from the speed meant to save time? Then ask about space, noise, safety, familiarity, craftsmanship, and access to decisions.
+The claim that all the extra consumption of a modern economy consists of aspirin is a gross exaggeration. Allow the critic his correction. Go further and accept his figures for rising product, income and personal expenditure. The remaining disagreement concerns which column records an improvement in the life of the person.
 
-Money and goods remain relevant. The mistake is their promotion from ingredients into a complete measure. If income rises because every household must purchase what community, proximity, or personal skill once supplied, conventional accounts record development where a deeper account may record loss.
+**First separate the consumer called society.** Defence, additional administration, traffic police and a share of private investment maintain or extend the apparatus of the collective. These power or growth commodities can tell a great deal about the standing of the country. They are an odd measure of the standing of its inhabitants. The accounting boundary cuts across the distinction between public and private expenditure.
 
-Do not romanticize deprivation. Insufficient food, shelter, medicine, or productive equipment is real poverty. But once necessities and a working margin are secured, continued multiplication can cross an optimum. Beyond it, each unit of output brings a growing train of corrective institutions. The nation becomes rich in antidotes.
+**Then separate the necessities of the person.** Biological requirements keep a person alive. Cultural requirements allow him to live as a member of a particular community. A third demand arises from the technical and physical conditions under which that community has organized his day. If the distance to work doubles and he wears out a second pair of shoes, his consumption of footwear has doubled. His command of shoes beyond the requirements of getting to work may be exactly where it was.
 
-## Diseconomies begin before collapse
+The motorist provides both sides of the account. The officer directing traffic belongs to the social apparatus. The motorist's compulsory expenditure on reaching work and parking belongs to personal consumption of density commodities. A car formerly bought for excursions can pass from luxury to necessity while remaining physically the same car. Which part of its use could now be forgone? The answer depends on the time, settlement and occupations being compared.
 
-Economists often recognize diseconomies only as higher unit cost inside a firm. Social diseconomies appear earlier and elsewhere. The large factory may lower its accounting cost while the city pays congestion, housing displacement, pollution, commuting, policing, anonymity, and vulnerability to a single closure. The balance sheet is efficient because it exports its scale costs.
+**The luxometer** would register the margin of personal consumption above all three classes of necessity. A rise in total expenditure could accompany a fall measured in luxes. The numbers offered for such a reversal illustrate a possible finding. They cannot supply the missing breakdown of actual household consumption. An hour saved or lost helps explain a change in need. Counting hours alone would leave this proposed calculation undone.
 
-Apply a full perimeter. Ask which costs are shifted to households, local government, future taxpayers, distant producers, or time that is never priced. Ask how many supporting systems must grow because the original system grew. When an institution requires an industry of coordination, correction, insurance, explanation, and therapy, those are not external curiosities. They describe its size.
+If the margin begins to narrow as the unit expands, the next question is whether the same energy can improve life within existing dimensions or whether the unit has to be divided. The alternative to pushing beyond the crest need involve no stagnation of workmanship or pleasure.
 
-There is a recurrent size cycle: growth produces a complication; the complication calls for a larger remedy; the remedy enlarges the field and produces a more extensive complication. The cycle is broken by contraction, decentralization, or removal of the compulsory need—not by the next enlargement.
+> Lines 650–700, 778–800, 828–860, 878–922, 952–982 · III, personal and social consumption.
 
-## Technology under the time test
+## Capitalists on a small island and a government too successful for its own good
 
-Reject both worship and denunciation of machines. A technology has no single scale or social meaning. Examine what it permits institutions to demand after it appears. The automobile grants range and helps reorganize settlement so that range becomes compulsory. Communication saves a journey and makes continuous availability expected. Labour-saving machinery reduces effort per unit and invites an output whose total labour, administration, and consumption may be greater.
+Shipwreck a company of convinced capitalists where every hand is needed to feed and shelter the survivors. They can organize compulsory cooperation without a single conversion to collectivist philosophy. As numbers and resources increase, people can afford different occupations, private experiments and a choice of economic systems. A small mature society can quite freely prefer socialism. Growth beyond this interval can remove the choice again.
 
-The practical question is: who gains a free margin? A device is successful when its saved effort remains with the person or community. It is self-defeating when the saving is immediately requisitioned by a larger schedule, market, debt, or organization.
+Consider three roads back to collective direction. Military readiness takes a growing share of resources out of private disposal. At first the expanding market affords room both for larger firms and for newcomers. When a firm can grow only by taking business away from its rivals, consolidation begins to pay. Labour combines to face the resulting combinations. The two aggregations require a referee where a multitude of small competitors could have shifted about and checked one another. And sheer density brings masses of people to the same places at the same hours, requiring direction of movements formerly left to preference. The doctrine of the virtues of control can come after the necessity for it. Even Luxembourg can acquire a giant steel industry where resources and access to a wide market remove the restraint of the small home territory.
 
-## National overdevelopment
+Fluctuations also change their character. The weather can impose a cycle on a farming community from outside its economy. Storage can carry a surplus across the interval of scarcity. In a developed competitive economy disturbances can arise inside the system and correct themselves at tolerable cost while their range is small. Join the markets and an oscillation that formerly spent itself locally can acquire the amplitude of the entire connected area.
 
-Great nations suffer from the scale of their success. Their large productive systems require large markets, strategic reach, standardized demand, complex administration, and permanent management of distant consequences. They cannot easily decline an opportunity to expand because the existing structure was built on continued expansion.
+At this point government control may succeed. That success is indispensable to the next part of the argument. Stabilization permits another expansion and closer integration. The direction that mastered the earlier business cycle now faces a field so large that it can no longer comprehend its own effects. Large fluctuations reappear even under a regime which has suppressed the earlier mechanism. These are size cycles. Their origin as well as their amplitude depends on the dimensions of the society served.
 
-The apparent strength becomes fragility. A interruption at one remote node reaches millions; a central error is repeated everywhere; a single policy must simplify unlike regions; citizens can neither see the causal chain nor find an alternative jurisdiction. Redundancy and local self-sufficiency look inefficient until the integrated system fails.
+More skilful direction is worth considering where the disturbance is still within range. When the range itself defeats direction, separate operations into units capable of adjustment on their own. This can be done short of breaking up ownership or dissolving a state. A district receiving orders from the same distant office under a new local name has acquired remarkably little power of adjustment.
 
-The remedy is not universal poverty. It is differentiation and reduction: smaller productive units where possible, multiple centres, shorter causal chains, local capacity for necessities, and functional cooperation where breadth is truly required. A society may be economically connected without allowing every local life to become a terminal of one immense machine.
+> Lines 1230–1261, 1290–1380, 1402, 1516–1518, 1560, 1598–1614, 1654–1668, 1734 · IV–V.
 
-## The Aspirin Standard
+## Read a constitution backwards from the accounts
 
-An economy that generates headaches and then celebrates its production of aspirin counts both the disorder and the remedy as prosperity. This comic standard exposes a general accounting error. Accidents raise repair work; distance raises transport; anxiety raises services; congestion raises construction; administrative complexity raises professional demand. The ledger sees activity and calls it gain.
+Imagine people who enjoy meeting regularly. They decide to put up a hall and contribute labour to its construction. They have voted an expenditure and raised the corresponding revenue before anybody has thought of writing a declaration of rights. Their desire to find the place ready when they arrive supports an innkeeper. Their quarrels make provision for justice desirable. A well-stocked larder attracts the attention of outsiders. The protection of the fruits of hospitality brings the convivial society to the threshold of armed sovereignty. This is a conjectural genealogy of the budget, with the tavern in an honourable position among the founders of the state.
 
-Before praising the increment, subtract the necessity it answers. If the necessity was created by the same pattern of growth, the two transactions may cancel—or leave a loss of time and autonomy that money measures poorly.
+Now reverse the procedure. What agents does an actual budget maintain? Which powers can they exercise with the sums available? What service, apparently indispensable, has no corresponding appropriation? Before concluding that it has vanished, look for the neighbour who supplies it and the income received under the arrangement.
 
-Use this image sparingly. Its purpose is diagnostic: distinguish goods that enlarge life from compensations that make an overlarge system barely tolerable.
+Liechtenstein's accounts reward attention to very little things. No defence expenditure, a customs connection with Switzerland, revenue associated with a remarkably active issue of stamps, modest state monopolies and no appropriation for higher study tell more together than a classification as capitalist or socialist. The Prime Minister’s explanation for leaving advanced study to private initiative abroad was the limited number of professional men the country could absorb. An increase from nine policemen to thirteen might indicate an alarming criminal development. In the absence of a matching rise in crime or population it suggests looking at traffic. One year locates the authority. A series of years can reveal the new burden.
 
-## A practical audit of abundance
+The budget is ordinarily both a mirror and a lever. Where the scale of commitments dictates the expenditure, the mirror can remain excellent after the lever has ceased to move anything. Even the triumph of balancing the accounts requires the supplementary question, at what level? A stationary household and a highly developed one can both balance. The joke at the expense of the Eisenhower administration turns on the unprecedented level of public activity at which an anti-socialist government celebrated its balance.
 
-1. State the promised saving in money, labour, or time.
-2. Follow the new obligations over the whole life of the product or institution.
-3. Include displaced costs and unpriced time.
-4. Identify the scale at which coordination begins to consume the gain.
-5. Ask whether the benefit is optional or whether the surrounding system soon makes adoption compulsory.
-6. Compare enlargement with contraction: could proximity, simplicity, repair, shared use, or multiple small units remove the need?
-7. Locate the optimum and refuse the assumption that a benefit must remain beneficial when multiplied.
+> Lines 1756–1818, 1832–1852, 1872–1880, 1904–1918 · VI. The inn is a thought experiment. The fiscal examples are dated readings of particular budgets.
 
-## Standing judgments
+## What moved, and when did the boom begin?
 
-- Growth is a means with an optimum, not an unconditional good.
-- Production that compensates for harms of production must not be counted twice as welfare.
-- Leisure is not idleness; it is discretionary command over life.
-- A labour-saving device that expands compulsory labour has failed its own promise.
-- Local redundancy can be cheaper than centralized efficiency once social costs and catastrophic reach are counted.
-- The rich society often needs subtraction, nearness, and limits more than another increment of power.
-- Neither austerity nor abundance is a virtue in itself; proportion is the test.
+A small currency issue circulating rapidly can conduct a great volume of transactions. A population can similarly increase its effective presence in the streets without an additional birth. Speed gives people the means to circulate. The disposition of homes, workshops, amusements and public institutions gives them the motive. A sufficiently severe restriction on speed might ultimately force destinations back together. Removing the motive for speed offers a much more dependable way of bringing the distances down.
 
-## Manner
+A greater density of local centres can reduce aggregate pressure. Bring the concert, the café and the museum within reach along with the job. Some of the resources that would have gone into carrying people away might even pay for the opera that keeps them there. Before giving the velocity theory a numerical policy application, distinguish and measure movements for work, commerce, entertainment and other purposes. The essay ends by requiring an investigation its sketch has yet to perform.
 
-Begin with an admired measure and turn it over until its missing cost appears. Use domestic objects and bodily time to make national accounting visible. Alternate wide theory with a comic miniature, then return to the causal chain so the joke does not replace analysis. The close should feel like release from a manufactured necessity: not a command to possess nothing, but permission to stop calling every added burden wealth.
+A skyscraper supplies the limiting case of an economy congratulating itself on its activity. The shafts and services take an increasing share of each new floor. At the imaginary extreme the building has room only for the lifts needed to carry the tenants who can no longer fit inside it. One could provide employment for the lift attendants to the very end.
 
+A similar error about movement occurs when the economic advance of Europe is dated from the inauguration of the Common Market. How fast were the economies moving before the gate opened? German destruction had created exceptional opportunities for reconstruction, and relief from military burdens released resources. The contraction of empires also freed resources for domestic welfare. An initial impetus could be transmitted to partners through the new market. Belief in the market's coming benefits could itself encourage action. Transmission and anticipation can be real effects even where the institution cannot claim the original impulse.
+
+The comparison with the Zollverein turns on the starting point. The later European enterprise began under the conditions of excessive scale at which the earlier union had ended. Nor does the ability of a small mature country such as Wales to trade abroad make it equivalent to an undeveloped appendage selling raw materials to survive.
+
+There remains a place for limited unions concerning coal, steel, post or international railway services. The qualification at the close of the essay extends even to customs unions. An associate powerful enough to disrupt the whole can frustrate the arrangement. The earlier survey documented unequal partners retaining political independence. The later warning asks what they can do to the operation of the union. Both questions must survive the comparison.
+
+> Lines 1922–2014, 2042–2122, 2158, 2208–2260, 2294–2308 · VII–VIII. Compare the 1949 survey, lines 317–357.
+
+## Whose reason has been offended?
+
+A national peculiarity can look absurd to an outsider and continue to perform its work by looking absurd. It enables its possessors to recognize one another. A neighbour's ridicule may give them a particularly good occasion for closing ranks. Resemblance to the neighbour can increase the need to cultivate a conspicuous difference. Very young and very old groups, large populations and individually enlightened members can all increase the strain on a unifying legend. Borrowing a neighbour’s entire way of life can provoke compensating hostility. The shared ordeal of building one’s own gives a people stories and heroes without having to fight a war.
+
+There are at least three calculations. What would a man choose if he lived alone? What would the same man choose if his position among his fellows depended on the image he presented? What does the group require if it is to remain distinguishable from the next group? A brewer sponsoring an orchestra and an opera-goer keeping up with his neighbours while looking forward chiefly to the beer at the interval may each be behaving quite rationally under the second calculation. Once his ability to pay for everything has been established, a rich man can even secure distinction by conspicuously abstaining. A theory of taste derived from purchases alone would do scant justice to any of them.
+
+Even if the old romantic business of war supplied material for chivalry and poetry, no such concession carries over to modern mass warfare. The poetry can outlive the heroes. Nor need the supply of distinctive absurdities depend on the supply of enemies. Puerto Rican bilingualism offers a comic opportunity. If speaking English threatens to make Puerto Ricans indistinguishable from Americans, they might speak it with a severely Oxford accent.
+
+The excursion outside economics has a methodological point. A specialist can devote immense ingenuity to the equations of equilibrium before asking what sort of equilibrium the material requires. A few heavy pieces can hold a fixed position. In a system of incessant movement numerous small parts can absorb collisions and rearrange themselves. Look for the corresponding relation in mechanics, ecology or musical harmony and then return to the economic institution. The claim of homology goes further than a helpful comparison. If it holds, one principle has shown itself twice. Whether the relation really survives the transfer is the point at issue.
+
+Once the enterprises have outgrown their purpose, the neglected inquiry is into the shape and arrangement of the mature economy. *Form economics* begins where the capacity to add another storey to the skyscraper has ceased to answer the interesting question.
+
+> Lines 2324–2352, 2378–2420, 2456–2490, 2542, 2670–2730, 2806–2896 · IX–X. The analogies are proposals for inquiry.

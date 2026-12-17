@@ -1,0 +1,1058 @@
+{
+  "schema_version": 1,
+  "records": [
+    {
+      "id": "K01.01",
+      "source": "Customs Unions (1949)",
+      "locator": "Supplied Markdown lines 149–181, 232–250, 416–422",
+      "attribution": "Kohr, source argument or illustration, summarized editorially",
+      "group_id": "work01.01",
+      "claim_type": "editorial_synthesis",
+      "situation": "Treaty classification",
+      "audience": "Readers comparing international arrangements",
+      "available_information": "Prussia and the Saar can remove a customs barrier under different legal instruments.",
+      "constraints": "A frontier has disappeared.",
+      "observation": "Check the operative instrument and separate autonomy of the parties.",
+      "conditions": [
+        "A frontier has disappeared."
+      ],
+      "exceptions": [
+        "Internal preference may leave outside goods subject to a second frontier."
+      ],
+      "conflicts": [],
+      "runtime_support": [
+        "references/clusters/c01-customs-unions.md#one-customs-territory-may-never-have-been-a-customs-union"
+      ],
+      "curation": {
+        "decision": "preserve",
+        "reason": "Retains the central comparison. Internal preference may leave outside goods subject to a second frontier."
+      }
+    },
+    {
+      "id": "K01.02",
+      "source": "Customs Unions (1949)",
+      "locator": "Supplied Markdown lines 232–238, 260–287, 351–357",
+      "attribution": "Kohr, source argument or illustration, summarized editorially",
+      "group_id": "work01.02",
+      "claim_type": "editorial_synthesis",
+      "situation": "Tariff administration",
+      "audience": "Readers comparing international arrangements",
+      "available_information": "Trade can enter through the cheapest port. Location of consumption differs from location of collection.",
+      "constraints": "The area must act together in external bargains.",
+      "observation": "Follow fiscal movement, enforcement and four ways of allocating revenue.",
+      "conditions": [
+        "The area must act together in external bargains."
+      ],
+      "exceptions": [
+        "Currency and joint organs may facilitate without defining the union."
+      ],
+      "conflicts": [],
+      "runtime_support": [
+        "references/clusters/c01-customs-unions.md#how-much-economic-union-follows-from-one-removal"
+      ],
+      "curation": {
+        "decision": "contextualize",
+        "reason": "The limiting case matters to transfer. Currency and joint organs may facilitate without defining the union."
+      }
+    },
+    {
+      "id": "K01.03",
+      "source": "Customs Unions (1949)",
+      "locator": "Supplied Markdown lines 303–363",
+      "attribution": "Kohr, source argument or illustration, summarized editorially",
+      "group_id": "work01.03",
+      "claim_type": "editorial_synthesis",
+      "situation": "German political unification",
+      "audience": "Readers comparing international arrangements",
+      "available_information": "The South sought a renewed union after war and Hanover was annexed by force.",
+      "constraints": "The order of events cannot decide causation.",
+      "observation": "Access can disarm the case for annexation. Refusing renewal gives a different kind of leverage.",
+      "conditions": [
+        "The order of events cannot decide causation."
+      ],
+      "exceptions": [
+        "Real political intent in some cases and later disruptive power remain possible."
+      ],
+      "conflicts": [
+        "K06.05"
+      ],
+      "runtime_support": [
+        "references/clusters/c01-customs-unions.md#the-missing-cause-in-the-history-of-german-unity"
+      ],
+      "curation": {
+        "decision": "correct_or_remove",
+        "reason": "An unqualified earlier treatment could reverse the decision. Real political intent in some cases and later disruptive power remain possible."
+      }
+    },
+    {
+      "id": "K01.04",
+      "source": "Customs Unions (1949)",
+      "locator": "Supplied Markdown lines 357–363, 373–446, 456–462, 484–526",
+      "attribution": "Kohr, source argument or illustration, summarized editorially",
+      "group_id": "work01.04",
+      "claim_type": "editorial_synthesis",
+      "situation": "Counting associations",
+      "audience": "Readers comparing international arrangements",
+      "available_information": "The Benelux treaty, introduction of a tariff and residual adjustment have different dates.",
+      "constraints": "Records mix plans with operating bodies.",
+      "observation": "Identify the actual connections and which parties can withdraw separately.",
+      "conditions": [
+        "Records mix plans with operating bodies."
+      ],
+      "exceptions": [
+        "Sparse settlement can remove the commercial reward for evasion."
+      ],
+      "conflicts": [],
+      "runtime_support": [
+        "references/clusters/c01-customs-unions.md#when-has-a-union-begun"
+      ],
+      "curation": {
+        "decision": "contextualize",
+        "reason": "The limiting case matters to transfer. Sparse settlement can remove the commercial reward for evasion."
+      }
+    },
+    {
+      "id": "K02.01",
+      "source": "Development Without Aid (1973)",
+      "locator": "Supplied Markdown lines 291–325, 465–515, 1416–1420, 1472, 1518–1537",
+      "attribution": "Kohr, source argument or illustration, summarized editorially",
+      "group_id": "work02.01",
+      "claim_type": "editorial_synthesis",
+      "situation": "Opening an immature market",
+      "audience": "Development planners and critics",
+      "available_information": "Loaded wagons at one frontier, missing connections at another.",
+      "constraints": "Specialization can entrench a one-sided start.",
+      "observation": "Distinguish exploiting a developed capacity from building the capacity to exchange.",
+      "conditions": [
+        "Specialization can entrench a one-sided start."
+      ],
+      "exceptions": [
+        "Limited exports and later association remain possible."
+      ],
+      "conflicts": [],
+      "runtime_support": [
+        "references/clusters/c02-development-without-aid.md#what-was-waiting-behind-the-barrier"
+      ],
+      "curation": {
+        "decision": "contextualize",
+        "reason": "The limiting case matters to transfer. Limited exports and later association remain possible."
+      }
+    },
+    {
+      "id": "K02.02",
+      "source": "Development Without Aid (1973)",
+      "locator": "Supplied Markdown lines 377–449, 568–614",
+      "attribution": "Kohr, source argument or illustration, summarized editorially",
+      "group_id": "work02.02",
+      "claim_type": "editorial_synthesis",
+      "situation": "A contest in living standards",
+      "audience": "Development planners and critics",
+      "available_information": "A tropical resident has little occasion to acquire the shirt in the chosen comparison.",
+      "constraints": "Figures for the third case have not been computed.",
+      "observation": "Test the wants behind the basket. A village permits an ordinary observer to follow the relation.",
+      "conditions": [
+        "Figures for the third case have not been computed."
+      ],
+      "exceptions": [
+        "Local ease with one need proves nothing about an unmet one."
+      ],
+      "conflicts": [],
+      "runtime_support": [
+        "references/clusters/c02-development-without-aid.md#a-third-contestant-enters-a-contest-between-two-superpowers"
+      ],
+      "curation": {
+        "decision": "contextualize",
+        "reason": "The limiting case matters to transfer. Local ease with one need proves nothing about an unmet one."
+      }
+    },
+    {
+      "id": "K02.03",
+      "source": "Development Without Aid (1973)",
+      "locator": "Supplied Markdown lines 696–766, 774–796, 822–848",
+      "attribution": "Kohr, source argument or illustration, summarized editorially",
+      "group_id": "work02.03",
+      "claim_type": "editorial_synthesis",
+      "situation": "Origin of investible capital",
+      "audience": "Development planners and critics",
+      "available_information": "Labour otherwise idle can make assets. A returned cheque changes an economist’s expenditure.",
+      "constraints": "Existing subsistence cannot yield the assumed monetary savings.",
+      "observation": "Withhold an increment produced by cooperation. Distinguish making capital from operating imports.",
+      "conditions": [
+        "Existing subsistence cannot yield the assumed monetary savings."
+      ],
+      "exceptions": [
+        "The gift may increase output while changing priorities and employment."
+      ],
+      "conflicts": [],
+      "runtime_support": [
+        "references/clusters/c02-development-without-aid.md#what-is-the-first-capital-made-of"
+      ],
+      "curation": {
+        "decision": "contextualize",
+        "reason": "The limiting case matters to transfer. The gift may increase output while changing priorities and employment."
+      }
+    },
+    {
+      "id": "K02.04",
+      "source": "Development Without Aid (1973)",
+      "locator": "Supplied Markdown lines 774–800, 980–988, 1148–1156, 1170–1216, 1773–1783",
+      "attribution": "Kohr, source argument or illustration, summarized editorially",
+      "group_id": "work02.04",
+      "claim_type": "editorial_synthesis",
+      "situation": "Direction of accumulation",
+      "audience": "Development planners and critics",
+      "available_information": "No existing private stock is assumed sufficient for rapid investment.",
+      "constraints": "The proposal presupposes subdivision and a claimed absence of democratic alternatives.",
+      "observation": "Concentrate early economic command locally, preserve possible parliamentary functions and provide for complaints.",
+      "conditions": [
+        "The proposal presupposes subdivision and a claimed absence of democratic alternatives."
+      ],
+      "exceptions": [
+        "The house-arrest aside strains this safeguard. A dispensable ruler may refuse to leave."
+      ],
+      "conflicts": [
+        "K03.02",
+        "K02.06"
+      ],
+      "runtime_support": [
+        "references/clusters/c02-development-without-aid.md#the-price-of-accelerating-unaided-development"
+      ],
+      "curation": {
+        "decision": "correct_or_remove",
+        "reason": "An unqualified earlier treatment could reverse the decision. The house-arrest aside strains this safeguard. A dispensable ruler may refuse to leave."
+      }
+    },
+    {
+      "id": "K02.05",
+      "source": "Development Without Aid (1973)",
+      "locator": "Supplied Markdown lines 862–896, 922–988, 1022–1062, 1084–1122, 1244–1252, 1821",
+      "attribution": "Kohr, source argument or illustration, summarized editorially",
+      "group_id": "work02.05",
+      "claim_type": "editorial_synthesis",
+      "situation": "Village and city thresholds",
+      "audience": "Development planners and critics",
+      "available_information": "Food security releases builders and subsequently a clientele for cultural work.",
+      "constraints": "Additional integration has its own requirements.",
+      "observation": "Order administrative and political changes before the three economic revolutions. A city can suffice.",
+      "conditions": [
+        "Additional integration has its own requirements."
+      ],
+      "exceptions": [
+        "Stages may proceed rapidly and national integration can still be attempted."
+      ],
+      "conflicts": [],
+      "runtime_support": [
+        "references/clusters/c02-development-without-aid.md#five-revolutions-with-somewhere-to-stop"
+      ],
+      "curation": {
+        "decision": "preserve",
+        "reason": "Retains the central comparison. Stages may proceed rapidly and national integration can still be attempted."
+      }
+    },
+    {
+      "id": "K02.06",
+      "source": "Development Without Aid (1973)",
+      "locator": "Supplied Markdown lines 1372–1436, 1518–1563, 1667–1689, 1759–1797, 1813–1821, 1875–1883",
+      "attribution": "Kohr replies to Thorne and Alexander, with objections attributed separately",
+      "group_id": "work02.06",
+      "claim_type": "editorial_synthesis",
+      "situation": "Published objections",
+      "audience": "Development planners and critics",
+      "available_information": "Thorne supplies evidence of colonial injury. Alexander objects to coercion and localism.",
+      "constraints": "Facts, responsibility and effects have different objects.",
+      "observation": "Dispute inherited guilt, test even a justified payment, acknowledge expository omissions and reverse the direction of complementarity.",
+      "conditions": [
+        "Facts, responsibility and effects have different objects."
+      ],
+      "exceptions": [
+        "The critics’ premises are not all conceded. An earlier partial explanation can need correction."
+      ],
+      "conflicts": [
+        "K02.04"
+      ],
+      "runtime_support": [
+        "references/clusters/c02-development-without-aid.md#two-friendly-critics-and-two-different-concessions"
+      ],
+      "curation": {
+        "decision": "correct_or_remove",
+        "reason": "An unqualified earlier treatment could reverse the decision. The critics’ premises are not all conceded. An earlier partial explanation can need correction."
+      }
+    },
+    {
+      "id": "K03.01",
+      "source": "The Breakdown of Nations (1957 and 1978 afterword)",
+      "locator": "Supplied Markdown lines 103–163, 178–231, 243–312, 330–386",
+      "attribution": "Kohr, source argument or illustration, summarized editorially",
+      "group_id": "work03.01",
+      "claim_type": "editorial_synthesis",
+      "situation": "Power in use",
+      "audience": "Readers of a postwar political argument",
+      "available_information": "A rising power may misjudge its opponents or fail to perceive its means.",
+      "constraints": "Opposition must be available where the action occurs.",
+      "observation": "Compare both sides’ estimates, classify rationalizations and locate the earlier choice to restrain power.",
+      "conditions": [
+        "Opposition must be available where the action occurs."
+      ],
+      "exceptions": [
+        "Agency below criticality and organized minority power limit population inference."
+      ],
+      "conflicts": [],
+      "runtime_support": [
+        "references/clusters/c03-breakdown-of-nations.md#the-country-that-could-afford-to-be-peaceful"
+      ],
+      "curation": {
+        "decision": "preserve",
+        "reason": "Retains the central comparison. Agency below criticality and organized minority power limit population inference."
+      }
+    },
+    {
+      "id": "K03.02",
+      "source": "The Breakdown of Nations (1957 and 1978 afterword)",
+      "locator": "Supplied Markdown lines 290, 352–372, 410–446, 505–529, 1439",
+      "attribution": "Kohr, source argument or illustration, summarized editorially",
+      "group_id": "work03.02",
+      "claim_type": "editorial_synthesis",
+      "situation": "Dividing a grievance",
+      "audience": "Readers of a postwar political argument",
+      "available_information": "Alsace, religious and urban minorities, and the Truce of God present different partitions.",
+      "constraints": "No character improvement is assumed.",
+      "observation": "Separate claimants or bound the reach and duration of injury. Consider a tyrant with a different territory.",
+      "conditions": [
+        "No character improvement is assumed."
+      ],
+      "exceptions": [
+        "One person can still be helpless inside a tiny community."
+      ],
+      "conflicts": [
+        "K02.04"
+      ],
+      "runtime_support": [
+        "references/clusters/c03-breakdown-of-nations.md#divide-the-contestants-the-grievance-and-even-the-week"
+      ],
+      "curation": {
+        "decision": "correct_or_remove",
+        "reason": "An unqualified earlier treatment could reverse the decision. One person can still be helpless inside a tiny community."
+      }
+    },
+    {
+      "id": "K03.03",
+      "source": "The Breakdown of Nations (1957 and 1978 afterword)",
+      "locator": "Supplied Markdown lines 529–535, 595–635, 983–987, 1043, 1102–1110",
+      "attribution": "Kohr, source argument or illustration, summarized editorially",
+      "group_id": "work03.03",
+      "claim_type": "editorial_synthesis",
+      "situation": "Interconnected shocks",
+      "audience": "Readers of a postwar political argument",
+      "available_information": "A strike can be local even in a busy economy. A unified employer alters the problem.",
+      "constraints": "People still need to exchange goods and reach other subscribers.",
+      "observation": "Separate transmission of command from access, allow a counterweight and identify the factor that cannot keep expanding.",
+      "conditions": [
+        "People still need to exchange goods and reach other subscribers."
+      ],
+      "exceptions": [
+        "Interconnection may be essential for a service. Breaking one side alone risks domination."
+      ],
+      "conflicts": [
+        "K06.02"
+      ],
+      "runtime_support": [
+        "references/clusters/c03-breakdown-of-nations.md#why-a-political-frontier-sometimes-fails-to-divide-anything"
+      ],
+      "curation": {
+        "decision": "contextualize",
+        "reason": "The limiting case matters to transfer. Interconnection may be essential for a service. Breaking one side alone risks domination."
+      }
+    },
+    {
+      "id": "K03.04",
+      "source": "The Breakdown of Nations (1957 and 1978 afterword)",
+      "locator": "Supplied Markdown lines 685–759, 797–835, 843–896, 1148",
+      "attribution": "Kohr, source argument or illustration, summarized editorially",
+      "group_id": "work03.04",
+      "claim_type": "editorial_synthesis",
+      "situation": "Political standing and cultural life",
+      "audience": "Readers of a postwar political argument",
+      "available_information": "A statistical majority, an exceptional petition and an artist compete for attention.",
+      "constraints": "Time for particular cases and for creation is limited.",
+      "observation": "Compare internal with external democracy, freedom from compulsory issues, patronage rivalry and variety of experience.",
+      "conditions": [
+        "Time for particular cases and for creation is limited."
+      ],
+      "exceptions": [
+        "A viable community must still support different occupations."
+      ],
+      "conflicts": [],
+      "runtime_support": [
+        "references/clusters/c03-breakdown-of-nations.md#what-becomes-of-an-exceptional-man-in-a-government-of-averages"
+      ],
+      "curation": {
+        "decision": "contextualize",
+        "reason": "The limiting case matters to transfer. A viable community must still support different occupations."
+      }
+    },
+    {
+      "id": "K03.05",
+      "source": "The Breakdown of Nations (1957 and 1978 afterword)",
+      "locator": "Supplied Markdown lines 1140–1148, 1173–1185, 1231–1267",
+      "attribution": "Kohr, source argument or illustration, summarized editorially",
+      "group_id": "work03.05",
+      "claim_type": "editorial_synthesis",
+      "situation": "Federal action against a member",
+      "audience": "Readers of a postwar political argument",
+      "available_information": "A federation may depend on Prussia for enforcement against Prussia.",
+      "constraints": "A formal vote need not convey effective autonomy.",
+      "observation": "Require superior independent force, distinguish capture from breakdown and test district mandates.",
+      "conditions": [
+        "A formal vote need not convey effective autonomy."
+      ],
+      "exceptions": [
+        "Differences between small members need not preclude federal action."
+      ],
+      "conflicts": [],
+      "runtime_support": [
+        "references/clusters/c03-breakdown-of-nations.md#how-strong-ought-a-federal-government-to-be"
+      ],
+      "curation": {
+        "decision": "correct_or_remove",
+        "reason": "An unqualified earlier treatment could reverse the decision. Differences between small members need not preclude federal action."
+      }
+    },
+    {
+      "id": "K03.06",
+      "source": "The Breakdown of Nations (1957 and 1978 afterword)",
+      "locator": "Supplied Markdown lines 1271–1275, 1285–1327, 1347–1407, 1419–1439",
+      "attribution": "Kohr, source argument or illustration, summarized editorially",
+      "group_id": "work03.06",
+      "claim_type": "editorial_synthesis",
+      "situation": "What a ruler will accept",
+      "audience": "Readers of a postwar political argument",
+      "available_information": "The short refusal is followed by a speculative path to imposed division and a later retrospective.",
+      "constraints": "Prediction concerns voluntary timely division by great powers.",
+      "observation": "Distinguish division to rule from division for freedom. Compare imperial obligations on both sides.",
+      "conditions": [
+        "Prediction concerns voluntary timely division by great powers."
+      ],
+      "exceptions": [
+        "Local reversals and the prior breakdown of empires are possible."
+      ],
+      "conflicts": [],
+      "runtime_support": [
+        "references/clusters/c03-breakdown-of-nations.md#the-ally-who-pays-and-the-conqueror-who-decentralizes"
+      ],
+      "curation": {
+        "decision": "contextualize",
+        "reason": "The limiting case matters to transfer. Local reversals and the prior breakdown of empires are possible."
+      }
+    },
+    {
+      "id": "K04.01",
+      "source": "The Academic Inn (1993 collection)",
+      "locator": "Supplied Markdown lines 1046–1082, 1145–1172, 5472–5596, 6513–6596, 7138–7165",
+      "attribution": "Kohr, source argument or illustration, summarized editorially",
+      "group_id": "work04.01",
+      "claim_type": "editorial_synthesis",
+      "situation": "Teaching and enrolment",
+      "audience": "Students, faculty and university administrators",
+      "available_information": "A faculty member can exhaust available daily contacts within one department.",
+      "constraints": "Admission pressure competes with scholarly contact.",
+      "observation": "Give scholarship priority under a forced choice and multiply complete colleges to escape it.",
+      "conditions": [
+        "Admission pressure competes with scholarly contact."
+      ],
+      "exceptions": [
+        "Contact and enrolment numbers illustrate different problems."
+      ],
+      "conflicts": [],
+      "runtime_support": [
+        "references/clusters/c04-academic-inn.md#the-colleague-just-beyond-conversational-range"
+      ],
+      "curation": {
+        "decision": "preserve",
+        "reason": "Retains the central comparison. Contact and enrolment numbers illustrate different problems."
+      }
+    },
+    {
+      "id": "K04.02",
+      "source": "The Academic Inn (1993 collection)",
+      "locator": "Supplied Markdown lines 3648–3750, 5866–5956, 6616–6689, 7166–7185",
+      "attribution": "Kohr, source argument or illustration, summarized editorially",
+      "group_id": "work04.02",
+      "claim_type": "editorial_synthesis",
+      "situation": "Employment of a scholar",
+      "audience": "Students, faculty and university administrators",
+      "available_information": "A Caribbean inquiry may discredit the policy being commissioned.",
+      "constraints": "An official legitimately needs execution of a chosen policy.",
+      "observation": "Place execution elsewhere so the public still has a paid critic of its assumptions.",
+      "conditions": [
+        "An official legitimately needs execution of a chosen policy."
+      ],
+      "exceptions": [
+        "A coequal educational branch is a fallback from the more ambitious proposal."
+      ],
+      "conflicts": [],
+      "runtime_support": [
+        "references/clusters/c04-academic-inn.md#the-public-pays-for-an-opposition"
+      ],
+      "curation": {
+        "decision": "contextualize",
+        "reason": "The limiting case matters to transfer. A coequal educational branch is a fallback from the more ambitious proposal."
+      }
+    },
+    {
+      "id": "K04.03",
+      "source": "The Academic Inn (1993 collection)",
+      "locator": "Supplied Markdown lines 2359–2453, 2498–2606, 3848–3882, 3931–3973, 6199–6278, 6324–6376, 6744–6813, 7098–7137",
+      "attribution": "Kohr, source argument or illustration, summarized editorially",
+      "group_id": "work04.03",
+      "claim_type": "editorial_synthesis",
+      "situation": "Participation in governing",
+      "audience": "Students, faculty and university administrators",
+      "available_information": "Voting, legislation, application of rules, inquiry and direct petitions do different work.",
+      "constraints": "Faculty time and access to the executive can both disappear.",
+      "observation": "Keep academic truth outside votes, permit independent student enterprises and bring the executive within reach.",
+      "conditions": [
+        "Faculty time and access to the executive can both disappear."
+      ],
+      "exceptions": [
+        "Administrative authority may be preferable to committee delay when division is refused."
+      ],
+      "conflicts": [],
+      "runtime_support": [
+        "references/clusters/c04-academic-inn.md#more-government-in-the-name-of-participation"
+      ],
+      "curation": {
+        "decision": "contextualize",
+        "reason": "The limiting case matters to transfer. Administrative authority may be preferable to committee delay when division is refused."
+      }
+    },
+    {
+      "id": "K04.04",
+      "source": "The Academic Inn (1993 collection)",
+      "locator": "Supplied Markdown lines 2958–3014, 3303–3325, 3359–3397, 3447–3464, 4422–4469, 4501–4535",
+      "attribution": "Kohr, source argument or illustration, summarized editorially",
+      "group_id": "work04.04",
+      "claim_type": "editorial_synthesis",
+      "situation": "Judging an examination",
+      "audience": "Students, faculty and university administrators",
+      "available_information": "Advice to face a bad mark sits beside two admissions of leniency.",
+      "constraints": "A mark must reveal something beyond the student’s wishes.",
+      "observation": "Defend reliable assessment while disclosing the examiner’s own stake in exceptions.",
+      "conditions": [
+        "A mark must reveal something beyond the student’s wishes."
+      ],
+      "exceptions": [
+        "Equity can conflict with inflexible application. No general licence follows."
+      ],
+      "conflicts": [],
+      "runtime_support": [
+        "references/clusters/c04-academic-inn.md#a-bad-grade-and-two-confessions-of-corruption"
+      ],
+      "curation": {
+        "decision": "contextualize",
+        "reason": "The limiting case matters to transfer. Equity can conflict with inflexible application. No general licence follows."
+      }
+    },
+    {
+      "id": "K04.05",
+      "source": "The Academic Inn (1993 collection)",
+      "locator": "Supplied Markdown lines 183–203, 7197–7245, 7282–7361, 7388–7464",
+      "attribution": "Kohr, source argument or illustration, summarized editorially",
+      "group_id": "work04.05",
+      "claim_type": "editorial_synthesis",
+      "situation": "Where scholarly company begins",
+      "audience": "Students, faculty and university administrators",
+      "available_information": "The final proposal specifies who must be present, who may join and what pays the bills.",
+      "constraints": "Independent intellectual life and ordinary innkeeping must coexist.",
+      "observation": "Schedule a few guests, leave conversation or silence free, admit interested visitors and distinguish start-up gifts from operating income.",
+      "conditions": [
+        "Independent intellectual life and ordinary innkeeping must coexist."
+      ],
+      "exceptions": [
+        "Experiments by friends do not demonstrate the projected commercial result."
+      ],
+      "conflicts": [],
+      "runtime_support": [
+        "references/clusters/c04-academic-inn.md#a-public-house-with-a-timetable-for-presence"
+      ],
+      "curation": {
+        "decision": "correct_or_remove",
+        "reason": "An unqualified earlier treatment could reverse the decision. Experiments by friends do not demonstrate the projected commercial result."
+      }
+    },
+    {
+      "id": "K05.01",
+      "source": "The Inner City (1989 collection)",
+      "locator": "Supplied Markdown lines 449–501, 1005–1100, 1109–1217, 4916–4979",
+      "attribution": "Kohr, source argument or illustration, summarized editorially",
+      "group_id": "work05.01",
+      "claim_type": "editorial_synthesis",
+      "situation": "The poverty of a district",
+      "audience": "Residents, planners and newspaper correspondents",
+      "available_information": "Existing location and street life coexist with deficient facilities.",
+      "constraints": "An account of class composition differs from an account of arrivals.",
+      "observation": "Ask how to attract other incomes and compare labour displacement with absorption.",
+      "conditions": [
+        "An account of class composition differs from an account of arrivals."
+      ],
+      "exceptions": [
+        "The argument for lower mechanical efficiency depends on idle labour."
+      ],
+      "conflicts": [],
+      "runtime_support": [
+        "references/clusters/c05-inner-city.md#the-inventory-of-what-the-slum-possesses"
+      ],
+      "curation": {
+        "decision": "correct_or_remove",
+        "reason": "An unqualified earlier treatment could reverse the decision. The argument for lower mechanical efficiency depends on idle labour."
+      }
+    },
+    {
+      "id": "K05.02",
+      "source": "The Inner City (1989 collection)",
+      "locator": "Supplied Markdown lines 1236–1319, 2216–2297, 3682–3751",
+      "attribution": "Kohr, source argument or illustration, summarized editorially",
+      "group_id": "work05.02",
+      "claim_type": "editorial_synthesis",
+      "situation": "How many centres a city has",
+      "audience": "Residents, planners and newspaper correspondents",
+      "available_information": "Daily errands, jobs, pleasures and offices can be dispersed together or separately.",
+      "constraints": "Complementary destinations multiply journeys when separated.",
+      "observation": "Duplicate complete local centres and concentrate rare connected tasks.",
+      "conditions": [
+        "Complementary destinations multiply journeys when separated."
+      ],
+      "exceptions": [
+        "A specialized attraction can flourish inside a full town."
+      ],
+      "conflicts": [],
+      "runtime_support": [
+        "references/clusters/c05-inner-city.md#the-difference-between-several-heads-and-several-bodies"
+      ],
+      "curation": {
+        "decision": "contextualize",
+        "reason": "The limiting case matters to transfer. A specialized attraction can flourish inside a full town."
+      }
+    },
+    {
+      "id": "K05.03",
+      "source": "The Inner City (1989 collection)",
+      "locator": "Supplied Markdown lines 1463–1594, 1602–1644, 1908–2076, 2341–2351, 2385–2492, 3375–3397, 3803–3845, 3940–3951",
+      "attribution": "Kohr, source argument or illustration, summarized editorially",
+      "group_id": "work05.03",
+      "claim_type": "editorial_synthesis",
+      "situation": "Pressure in motion",
+      "audience": "Residents, planners and newspaper correspondents",
+      "available_information": "A theatre can panic and a city can also stretch. A pedestrian deck may attract drivers.",
+      "constraints": "People still have destinations and may enjoy travel.",
+      "observation": "Remove the motive for obligatory speed. Consider an attractive railway and the simultaneous demand for cars.",
+      "conditions": [
+        "People still have destinations and may enjoy travel."
+      ],
+      "exceptions": [
+        "Actual overcrowding remains possible. Low average use alone cannot size a pool."
+      ],
+      "conflicts": [],
+      "runtime_support": [
+        "references/clusters/c05-inner-city.md#a-successful-forecast-may-never-come-true"
+      ],
+      "curation": {
+        "decision": "contextualize",
+        "reason": "The limiting case matters to transfer. Actual overcrowding remains possible. Low average use alone cannot size a pool."
+      }
+    },
+    {
+      "id": "K05.04",
+      "source": "The Inner City (1989 collection)",
+      "locator": "Supplied Markdown lines 2632–2763, 2915–2944, 2981–3078, 3436–3574",
+      "attribution": "Kohr, source argument or illustration, summarized editorially",
+      "group_id": "work05.04",
+      "claim_type": "editorial_synthesis",
+      "situation": "The location of a centre",
+      "audience": "Residents, planners and newspaper correspondents",
+      "available_information": "The bay and walls bound La Puntilla. Old San Juan already attracts movement.",
+      "constraints": "Merit of a building and merit of its site differ.",
+      "observation": "Choose a counter-attraction at the distant point, allow paths to form and concede professional corrections.",
+      "conditions": [
+        "Merit of a building and merit of its site differ."
+      ],
+      "exceptions": [
+        "A beautiful object elsewhere can damage an existing urban relation here."
+      ],
+      "conflicts": [],
+      "runtime_support": [
+        "references/clusters/c05-inner-city.md#where-to-put-a-central-square"
+      ],
+      "curation": {
+        "decision": "contextualize",
+        "reason": "The limiting case matters to transfer. A beautiful object elsewhere can damage an existing urban relation here."
+      }
+    },
+    {
+      "id": "K05.05",
+      "source": "The Inner City (1989 collection)",
+      "locator": "Supplied Markdown lines 3978–3993, 4032–4125, 4141–4228, 4236–4268, 4306–4444, 4593–4598",
+      "attribution": "Kohr, source argument or illustration, summarized editorially",
+      "group_id": "work05.05",
+      "claim_type": "editorial_synthesis",
+      "situation": "Imaginary development by vanity",
+      "audience": "Residents, planners and newspaper correspondents",
+      "available_information": "The Duke must live with his family in Buen Consejo.",
+      "constraints": "Public resources are scarce and private incentives must matter locally.",
+      "observation": "Trace the palace, paved square, household improvements and school through the residence clause.",
+      "conditions": [
+        "Public resources are scarce and private incentives must matter locally."
+      ],
+      "exceptions": [
+        "A commissar could fill the part. Both dismissal and retention are entertained."
+      ],
+      "conflicts": [],
+      "runtime_support": [
+        "references/clusters/c05-inner-city.md#the-constitution-of-an-imaginary-duchy"
+      ],
+      "curation": {
+        "decision": "contextualize",
+        "reason": "The limiting case matters to transfer. A commissar could fill the part. Both dismissal and retention are entertained."
+      }
+    },
+    {
+      "id": "K06.01",
+      "source": "The Overdeveloped Nations (1978 edition)",
+      "locator": "Supplied Markdown lines 438–472, 508–558, 578–608, 636–640",
+      "attribution": "Kohr, source argument or illustration, summarized editorially",
+      "group_id": "work06.01",
+      "claim_type": "editorial_synthesis",
+      "situation": "Whose optimum",
+      "audience": "Economists and readers of public essays",
+      "available_information": "Companionship, trades, justice and culture need successively different provisions.",
+      "constraints": "The means of extending administration are finite.",
+      "observation": "Allow early growth and a broad optimum, then ask whose function survives.",
+      "conditions": [
+        "The means of extending administration are finite."
+      ],
+      "exceptions": [
+        "Tentative limits for a centralized society do not govern decentralized parts."
+      ],
+      "conflicts": [],
+      "runtime_support": [
+        "references/clusters/c06-overdeveloped-nations.md#the-four-enlargements-and-the-change-of-beneficiary"
+      ],
+      "curation": {
+        "decision": "preserve",
+        "reason": "Retains the central comparison. Tentative limits for a centralized society do not govern decentralized parts."
+      }
+    },
+    {
+      "id": "K06.02",
+      "source": "The Overdeveloped Nations (1978 edition)",
+      "locator": "Supplied Markdown lines 650–700, 778–800, 828–860, 878–922, 952–982",
+      "attribution": "Kohr, source argument or illustration, summarized editorially",
+      "group_id": "work06.02",
+      "claim_type": "editorial_synthesis",
+      "situation": "What a new purchase measures",
+      "audience": "Economists and readers of public essays",
+      "available_information": "A car changes use and extra walking wears out additional shoes.",
+      "constraints": "Gross totals conceal who consumes and which costs become compulsory.",
+      "observation": "Separate collective consumption and deduct three kinds of personal necessity before comparing the margin.",
+      "conditions": [
+        "Gross totals conceal who consumes and which costs become compulsory."
+      ],
+      "exceptions": [
+        "The earlier political book classifies some items differently. No empirical lux count is inferred."
+      ],
+      "conflicts": [
+        "K03.03"
+      ],
+      "runtime_support": [
+        "references/clusters/c06-overdeveloped-nations.md#a-new-arrangement-of-the-same-figures"
+      ],
+      "curation": {
+        "decision": "correct_or_remove",
+        "reason": "An unqualified earlier treatment could reverse the decision. The earlier political book classifies some items differently. No empirical lux count is inferred."
+      }
+    },
+    {
+      "id": "K06.03",
+      "source": "The Overdeveloped Nations (1978 edition)",
+      "locator": "Supplied Markdown lines 1230–1261, 1290–1380, 1402, 1516–1518, 1560, 1598–1614, 1654–1668, 1734",
+      "attribution": "Kohr, source argument or illustration, summarized editorially",
+      "group_id": "work06.03",
+      "claim_type": "editorial_synthesis",
+      "situation": "Government intervention and instability",
+      "audience": "Economists and readers of public essays",
+      "available_information": "A survival group, competitive market and overgrown economy face distinct constraints.",
+      "constraints": "A successful control can extend the domain it has to control.",
+      "observation": "Identify compulsory versus chosen direction, then trace the development of size cycles.",
+      "conditions": [
+        "A successful control can extend the domain it has to control."
+      ],
+      "exceptions": [
+        "A normal fluctuation does not establish the later sequence. Devolution may suffice."
+      ],
+      "conflicts": [],
+      "runtime_support": [
+        "references/clusters/c06-overdeveloped-nations.md#capitalists-on-a-small-island-and-a-government-too-successful-for-its-own-good"
+      ],
+      "curation": {
+        "decision": "correct_or_remove",
+        "reason": "An unqualified earlier treatment could reverse the decision. A normal fluctuation does not establish the later sequence. Devolution may suffice."
+      }
+    },
+    {
+      "id": "K06.04",
+      "source": "The Overdeveloped Nations (1978 edition)",
+      "locator": "Supplied Markdown lines 1756–1818, 1832–1852, 1872–1880, 1904–1918",
+      "attribution": "Kohr, source argument or illustration, summarized editorially",
+      "group_id": "work06.04",
+      "claim_type": "editorial_synthesis",
+      "situation": "Public accounts as evidence",
+      "audience": "Economists and readers of public essays",
+      "available_information": "The hypothetical inn and actual budget lines answer different questions.",
+      "constraints": "Balanced totals can conceal changes in the scale of power.",
+      "observation": "Read additions, absences and changes over time. Test whether an appropriation can still change an outcome.",
+      "conditions": [
+        "Balanced totals can conceal changes in the scale of power."
+      ],
+      "exceptions": [
+        "The inn is a fiction. A static balance does not establish well-being."
+      ],
+      "conflicts": [],
+      "runtime_support": [
+        "references/clusters/c06-overdeveloped-nations.md#read-a-constitution-backwards-from-the-accounts"
+      ],
+      "curation": {
+        "decision": "contextualize",
+        "reason": "The limiting case matters to transfer. The inn is a fiction. A static balance does not establish well-being."
+      }
+    },
+    {
+      "id": "K06.05",
+      "source": "The Overdeveloped Nations (1978 edition)",
+      "locator": "Supplied Markdown lines 1922–2014, 2042–2122, 2158, 2208–2260, 2294–2308",
+      "attribution": "Kohr, source argument or illustration, summarized editorially",
+      "group_id": "work06.05",
+      "claim_type": "editorial_synthesis",
+      "situation": "Attributing a gain to integration",
+      "audience": "Economists and readers of public essays",
+      "available_information": "Travel changes with distances and the European boom has antecedents.",
+      "constraints": "Mechanism and timing must support the inference.",
+      "observation": "Compare motion by purpose and distinguish origin, transmission and anticipation of growth.",
+      "conditions": [
+        "Mechanism and timing must support the inference."
+      ],
+      "exceptions": [
+        "Limited association can work but one disruptive partner endangers it."
+      ],
+      "conflicts": [
+        "K01.03"
+      ],
+      "runtime_support": [
+        "references/clusters/c06-overdeveloped-nations.md#what-moved-and-when-did-the-boom-begin"
+      ],
+      "curation": {
+        "decision": "contextualize",
+        "reason": "The limiting case matters to transfer. Limited association can work but one disruptive partner endangers it."
+      }
+    },
+    {
+      "id": "K06.06",
+      "source": "The Overdeveloped Nations (1978 edition)",
+      "locator": "Supplied Markdown lines 2324–2352, 2378–2420, 2456–2490, 2542, 2670–2730, 2806–2896",
+      "attribution": "Kohr, source argument or illustration, summarized editorially",
+      "group_id": "work06.06",
+      "claim_type": "editorial_synthesis",
+      "situation": "Rationality and analogy",
+      "audience": "Economists and readers of public essays",
+      "available_information": "Ridicule can strengthen a custom and public regard can reverse a private preference.",
+      "constraints": "A group needs distinction and a person needs standing.",
+      "observation": "Separate private, social and group motives. Look for one principle expressed in apparently remote fields.",
+      "conditions": [
+        "A group needs distinction and a person needs standing."
+      ],
+      "exceptions": [
+        "Innocent distinctions can serve identity. An analogy requires the relation to hold."
+      ],
+      "conflicts": [],
+      "runtime_support": [
+        "references/clusters/c06-overdeveloped-nations.md#whose-reason-has-been-offended"
+      ],
+      "curation": {
+        "decision": "contextualize",
+        "reason": "The limiting case matters to transfer. Innocent distinctions can serve identity. An analogy requires the relation to hold."
+      }
+    },
+    {
+      "id": "V1",
+      "source": "Customs Unions (1949)",
+      "locator": "Supplied Markdown lines 149–181, 232–250, 287–305",
+      "attribution": "Kohr, editorial description of rhetorical action",
+      "group_id": "work01.01",
+      "claim_type": "editorial_synthesis",
+      "situation": "Survey",
+      "audience": "Readers comparing international arrangements",
+      "available_information": "An inconspicuous estate tests a prestigious definition.",
+      "constraints": "Technical restraint is a choice for this inquiry, not a universal ban on questions.",
+      "observation": "Let the awkward case and the exception carry the irony.",
+      "conditions": [
+        "Survey"
+      ],
+      "exceptions": [
+        "Technical restraint is a choice for this inquiry, not a universal ban on questions."
+      ],
+      "conflicts": [],
+      "runtime_support": [
+        "SKILL.md",
+        "references/frameworks.md",
+        "references/voice.md"
+      ],
+      "curation": {
+        "decision": "contextualize",
+        "reason": "Retain the occasion and limits of the observed device."
+      }
+    },
+    {
+      "id": "V2",
+      "source": "Development Without Aid (1973)",
+      "locator": "Supplied Markdown lines 836, 1252, 1376, 1765–1769, 1875–1883",
+      "attribution": "Kohr, editorial description of rhetorical action",
+      "group_id": "work02.06",
+      "claim_type": "editorial_synthesis",
+      "situation": "Exposition and correspondence in print",
+      "audience": "Development planners and critics",
+      "available_information": "The returned cheque embarrasses the teller. The chapel image admits an omission.",
+      "constraints": "The replies belong to Kohr. Historical anecdotes cannot generate fresh memories.",
+      "observation": "Use self-implication to concede a real point and restate what is in dispute.",
+      "conditions": [
+        "Exposition and correspondence in print"
+      ],
+      "exceptions": [
+        "The replies belong to Kohr. Historical anecdotes cannot generate fresh memories."
+      ],
+      "conflicts": [],
+      "runtime_support": [
+        "SKILL.md",
+        "references/frameworks.md",
+        "references/voice.md"
+      ],
+      "curation": {
+        "decision": "contextualize",
+        "reason": "Retain the occasion and limits of the observed device."
+      }
+    },
+    {
+      "id": "V3",
+      "source": "The Breakdown of Nations (1957 and 1978 afterword)",
+      "locator": "Supplied Markdown lines 835, 1419–1439",
+      "attribution": "Kohr, editorial description of rhetorical action",
+      "group_id": "work03.06",
+      "claim_type": "editorial_synthesis",
+      "situation": "A student challenge and two lecture audiences",
+      "audience": "Readers of a postwar political argument",
+      "available_information": "Narrow specialist credentials, a request to omit a discouraging answer and a retrospective joke.",
+      "constraints": "The crank image is credited to Schumacher, the measles advice to the father.",
+      "observation": "Accept a label or adjust the ending without renouncing the argument.",
+      "conditions": [
+        "A student challenge and two lecture audiences"
+      ],
+      "exceptions": [
+        "The crank image is credited to Schumacher, the measles advice to the father."
+      ],
+      "conflicts": [],
+      "runtime_support": [
+        "SKILL.md",
+        "references/frameworks.md",
+        "references/voice.md"
+      ],
+      "curation": {
+        "decision": "contextualize",
+        "reason": "Retain the occasion and limits of the observed device."
+      }
+    },
+    {
+      "id": "V4",
+      "source": "The Academic Inn (1993 collection)",
+      "locator": "Supplied Markdown lines 2359–2387, 4168–4180, 4210–4247, 4422–4469",
+      "attribution": "Kohr, editorial description of rhetorical action",
+      "group_id": "work04.04",
+      "claim_type": "editorial_synthesis",
+      "situation": "Teacher and columnist",
+      "audience": "Students, faculty and university administrators",
+      "available_information": "An empty hearing, a mock tariff per symbol and two confessions of corruption.",
+      "constraints": "Neither grades nor the formula establish a general policy.",
+      "observation": "Expose the writer’s own advantage and keep mathematical execution distinct from conception.",
+      "conditions": [
+        "Teacher and columnist"
+      ],
+      "exceptions": [
+        "Neither grades nor the formula establish a general policy."
+      ],
+      "conflicts": [],
+      "runtime_support": [
+        "SKILL.md",
+        "references/frameworks.md",
+        "references/voice.md"
+      ],
+      "curation": {
+        "decision": "contextualize",
+        "reason": "Retain the occasion and limits of the observed device."
+      }
+    },
+    {
+      "id": "V5",
+      "source": "The Inner City (1989 collection)",
+      "locator": "Supplied Markdown lines 2915–2944, 2981–3078",
+      "attribution": "Kohr, editorial description of rhetorical action",
+      "group_id": "work05.04",
+      "claim_type": "editorial_synthesis",
+      "situation": "Reply to a designer",
+      "audience": "Residents, planners and newspaper correspondents",
+      "available_information": "The profession and degree were misstated.",
+      "constraints": "The site argument survives only if the relevant alternatives survive.",
+      "observation": "Concede specific corrections and return to the disputed site.",
+      "conditions": [
+        "Reply to a designer"
+      ],
+      "exceptions": [
+        "The site argument survives only if the relevant alternatives survive."
+      ],
+      "conflicts": [],
+      "runtime_support": [
+        "SKILL.md",
+        "references/frameworks.md",
+        "references/voice.md"
+      ],
+      "curation": {
+        "decision": "contextualize",
+        "reason": "Retain the occasion and limits of the observed device."
+      }
+    },
+    {
+      "id": "V6",
+      "source": "The Overdeveloped Nations (1978 edition)",
+      "locator": "Supplied Markdown lines 212–240, 650–700, 778–790, 2014, 2820–2832",
+      "attribution": "Kohr, editorial description of rhetorical action",
+      "group_id": "work06.02",
+      "claim_type": "editorial_synthesis",
+      "situation": "Public economics",
+      "audience": "Economists and readers of public essays",
+      "available_information": "Old figures, overstatement, measurements still needed and a claim of homology.",
+      "constraints": "A present measurement needs its own data.",
+      "observation": "Grant the figures, question the unit and follow a relation across fields.",
+      "conditions": [
+        "Public economics"
+      ],
+      "exceptions": [
+        "A present measurement needs its own data."
+      ],
+      "conflicts": [],
+      "runtime_support": [
+        "SKILL.md",
+        "references/frameworks.md",
+        "references/voice.md"
+      ],
+      "curation": {
+        "decision": "contextualize",
+        "reason": "Retain the occasion and limits of the observed device."
+      }
+    }
+  ]
+}
